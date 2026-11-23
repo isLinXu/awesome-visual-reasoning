@@ -1,25 +1,29 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-22**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-23**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 929 |
+| 收录论文（全量库） | 934 |
 | 文档内可浏览条目 | 789 |
-| 近 7 天新发布 | 47 |
-| 跟踪仓库 | 123 |
-| 跟踪仓库总 star | 349,383 |
+| 近 7 天新发布 | 49 |
+| 跟踪仓库 | 125 |
+| 跟踪仓库总 star | 350,381 |
 
 ## 🧠 Latent Visual Reasoning · 近 7 天新发布 2 篇
 
 - [Efficient Latent Reasoning for Vision-Language Model via Dynamics-Aware Quantization and Distillation](https://arxiv.org/abs/2611.25670) · `2026-11-19` · score 10.0
 - [Learning to Think with Images Faithfully via Adaptive Data Selection](https://arxiv.org/abs/2611.26199) · `2026-11-19` · score 3.5
 
-## 🤖 Agentic Vision · 近 7 天新发布 12 篇
+## 🤖 Agentic Vision · 近 7 天新发布 16 篇
 
+- [Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222) · `2026-11-20` · score 12.0
+- [$R^2$: Recognizing and Reducing Redundant Visual Tool Use](https://arxiv.org/abs/2611.27070) · `2026-11-20` · score 9.5
+- [ROSWORLD: When Digital Task Competence Meets Physical Execution](https://arxiv.org/abs/2611.27467) · `2026-11-20` · score 4.0
+- [Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models](https://arxiv.org/abs/2611.27344) · `2026-11-20` · score 3.0
 - [When Safety Rationales Hallucinate: Diagnosing and Grounding Multimodal Safety Guards](https://arxiv.org/abs/2611.25793) · `2026-11-19` · score 5.0
 - [ViStep-RL: Stepwise Reinforcement Learning for Long-Horizon Visual Agents](https://arxiv.org/abs/2611.24170) · `2026-11-18` · score 8.5
 - [Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](https://arxiv.org/abs/2611.24154) · `2026-11-18` · score 7.5
@@ -28,13 +32,11 @@
 - [How Complete Must an Environment Be to Train a Capable GUI Agent?](https://arxiv.org/abs/2611.23946) · `2026-11-18` · score 7.0
 - [MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents](https://arxiv.org/abs/2611.23860) · `2026-11-18` · score 7.0
 - [PACT: Plan-Action Consistency Training by Preserving Correct Plans and Repairing Actions in GUI Agents](https://arxiv.org/abs/2611.22591) · `2026-11-17` · score 8.0
-- [Practice in Text, Act in Pixels: Correcting Where Perception Fails](https://arxiv.org/abs/2611.22722) · `2026-11-17` · score 5.0
-- [Visual Harness Scales General VLMs to Medical Images](https://arxiv.org/abs/2611.22815) · `2026-11-17` · score 3.5
-- [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) · `2026-11-16` · score 8.0
-- [EVIDENT: Evaluating Evidence Grounding in GUI Agents](https://arxiv.org/abs/2611.20488) · `2026-11-16` · score 7.5
+- …… 另有 4 篇，见 [docs/agentic-vision.md](agentic-vision.md)
 
-## 🎬 Video Reasoning · 近 7 天新发布 10 篇
+## 🎬 Video Reasoning · 近 7 天新发布 11 篇
 
+- [VMSA: Video Memory Skill Agent for Long Video Understanding](https://arxiv.org/abs/2611.27381) · `2026-11-20` · score 13.5
 - [ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding](https://arxiv.org/abs/2611.26024) · `2026-11-19` · score 9.5
 - [EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents](https://arxiv.org/abs/2611.25889) · `2026-11-19` · score 7.5
 - [Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding](https://arxiv.org/abs/2611.25868) · `2026-11-19` · score 4.5
@@ -46,7 +48,7 @@
 - [Teaching What to Look For: Privileged Perception Questions for Agentic On-Policy Distillation in Video Captioning](https://arxiv.org/abs/2611.22755) · `2026-11-17` · score 4.5
 - [Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models](https://arxiv.org/abs/2611.23228) · `2026-11-17` · score 4.0
 
-## 🌐 Multimodal Reasoning · 近 7 天新发布 14 篇
+## 🌐 Multimodal Reasoning · 近 7 天新发布 12 篇
 
 - [WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](https://arxiv.org/abs/2611.26409) · `2026-11-19` · score 6.5
 - [AVTR: Adaptive Multimodal Reasoning with Visual Imagination](https://arxiv.org/abs/2611.24161) · `2026-11-18` · score 7.0
@@ -60,9 +62,8 @@
 - [Every Measurement, Every Direction, All at Once: Multimodal Flow Matching for Molecules and Spectra](https://arxiv.org/abs/2611.22098) · `2026-11-17` · score 3.0
 - [Sketch, Don't Paint: Allocating Test-Time Compute in Generative Visual Reasoning](https://arxiv.org/abs/2611.21812) · `2026-11-16` · score 8.0
 - [ReAccess: Look Once, Stay Focused with Efficient Test Time Memory](https://arxiv.org/abs/2611.20936) · `2026-11-16` · score 3.5
-- …… 另有 2 篇，见 [docs/multimodal-reasoning.md](multimodal-reasoning.md)
 
-## ⚡ Efficient Visual Reasoning · 近 7 天新发布 9 篇
+## ⚡ Efficient Visual Reasoning · 近 7 天新发布 8 篇
 
 - [Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs](https://arxiv.org/abs/2611.25537) · `2026-11-19` · score 6.5
 - [Carry the Fine Print: Budget-Aware Visual Token Compression for Document OCR](https://arxiv.org/abs/2611.25506) · `2026-11-19` · score 6.0
@@ -72,19 +73,18 @@
 - [Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents](https://arxiv.org/abs/2611.22472) · `2026-11-17` · score 3.0
 - [POKE: Probe Offline, Keep Efficiently for Vision-Language-Action Models](https://arxiv.org/abs/2611.21033) · `2026-11-16` · score 6.0
 - [How Reliable Is Visual Token Selection? Rethinking Pruning in Multimodal LLMs](https://arxiv.org/abs/2611.20505) · `2026-11-16` · score 3.0
-- [Glance, then Select: Evidence-Tempered Visual Token Selection for Extremely Compressed Multimodal LLMs](https://arxiv.org/abs/2611.20006) · `2026-11-15` · score 3.5
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 26,023 | +2,113 | — | agentic-vision |
-| [**trycua/cua**](https://github.com/trycua/cua) | 32,762 | +402 | — | agentic-vision |
-| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,108 | +197 | — | agentic-vision |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 7,895 | +131 | — | multimodal-reasoning |
-| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | 562 | +55 | — | agentic-vision |
-| [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | 29,734 | +44 | — | agentic-vision |
-| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,017 | +44 | — | agentic-vision |
-| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 918 | +33 | — | agentic-vision |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,242 | +31 | — | multimodal-reasoning |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,178 | +27 | — | multimodal-reasoning |
+| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 26,237 | +1,864 | — | agentic-vision |
+| [**trycua/cua**](https://github.com/trycua/cua) | 32,808 | +391 | — | agentic-vision |
+| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,165 | +204 | — | agentic-vision |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 7,915 | +131 | — | multimodal-reasoning |
+| [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | 29,742 | +48 | — | agentic-vision |
+| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | 567 | +47 | — | agentic-vision |
+| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,022 | +41 | — | agentic-vision |
+| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 922 | +31 | — | agentic-vision |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,245 | +29 | — | multimodal-reasoning |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,182 | +27 | — | multimodal-reasoning |

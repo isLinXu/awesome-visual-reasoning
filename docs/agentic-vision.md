@@ -71,6 +71,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-20 | **Bel: Step-Level Policy Improvement of Visual Agents Without Training** | Jiajun Fan, Ziwen Wang et al. | A visual agent acts on what it sees: it taps and types on a screen… | [📄 2611.27222](https://arxiv.org/abs/2611.27222) `cs.AI` |
+| 2026-11-20 | **$R^2$: Recognizing and Reducing Redundant Visual Tool Use** | Yilin Zhao, Jinyu Wang et al. | Recent studies have shown that visual tools can improve multimodal reasoning… | [📄 2611.27070](https://arxiv.org/abs/2611.27070) `cs.CV` |
+| 2026-11-20 | **ROSWORLD: When Digital Task Competence Meets Physical Execution** | Caoyuan Ma, Wendi Liu et al. | Computer-use agents now solve most desktop tasks through direct software input… | [📄 2611.27467](https://arxiv.org/abs/2611.27467) `cs.RO` |
+| 2026-11-20 | **Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models** | Yongkang He, Xiaofen Xing et al. | Action-conditioned video world models imagine future observations under candidate robot actions… | [📄 2611.27344](https://arxiv.org/abs/2611.27344) `cs.RO` |
 | 2026-11-19 | **When Safety Rationales Hallucinate: Diagnosing and Grounding Multimodal Safety Guards** | Yingshuo Wang, Weixiang Zhao et al. | Multimodal safety guards increasingly generate rationales alongside safety predictions… | [📄 2611.25793](https://arxiv.org/abs/2611.25793) `cs.AI` |
 | 2026-09-29 | **StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software** | Zhiyuan Peng, Wei Tao et al. | Large language models have reduced the effort to generate code for interactive software with gr… | [📄 2611.23257](https://arxiv.org/abs/2611.23257) [💻](https://github.com/pzy2000/State_Portal) 🤗 |
 | 2026-11-18 | **ViStep-RL: Stepwise Reinforcement Learning for Long-Horizon Visual Agents** | Junyang Chen, Yao Qin et al. | Long-horizon visual agents must do more than inspect images: they must turn observations into e… | [📄 2611.24170](https://arxiv.org/abs/2611.24170) `cs.CV` |
@@ -267,10 +271,6 @@
 | 2026-07-16 | **Plover: Steering GUI Agents through Plan-Centric Interaction** | Madhumitha Venkatesan, Shicheng Wen et al. | Graphical user interface (GUI) automation remains challenging in real-world environments... | [📄 2607.15193](https://arxiv.org/abs/2607.15193) `cs.AI` |
 | 2026-07-16 | **HyMobileAgent: Data-Environment Co-Scaling for Efficient GUI Agents** | Hy Vision Team, Huawen Shen et al. | As large multimodal models move from understanding content to operating on digital environments... | [📄 2607.14548](https://arxiv.org/abs/2607.14548) `cs.CV` |
 | 2026-07-16 | **AdaTurn: Budget-Aware Test-Time Scaling for Active Visual Perception Agents** | Susan Liang, Chao Huang et al. | Active visual agents solve fine-grained image tasks by interleaving reasoning with image-ground... | [📄 2607.14547](https://arxiv.org/abs/2607.14547) `cs.CV` |
-| 2026-07-14 | **Seeing What Is Actually There: PriVE-Bench and PriVE-Tools for Counterfactual Evaluation of Agentic Visual Evidence in VLMs** | Jingyu Sun, Jiachen Tu et al. | Vision-language models (VLMs) often answer visual questions using learned language and category... | [📄 2607.16311](https://arxiv.org/abs/2607.16311) `cs.CV` |
-| 2026-07-13 | **MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents** | Vishnu Ramineni, Nitin Saksena et al. | Large language model (LLM) agents that interact with graphical user interfaces increasingly rel... | [📄 2608.24898](https://arxiv.org/abs/2608.24898) `cs.HC` |
-| 2026-07-10 | **Memory-Conditioned Tool Calling for Camera-First Visual Agents** | Xiaofan Wu, Xi Zeng et al. | Recognition tells an agent what is in an image; personal memory affects what is worth looking u... | [📄 2607.09822](https://arxiv.org/abs/2607.09822) `cs.CV` |
-| 2026-07-05 | **Do GUI Agents Believe Their Eyes? Diagnosing State-Belief Reliance on Pixels versus Structure** | Guijia Zhang, Yuxun Chen et al. | Multimodal GUI agents read an interface through two redundant channels: the rendered pixels of... | [📄 2607.04334](https://arxiv.org/abs/2607.04334) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T08:31:11Z",
+  "updated": "2026-11-23T09:30:40Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10220,6 +10220,61 @@
       "score": 5.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-19"
+    },
+    "2611.27222": {
+      "title": "Bel: Step-Level Policy Improvement of Visual Agents Without Training",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27222",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-20"
+    },
+    "2611.27070": {
+      "title": "$R^2$: Recognizing and Reducing Redundant Visual Tool Use",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27070",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-20"
+    },
+    "2611.27467": {
+      "title": "ROSWORLD: When Digital Task Competence Meets Physical Execution",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27467",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-20"
+    },
+    "2611.27344": {
+      "title": "Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27344",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-20"
+    },
+    "2611.27381": {
+      "title": "VMSA: Video Memory Skill Agent for Long Video Understanding",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27381",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-20"
     }
   }
 }

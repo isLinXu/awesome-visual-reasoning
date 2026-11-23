@@ -21,9 +21,9 @@
 
 | 收录论文 | 近 7 天新论文 | 跟踪仓库 | 累计 star |
 | --: | --: | --: | --: |
-| <!--STATS:papers-->929<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+47<!--/STATS:papers_new--> | <!--STATS:repos-->123<!--/STATS:repos--> 个 | <!--STATS:stars-->349,383<!--/STATS:stars--> |
+| <!--STATS:papers-->934<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+49<!--/STATS:papers_new--> | <!--STATS:repos-->125<!--/STATS:repos--> 个 | <!--STATS:stars-->350,381<!--/STATS:stars--> |
 
-> 最后自动更新：<!--STATS:updated-->2026-11-22<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-11-23<!--/STATS:updated-->
 
 ---
 

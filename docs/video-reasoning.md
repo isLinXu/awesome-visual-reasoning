@@ -75,6 +75,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-20 | **VMSA: Video Memory Skill Agent for Long Video Understanding** | Changin Choi, Jungwon Park et al. | Long-video question answering requires retrieving and integrating relevant evidence from videos… | [📄 2611.27381](https://arxiv.org/abs/2611.27381) `cs.CV` |
 | 2026-11-19 | **ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding** | Yuchen Sun, Siyuan Cheng et al. | Long-form video understanding, as a fundamental yet crucial vision task… | [📄 2611.26024](https://arxiv.org/abs/2611.26024) `cs.AI` |
 | 2026-11-19 | **EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents** | Yutong Guan, Meixing Shi et al. | Although memory-augmented architectures have expanded the ability of large vision-language mode… | [📄 2611.25889](https://arxiv.org/abs/2611.25889) `cs.CV` |
 | 2026-11-19 | **Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding** | Linjia Kang, Binhan Jiang et al. | Traffic scenario understanding requires combining fine-grained visual evidence with spatial and… | [📄 2611.25868](https://arxiv.org/abs/2611.25868) `cs.AI` |
@@ -274,7 +275,6 @@
 | 2026-06-15 | **Training LLMs with Reinforcement Learning over Digital Twin Representations for Reasoning-Intensive Surgical VideoQA** | Yiqing Shen, Han Zhang et al. | Surgical video question answering requires multi-step reasoning across semantic, spatial... | [📄 2606.17279](https://arxiv.org/abs/2606.17279) `cs.CV` |
 | 2026-06-15 | **VL-MemKnG: Hybrid Memory with a Spatio-Temporal Knowledge Graph for Question Answering over Long Egocentric Navigation Trajectories** | Svetlana Lukina, Mohamad Al Mdfaa et al. | Answering navigation-relevant questions over long egocentric videos requires retrieving and org... | [📄 2606.17183](https://arxiv.org/abs/2606.17183) `cs.RO` |
 | 2026-06-13 | **MamBOA: State-Space Architecture for Video Recognition** | Mustafa Bora Çelik | Fine-grained action recognition demands temporal reasoning that general-purpose architectures a... | [📄 2606.15275](https://arxiv.org/abs/2606.15275) `cs.CV` |
-| 2026-06-11 | **Temporal Backtracking Search for Test-time Generative Video Reasoning** | Sejoon Jun, Zheng Ding et al. | While test-time scaling has revolutionized reasoning in large language models... | [📄 2606.13861](https://arxiv.org/abs/2606.13861) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

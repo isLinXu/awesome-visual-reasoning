@@ -68,6 +68,9 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-23 | **Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness** | Xiao-Ming Wu, Kang Liao et al. | Frontier multimodal models exhibit extraordinary generalization in generating robot actions fro… | [📄 2611.31201](https://arxiv.org/abs/2611.31201) [💻](https://github.com/DravenALG/Embo-Harness) 🤗 |
+| 2026-11-22 | **RAVEC: Reward-Aligned Visual Evidence Correction** | Junjie Yang, Rui Qian et al. | Reinforcement learning with verifiable rewards improves multimodal reasoning… | [📄 2611.29142](https://arxiv.org/abs/2611.29142) `cs.CV` |
+| 2026-11-18 | **Seeing the Invisible: How Vision-Language Models Read, Predict and Trace Radio Fields** | Yiyang Zhu, Xin Li et al. | Operating in the physical world requires reasoning beyond what cameras directly capture… | [📄 2611.28123](https://arxiv.org/abs/2611.28123) 🤗 |
 | 2026-11-19 | **WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding** | Changli Tang, Jie Yang et al. | Video understanding, particularly with accompanying audio… | [📄 2611.26409](https://arxiv.org/abs/2611.26409) `cs.CV` [💻](https://github.com/Tencent/WeMM-Video) |
 | 2026-11-18 | **AVTR: Adaptive Multimodal Reasoning with Visual Imagination** | Xiaoqian Shen, Yunyang Xiong et al. | Vision-Language Models increasingly rely on textual reasoning to solve advanced multimodal task… | [📄 2611.24161](https://arxiv.org/abs/2611.24161) [💻](https://github.com/xiaoqian-shen/AVTR) 🤗 |
 | 2026-11-18 | **VisAlloc: Allocating Visual Supervision for On-Policy Self-Distillation** | Haoran Xu, Tian Chen et al. | On-policy self-distillation (OPSD) offers a promising approach to improving visual reasoning in… | [📄 2611.25069](https://arxiv.org/abs/2611.25069) `cs.CV` |
@@ -265,9 +268,6 @@ SFT（图文指令）
 | 2026-08-14 | **MMDynOpt-Agent: Dynamic Optimization for Multimodal Large Language Model Reasoning via Reinforcement Learning** | Wenjin Liu, Haoran Luo et al. | Recently, multimodal large language models (MLLMs) have demonstrated strong potential in visual... | [📄 2608.14026](https://arxiv.org/abs/2608.14026) `cs.CE` |
 | 2026-08-13 | **OmniScientist: An Omni-Modal Omni-Discipline AI Scientist** | Bobo Li, Hao Fei et al. | Recent advances in foundation models have enabled AI scientists to automate increasingly comple... | [📄 2608.13558](https://arxiv.org/abs/2608.13558) `cs.AI` |
 | 2026-08-11 | **Evidence-Grounded Trustworthy Multimodal Reasoning and Evaluation Benchmark in Complex Urban Scenes** | Zhaoyang Wei, Bowen Jiang et al. | While Multimodal Large Language Models (MLLMs) demonstrate impressive performance in benign sce... | [📄 2608.10954](https://arxiv.org/abs/2608.10954) `cs.CV` |
-| 2026-08-11 | **Ex-Omni-2D: Expressive Omni-Modal Dialogue Models with Native Visual Presence** | Haoyu Zhang, Zhipeng Li et al. | Omni-modal dialogue models can understand multimodal inputs and synthesize spoken replies... | [📄 2608.10720](https://arxiv.org/abs/2608.10720) `cs.AI` |
-| 2026-08-11 | **Qwen-MusicAVQA-7B: A Multimodal Model for Music Audio-Visual QA** | Maryam Dehdashti | A common approach to adding audio to a vision-language model is to train or adapt a large omni-... | [📄 2608.11329](https://arxiv.org/abs/2608.11329) `cs.SD` |
-| 2026-08-11 | **Once Poisoned, Arbitrarily Controlled: A Programmable Backdoor in VLMs** | Tao Lin, Gaojie Jin et al. | Existing vision-language model (VLM) backdoors are usually treated as static vulnerabilities: o... | [📄 2608.10959](https://arxiv.org/abs/2608.10959) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

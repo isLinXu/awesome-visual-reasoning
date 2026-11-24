@@ -93,6 +93,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-22 | **More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation** | Xin Zhang, Yushuo Hou et al. | Latent reasoning lets Vision-Language-Action (VLA) models deliberate at a fraction of the cost… | [📄 2611.29339](https://arxiv.org/abs/2611.29339) `cs.RO` |
+| 2026-11-22 | **loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning** | Xiangjing An, Zhibin Jiao et al. | Standard dense visual prediction architectures scale representation capacity by stacking deep f… | [📄 2611.29180](https://arxiv.org/abs/2611.29180) `cs.CV` |
 | 2026-11-19 | **Efficient Latent Reasoning for Vision-Language Model via Dynamics-Aware Quantization and Distillation** | Yanjing Li, Sheng Xu et al. | Efficient chain-of-thought (CoT) reasoning in vision-language models (VLMs) requires reducing b… | [📄 2611.25670](https://arxiv.org/abs/2611.25670) `cs.AI` |
 | 2026-11-19 | **Learning to Think with Images Faithfully via Adaptive Data Selection** | Yu Zhao, Jiaxin Zhang et al. | Thinking with images (TwI) empowers vision-language models (VLMs) to overcome perceptual bottle… | [📄 2611.26199](https://arxiv.org/abs/2611.26199) `cs.CV` |
 | 2026-11-06 | **Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model** | William Xingxu Chen, Alexi Gladstone et al. | Looping is a powerful inductive bias for reasoning… | [📄 2611.08977](https://arxiv.org/abs/2611.08977) [💻](https://github.com/wwillchen/ebr) 🤗 |

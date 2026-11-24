@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T09:30:40Z",
+  "updated": "2026-11-24T11:39:30Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -9250,7 +9250,7 @@
         "agentic-vision"
       ],
       "score": 4.0,
-      "primary_category": "cs.DC",
+      "primary_category": "",
       "first_seen": "2026-11-09"
     },
     "2611.11346": {
@@ -9591,7 +9591,7 @@
         "agentic-vision"
       ],
       "score": 8.0,
-      "primary_category": "cs.CV",
+      "primary_category": "",
       "first_seen": "2026-11-16"
     },
     "2611.20488": {
@@ -9965,7 +9965,7 @@
         "agentic-vision"
       ],
       "score": 7.5,
-      "primary_category": "cs.CV",
+      "primary_category": "",
       "first_seen": "2026-11-18"
     },
     "2611.24867": {
@@ -10275,6 +10275,292 @@
       "score": 13.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-20"
+    },
+    "2611.29339": {
+      "title": "More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29339",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-22"
+    },
+    "2611.29180": {
+      "title": "loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29180",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.30983": {
+      "title": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30983",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-23"
+    },
+    "2611.30170": {
+      "title": "GUI-Q: Task-Sensitive Granularity and Relation-Preserving Quantization for GUI Agents",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30170",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.31198": {
+      "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31198",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-23"
+    },
+    "2611.28558": {
+      "title": "From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28558",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 11.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28564": {
+      "title": "Tool-to-Self: Internalizing Visual Tool Capabilities via Scaffolded Reinforcement Learning",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28564",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28618": {
+      "title": "Distilling Visual Agents from Limited Interaction Experience",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28618",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28202": {
+      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28202",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "",
+      "first_seen": "2026-11-20"
+    },
+    "2611.31022": {
+      "title": "OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31022",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.29901": {
+      "title": "Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.29901",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AR",
+      "first_seen": "2026-11-23"
+    },
+    "2611.29728": {
+      "title": "Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29728",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.29154": {
+      "title": "MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29154",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-22"
+    },
+    "2611.28635": {
+      "title": "LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28635",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28167": {
+      "title": "VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28167",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-20"
+    },
+    "2611.28102": {
+      "title": "VideoGym: An Adaptive RL Environment for Long-Video Agents",
+      "published": "2026-11-17",
+      "url": "https://arxiv.org/abs/2611.28102",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-17"
+    },
+    "2611.31201": {
+      "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31201",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "",
+      "first_seen": "2026-11-23"
+    },
+    "2611.29142": {
+      "title": "RAVEC: Reward-Aligned Visual Evidence Correction",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29142",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.28123": {
+      "title": "Seeing the Invisible: How Vision-Language Models Read, Predict and Trace Radio Fields",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.28123",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "",
+      "first_seen": "2026-11-18"
+    },
+    "2611.31025": {
+      "title": "Token Pruning Needs a Protected Sink Token: Coherent Spatial Aggregation in Vision Transformers",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31025",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.31184": {
+      "title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31184",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.31140": {
+      "title": "HoloSplat: Real-Time Token Streaming for Feed-Forward Human Reconstruction",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31140",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.29327": {
+      "title": "FP-Prune: Rethinking Visual Token Pruning from an Information Gain Perspective",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29327",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.29489": {
+      "title": "CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29489",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.28256": {
+      "title": "FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28256",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-20"
+    },
+    "2611.28124": {
+      "title": "ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.28124",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-18"
     }
   }
 }

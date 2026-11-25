@@ -75,6 +75,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-24 | **TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding** | Qi Lu, Shiyan Tong et al. | Temporal localization in long videos is challenging because brief… | [📄 2611.32410](https://arxiv.org/abs/2611.32410) `cs.CV` |
+| 2026-11-24 | **GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?** | Ce Zhang, Junyi He et al. | Despite strong performance on standard benchmarks… | [📄 2611.33020](https://arxiv.org/abs/2611.33020) `cs.CV` [💻](https://github.com/zhangce01/GRAPE-Bench) |
+| 2026-11-24 | **Factorized Context Attention: From Emulated to Native Grid Probing** | Mohamed Eltahir, Manar Eyad et al. | Models read a book, an hour of video, or an image in one forward pass… | [📄 2611.32423](https://arxiv.org/abs/2611.32423) `cs.CV` [💻](https://github.com/mohammad2012191/FCA) |
 | 2026-11-23 | **OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?** | Liu Yang, Huiyu Duan et al. | Omnidirectional videos (ODVs) capture dynamic environments with a full $360^\circ$ field of vie… | [📄 2611.31022](https://arxiv.org/abs/2611.31022) `cs.CV` |
 | 2026-11-23 | **Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution** | Juhyeong Jin, Hyunjun Cho et al. | During multi-agent video reasoning, model weights and per-agent key-value caches can exceed hig… | [📄 2611.29901](https://arxiv.org/abs/2611.29901) `cs.AR` |
 | 2026-11-22 | **Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs** | Junzhou Chen, Jindong Wang et al. | Reasoning distillation offers a promising approach to transfer temporal reasoning capabilities… | [📄 2611.29728](https://arxiv.org/abs/2611.29728) `cs.CV` |
@@ -272,9 +275,6 @@
 | 2026-06-23 | **EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding** | Yijia Lei, Jinzhao Li et al. | EgoSAT, the first comprehensive benchmark for egocentric video reasoning in streaming settings... | [📄 2606.24422](https://arxiv.org/abs/2606.24422) `cs.CV` |
 | 2026-06-23 | **UniDrive: A Unified Vision-Language and Grounding Framework for Interpretable Risk Understanding in Autonomous Driving** | Xiaowei Gao, Pengxiang Li et al. | Recent multimodal large language models (MLLMs) have shown strong potential for autonomous driv... | [📄 2606.24759](https://arxiv.org/abs/2606.24759) `cs.CV` |
 | 2026-06-23 | **ViTexQA: A Multi-Frame Temporal Perception Dataset for Video Text Question Answering** | Zhentao Guo, Chen Duan et al. | Despite remarkable progress in multimodal understanding... | [📄 2606.24602](https://arxiv.org/abs/2606.24602) `cs.CV` |
-| 2026-06-22 | **VideoLatent: Video-Language Learning via Latent Self-Forcing** | Zi-Yuan Hu, Zicong Tang et al. | Recent advancements in chain-of-thought (CoT) reasoning have shown promise in enhancing video u... | [📄 2606.22870](https://arxiv.org/abs/2606.22870) `cs.CV` |
-| 2026-06-22 | **DBT-Bleed: Dual-Branch Temporal Modeling with Key-Frame Selection for Surgical Bleeding Detection** | Sudhanshu Mishra, Jialang Xu et al. | Intraoperative Adverse Events (IAEs) detection is critical for improving surgical safety... | [📄 2606.22829](https://arxiv.org/abs/2606.22829) `cs.CV` |
-| 2026-06-20 | **Surgical Anatomy Recognition with Context Learning using Foundation Representations** | Ronald L. P. D. de Jong, Tim J. M. Jaspers et al. | Accurate recognition of anatomical structures is essential for safe and effective minimally inv... | [📄 2606.22124](https://arxiv.org/abs/2606.22124) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

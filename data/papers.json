@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T11:39:30Z",
+  "updated": "2026-11-25T10:10:15Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -9250,7 +9250,7 @@
         "agentic-vision"
       ],
       "score": 4.0,
-      "primary_category": "",
+      "primary_category": "cs.DC",
       "first_seen": "2026-11-09"
     },
     "2611.11346": {
@@ -9591,7 +9591,7 @@
         "agentic-vision"
       ],
       "score": 8.0,
-      "primary_category": "",
+      "primary_category": "cs.CV",
       "first_seen": "2026-11-16"
     },
     "2611.20488": {
@@ -9965,7 +9965,7 @@
         "agentic-vision"
       ],
       "score": 7.5,
-      "primary_category": "",
+      "primary_category": "cs.CV",
       "first_seen": "2026-11-18"
     },
     "2611.24867": {
@@ -10361,7 +10361,7 @@
         "agentic-vision"
       ],
       "score": 7.0,
-      "primary_category": "",
+      "primary_category": "cs.AI",
       "first_seen": "2026-11-21"
     },
     "2611.28202": {
@@ -10372,7 +10372,7 @@
         "agentic-vision"
       ],
       "score": 7.0,
-      "primary_category": "",
+      "primary_category": "cs.AI",
       "first_seen": "2026-11-20"
     },
     "2611.31022": {
@@ -10561,6 +10561,226 @@
       "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-18"
+    },
+    "2611.32510": {
+      "title": "GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32510",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32102": {
+      "title": "RISE: Reasoning with Implicit State Embeddings for GUI Agents",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32102",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32097": {
+      "title": "GUI-PRISM: Efficient Action Decoding for GUI Agents",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32097",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32332": {
+      "title": "GUI-WEdit and GUI-SkillEvo: Gradient-Free Adaptation of Small GUI Agents",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32332",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32649": {
+      "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32649",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.31974": {
+      "title": "Coding4Games: Can Modern Coding Agents Play Modern Video Games?",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.31974",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-24"
+    },
+    "2611.29268": {
+      "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29268",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-11-22"
+    },
+    "2611.29150": {
+      "title": "Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images",
+      "published": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29150",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-22"
+    },
+    "2611.28947": {
+      "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28947",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28574": {
+      "title": "EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28574",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-21"
+    },
+    "2611.32410": {
+      "title": "TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32410",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.33020": {
+      "title": "GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33020",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32423": {
+      "title": "Factorized Context Attention: From Emulated to Native Grid Probing",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32423",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32687": {
+      "title": "Are We Rewarding the Wrong Module? Module-Specific Policy Optimization for Multimodal Reinforcement Learning",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32687",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32183": {
+      "title": "ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32183",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32281": {
+      "title": "StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32281",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32147": {
+      "title": "ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32147",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32292": {
+      "title": "VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32292",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-24"
+    },
+    "2611.32617": {
+      "title": "VenusOCR2.0: Towards Efficient and Effective Document Parsing",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32617",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.31954": {
+      "title": "Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.31954",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-24"
     }
   }
 }

@@ -64,6 +64,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-25 | **PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment** | Yuyao Sun, Hongli Yuan et al. | Video large language models incur substantial inference costs from long visual token sequences… | [📄 2611.34521](https://arxiv.org/abs/2611.34521) `cs.CV` |
 | 2026-11-24 | **Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models** | Yifeng Lin, Liuxiang Qiu et al. | Vision-language-action (VLA) models must process continuous streams of visual observations… | [📄 2611.31954](https://arxiv.org/abs/2611.31954) `cs.AI` |
 | 2026-11-23 | **Token Pruning Needs a Protected Sink Token: Coherent Spatial Aggregation in Vision Transformers** | Julian Wyatt, James Willoughby et al. | Vision Transformers (ViTs) are a predominant architecture for computer vision… | [📄 2611.31025](https://arxiv.org/abs/2611.31025) `cs.CV` |
 | 2026-11-23 | **On-Policy Codec Distillation for Efficient All-in-One Video Generation** | Boyang Wang, Kevin Blackburn-Matzen et al. | Modern visual generative models operate on tokens, and every visual asset they receive… | [📄 2611.31184](https://arxiv.org/abs/2611.31184) `cs.CV` |

@@ -21,9 +21,9 @@
 
 | 收录论文 | 近 7 天新论文 | 跟踪仓库 | 累计 star |
 | --: | --: | --: | --: |
-| <!--STATS:papers-->980<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+72<!--/STATS:papers_new--> | <!--STATS:repos-->126<!--/STATS:repos--> 个 | <!--STATS:stars-->352,188<!--/STATS:stars--> |
+| <!--STATS:papers-->991<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+69<!--/STATS:papers_new--> | <!--STATS:repos-->127<!--/STATS:repos--> 个 | <!--STATS:stars-->352,863<!--/STATS:stars--> |
 
-> 最后自动更新：<!--STATS:updated-->2026-11-25<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-11-26<!--/STATS:updated-->
 
 ---
 
@@ -68,7 +68,7 @@
 | 🤖 **Agentic Vision** | 视觉从"看一眼"变成"动起来看" | [agentic-vision.md](docs/agentic-vision.md) | 6 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> 篇 |
 | 🎬 **Video Reasoning** | 从视频问答升级为在时间里推理 | [video-reasoning.md](docs/video-reasoning.md) | 6 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
 | 🌐 **Multimodal Reasoning** | 上面三条赛道共用的地基 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 5 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
-| ⚡ **Efficient Visual Reasoning** | 想得起，也想得便宜 | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 | <!--STATS:cat_efficient-visual-reasoning-->129<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
+| ⚡ **Efficient Visual Reasoning** | 想得起，也想得便宜 | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 | <!--STATS:cat_efficient-visual-reasoning-->130<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
 
 ## 怎么用
 

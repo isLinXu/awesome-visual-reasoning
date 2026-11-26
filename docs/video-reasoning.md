@@ -75,6 +75,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-25 | **Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering** | Cui Yakun, Tiantian Geng et al. | Vision-language models (VLMs) have achieved remarkable progress in video understanding… | [📄 2611.34545](https://arxiv.org/abs/2611.34545) `cs.CV` |
+| 2026-11-24 | **Searching Ultra-Long Videos with Decision Models** | Ce Zhang, Baiqi Li et al. | Understanding ultra-long videos requires retrieving sparse… | [📄 2611.33368](https://arxiv.org/abs/2611.33368) `cs.CV` |
 | 2026-11-24 | **TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding** | Qi Lu, Shiyan Tong et al. | Temporal localization in long videos is challenging because brief… | [📄 2611.32410](https://arxiv.org/abs/2611.32410) `cs.CV` |
 | 2026-11-24 | **GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?** | Ce Zhang, Junyi He et al. | Despite strong performance on standard benchmarks… | [📄 2611.33020](https://arxiv.org/abs/2611.33020) `cs.CV` [💻](https://github.com/zhangce01/GRAPE-Bench) |
 | 2026-11-24 | **Factorized Context Attention: From Emulated to Native Grid Probing** | Mohamed Eltahir, Manar Eyad et al. | Models read a book, an hour of video, or an image in one forward pass… | [📄 2611.32423](https://arxiv.org/abs/2611.32423) `cs.CV` [💻](https://github.com/mohammad2012191/FCA) |
@@ -273,8 +275,6 @@
 | 2026-06-23 | **SER: Learning to Ground Video Reasoning with Semantic Evidence Rewards** | Sheng Xia, Zhengqin Lai et al. | Video MLLMs often struggle with fine-grained spatio-temporal reasoning... | [📄 2606.24726](https://arxiv.org/abs/2606.24726) `cs.CV` |
 | 2026-06-23 | **EG-VQA: Benchmarking Verifiable Video Question Answering with Grounded Temporal Evidence** | Linpeng Huang, Weixing Chen et al. | Recent advances in Video Large Language Models (Video-LLMs) have yielded promising performance... | [📄 2606.24797](https://arxiv.org/abs/2606.24797) `cs.CV` |
 | 2026-06-23 | **EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding** | Yijia Lei, Jinzhao Li et al. | EgoSAT, the first comprehensive benchmark for egocentric video reasoning in streaming settings... | [📄 2606.24422](https://arxiv.org/abs/2606.24422) `cs.CV` |
-| 2026-06-23 | **UniDrive: A Unified Vision-Language and Grounding Framework for Interpretable Risk Understanding in Autonomous Driving** | Xiaowei Gao, Pengxiang Li et al. | Recent multimodal large language models (MLLMs) have shown strong potential for autonomous driv... | [📄 2606.24759](https://arxiv.org/abs/2606.24759) `cs.CV` |
-| 2026-06-23 | **ViTexQA: A Multi-Frame Temporal Perception Dataset for Video Text Question Answering** | Zhentao Guo, Chen Duan et al. | Despite remarkable progress in multimodal understanding... | [📄 2606.24602](https://arxiv.org/abs/2606.24602) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

@@ -71,6 +71,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-25 | **EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning** | Ting Lei, Yu Chen et al. | Hallucinations in multimodal large language models (MLLMs) often arise from visual assumptions… | [📄 2611.33706](https://arxiv.org/abs/2611.33706) `cs.AI` |
+| 2026-11-25 | **ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding** | Xinyi Wu, Rongxin Gao et al. | Industrial anomaly detection (IAD), the task of identifying and localizing deviations from norm… | [📄 2611.34591](https://arxiv.org/abs/2611.34591) `cs.CV` |
 | 2026-11-24 | **RISE: Reasoning with Implicit State Embeddings for GUI Agents** | Enqi Liu, Zhi Gao et al. | Graphical user interface (GUI) agents translate user instructions and screenshots into executab… | [📄 2611.32102](https://arxiv.org/abs/2611.32102) `cs.CV` |
 | 2026-11-24 | **GUI-PRISM: Efficient Action Decoding for GUI Agents** | Enqi Liu, Zhi Gao et al. | Graphical user interface (GUI) agents translate screenshots and user instructions into executab… | [📄 2611.32097](https://arxiv.org/abs/2611.32097) `cs.CV` |
 | 2026-11-24 | **GUI-WEdit and GUI-SkillEvo: Gradient-Free Adaptation of Small GUI Agents** | Haixia Bi, Yingtian Chen et al. | Small graphical user interface (GUI) agents can execute desktop workflows… | [📄 2611.32332](https://arxiv.org/abs/2611.32332) `cs.CV` |
@@ -269,8 +271,6 @@
 | 2026-08-06 | **The Illusion of Visual Tool-Use: A Causal Audit of Thinking with Images** | Zhiheng Wang, Bo Peng et al. | The "thinking-with-images" paradigm equips multimodal LLMs with active visual operations such a... | [📄 2608.06270](https://arxiv.org/abs/2608.06270) `cs.AI` |
 | 2026-08-06 | **Q-Reflector: Learning GUI Action Reflection with Generated Conditions** | Linqiang Guo, Wei Liu et al. | Mobile GUI agents require accurate action reflection for reliable long-horizon execution... | [📄 2608.05587](https://arxiv.org/abs/2608.05587) `cs.AI` |
 | 2026-08-06 | **VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing** | Ziyun Zeng, Zixuan Wang et al. | Evaluating generated videos remains challenging because existing benchmarks rely on fixed evalu... | [📄 2608.05485](https://arxiv.org/abs/2608.05485) `cs.CV` |
-| 2026-08-05 | **"Allow" to Achieve, Over-Privileged Inadvertently: The Unintended Cost of Task-Completion-Driven Pop-up Decisions in Mobile GUI Agents** | Dongsheng Chen, Yuxuan Li et al. | Mobile GUI agents routinely encounter system permission dialogs during task execution... | [📄 2608.04755](https://arxiv.org/abs/2608.04755) `cs.CR` |
-| 2026-08-05 | **FocusMem: Factorizing Content, Readout, and Trust in Latent GUI Memory** | Zhuoran Zhang, Bowen Li et al. | GUI agents must remember both useful experience from earlier tasks and unfinished progress in t... | [📄 2608.04530](https://arxiv.org/abs/2608.04530) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

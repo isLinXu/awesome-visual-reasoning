@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T10:10:15Z",
+  "updated": "2026-11-26T09:52:46Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10781,6 +10781,127 @@
       "score": 6.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-11-24"
+    },
+    "2611.33706": {
+      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.33706",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-25"
+    },
+    "2611.34591": {
+      "title": "ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34591",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.34545": {
+      "title": "Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34545",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.33368": {
+      "title": "Searching Ultra-Long Videos with Decision Models",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33368",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.33751": {
+      "title": "VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.33751",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 11.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.34681": {
+      "title": "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34681",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.34935": {
+      "title": "Can image generation help visual reasoning? An empirical study",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34935",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-11-25"
+    },
+    "2611.33903": {
+      "title": "RelPRM: Grounding Visual Process Reward Models in Relational Evidence",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.33903",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.33437": {
+      "title": "ViCARD: Visual Credit Assignment with Reward-Gated Distillation for Multimodal Reasoning",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33437",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.33452": {
+      "title": "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33452",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.34521": {
+      "title": "PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34521",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
     }
   }
 }

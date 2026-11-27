@@ -108,7 +108,10 @@ def main() -> int:
     args = parser.parse_args()
 
     config = load_config()
-    files = [ROOT / "README.md", ROOT / "CONTRIBUTING.md"]
+    files = [ROOT / "README.md"]
+    if (ROOT / "README_zh.md").exists():
+        files.append(ROOT / "README_zh.md")
+    files.append(ROOT / "CONTRIBUTING.md")
     files += [DOCS / Path(c["doc"]).name for c in config["categories"]]
     files += [DOCS / "projects.md", DOCS / "digest.md"]
 

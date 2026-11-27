@@ -35,7 +35,7 @@ PAPER_STORE = DATA / "papers.json"
 REPO_STORE = DATA / "repos.json"
 STATS_PATH = DATA / "stats.json"
 DIGEST = DOCS / "digest.md"
-README = ROOT / "README.md"
+READMES = [ROOT / "README.md", ROOT / "README_zh.md"]
 
 
 def days_ago_str(days: int) -> str:
@@ -204,9 +204,12 @@ def main() -> int:
     if not args.dry_run:
         write_if_changed(DIGEST, "\n".join(lines))
 
-    # ── README 数字刷新 ──
-    if README.exists():
-        content = README.read_text(encoding="utf-8")
+    # ── README 数字刷新（同步更新英文默认与中文版）──
+    updated_readmes: List[str] = []
+    for readme_path in READMES:
+        if not readme_path.exists():
+            continue
+        content = readme_path.read_text(encoding="utf-8")
         content = replace_marked(content, "papers", f"{len(papers):,}")
         content = replace_marked(content, "papers_new", f"+{new_total:,}")
         content = replace_marked(content, "repos", f"{len(repo_list):,}")
@@ -215,13 +218,14 @@ def main() -> int:
         for cid, n in doc_rows.items():
             content = replace_marked(content, f"cat_{cid}", f"{n:,}")
         if not args.dry_run:
-            write_if_changed(README, content)
+            write_if_changed(readme_path, content)
+        updated_readmes.append(readme_path.name)
 
     log(f"论文 {len(papers):,}（文档内 {total_doc_rows:,}）｜近 {args.digest_days} 天新增 {new_total:,}")
     log(f"仓库 {len(repo_list):,}（总 star {total_stars:,}）｜增速榜 {len(movers)} 个")
     for cid, d in stats["categories"].items():
         log(f"  · {cid}: 库内 {d['papers']:,} / 文档 {d['rows_in_doc']:,} / 7 日新增 {d['papers_new_7d']}")
-    log(f"已更新: {STATS_PATH.name}, {DIGEST.name}, README.md")
+    log(f"已更新: {', '.join([STATS_PATH.name, DIGEST.name] + updated_readmes)}")
     return 0
 
 

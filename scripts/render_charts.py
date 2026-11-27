@@ -217,24 +217,24 @@ def render_banner(theme_name: str, theme: Dict[str, str], d: Dict[str, Any]) -> 
             f'fill="{TRACK_COLORS.get(tid, theme["muted"])}"/>'
         )
 
-    # 左：一句话定位（不重复 h1 的仓库名，避免视觉冗余）
+    # 左：学术定位（不重复 h1 的仓库名，避免视觉冗余）
     out.append(
-        f'<text x="48" y="62" font-size="27" font-weight="700" fill="{theme["fg"]}" '
-        f'letter-spacing="-0.4">模型是怎么在视觉上思考的</text>'
+        f'<text x="48" y="62" font-size="25" font-weight="700" fill="{theme["fg"]}" '
+        f'letter-spacing="-0.4">Visual Reasoning · Literature Observatory</text>'
     )
     out.append(
         f'<text x="49" y="88" font-size="13" fill="{theme["muted"]}">'
-        f"每天从 arXiv 与 GitHub 抓取 · 打分归类 · 去重排序 · 自动提交</text>"
+        f"Daily arXiv, HuggingFace &amp; GitHub ingestion · Tiered scoring · Automated curation</text>"
     )
 
     # 右：三个关键数字，横排右对齐
     right = W - 48
     stats = [
-        (f"{d['papers_total']:,}", "篇论文"),
-        (f"{d['repos_total']:,}", "个项目"),
-        (f"{d['stars_total'] / 1000:.0f}k", "累计 star"),
+        (f"{d['papers_total']:,}", "Papers"),
+        (f"{d['repos_total']:,}", "Repositories"),
+        (f"{d['stars_total'] / 1000:.0f}k", "Total Stars"),
     ]
-    cell_w = 104
+    cell_w = 112
     for i, (value, label) in enumerate(reversed(stats)):
         cx = right - i * cell_w
         out.append(f'<text x="{cx}" y="62" font-size="25" font-weight="700" text-anchor="end" '
@@ -271,11 +271,11 @@ def render_trend(theme_name: str, theme: Dict[str, str], d: Dict[str, Any]) -> s
     step = max(20, ((peak // 20) + 1) * 20 / 4)
     y_max = step * 4
 
-    out = svg_open(W, H, theme, "近 12 周论文发布趋势")
+    out = svg_open(W, H, theme, f"Weekly arXiv Publication Trend (Last {len(weeks)} Weeks)")
     out.append(f'<text x="{left}" y="34" font-size="16" font-weight="600" fill="{theme["fg"]}">'
-               f"近 {len(weeks)} 周论文发布趋势</text>")
+               f"{len(weeks)}-Week Publication Trend</text>")
     out.append(f'<text x="{left}" y="56" font-size="12" fill="{theme["muted"]}">'
-               f"按赛道堆叠 · 数据来自 arXiv，每周一为起点</text>")
+               f"Stacked by research track · Source: arXiv (weeks starting Monday)</text>")
 
     # 网格 + y 轴刻度
     for i in range(5):
@@ -344,11 +344,11 @@ def render_distribution(theme_name: str, theme: Dict[str, str], d: Dict[str, Any
     bar_w = W - bar_x - value_w - 32
 
     total = sum(d["track_total"].values()) or 1
-    out = svg_open(W, H, theme, "赛道论文分布")
+    out = svg_open(W, H, theme, "Corpus Distribution Across Research Tracks")
     out.append(f'<text x="24" y="32" font-size="16" font-weight="600" fill="{theme["fg"]}">'
-               f"五条赛道的论文占比</text>")
+               f"Corpus Distribution Across Research Tracks</text>")
     out.append(f'<text x="24" y="52" font-size="12" fill="{theme["muted"]}">'
-               f"共 {d['papers_total']:,} 篇 · 一篇论文可同时属于多条赛道</text>")
+               f"{d['papers_total']:,} indexed papers · Multi-track attribution supported</text>")
 
     peak = max(d["track_total"].values(), default=1)
     for i, tid in enumerate(d["order"]):

@@ -67,24 +67,22 @@ By pairing a **declarative research taxonomy** with a **reproducible three-stage
 
 ```mermaid
 flowchart TB
-    F["🌐 Multimodal Reasoning Foundations<br/>RLVR · Process Reward Models (PRM) · Test-Time Scaling · Omni-Modal Architectures"]
+    F["🌐 Multimodal Reasoning Foundations<br/>RLVR · GRPO · Process Reward Models (PRM)<br/>Test-Time Scaling · Omni-Modal Architectures"]
 
-    L["🧠 Latent Visual Reasoning<br/>Continuous Latent States · Supervised Latent Tokens · Visual Intermediates"]
-    A["🤖 Agentic Vision<br/>Active Perception · GUI / Computer-Use · Visual Tool Invocation"]
-    V["🎬 Video Reasoning<br/>Temporal Causal Inference · Long-Video Memory · Streaming Reasoning"]
+    subgraph Core ["Core Visual Reasoning Paradigms"]
+        direction LR
+        L["🧠 Latent Visual Reasoning<br/>Continuous hidden states<br/>Supervised latent tokens<br/>Visual intermediate states"]
+        A["🤖 Agentic Vision<br/>Active perception loops<br/>GUI / computer-use agents<br/>Visual tool invocation"]
+        V["🎬 Video Reasoning<br/>Temporal causal inference<br/>Long-video memory<br/>Streaming online reasoning"]
 
-    E["⚡ Efficient Visual Reasoning (Cross-Cutting Axis)<br/>Visual Token Pruning & Merging · Dynamic Resolution · Thinking Budget & Early Stopping"]
+        L <-->|"Implicit ↔ Explicit"| A
+        A <-->|"Active ↔ Temporal"| V
+    end
 
-    F --> L
-    F -- "Training paradigms, reward signals & evaluation substrate" --> A
-    F --> V
+    E["⚡ Efficient Visual Reasoning (Cross-Cutting Axis)<br/>Visual Token Pruning / Merging · Dynamic Resolution<br/>Thinking Budget Control · Adaptive Early Stopping"]
 
-    L <-->|"Implicit state ↔ Explicit tool use"| A
-    A <-->|"Active retrieval ↔ Temporal rollout"| V
-
-    L --> E
-    A -- "Shared bottleneck: visual token & inference compute budget" --> E
-    V --> E
+    F -->|"Shared training paradigms · reward signals · benchmarks"| Core
+    Core -->|"Shared visual token / test-time compute bottleneck"| E
 
     classDef foundation fill:#ECFEFF,stroke:#06B6D4,stroke-width:2px,color:#0F172A
     classDef latent fill:#F5F3FF,stroke:#8B5CF6,stroke-width:2px,color:#0F172A
@@ -97,6 +95,8 @@ flowchart TB
     class A agentic
     class V video
     class E efficient
+
+    style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 ### Track Overview & Indexed Coverage
@@ -241,41 +241,63 @@ awesome-visual-reasoning/
 ## Automated Curation and Scoring Pipeline
 
 ```mermaid
-flowchart LR
-    T["⏰ Daily Schedule<br/>GitHub Actions<br/>01:30 UTC"]
-
-    subgraph Ingestion ["1. Multi-Source Ingestion"]
-        direction TB
-        A["fetch_arxiv.py<br/>arXiv API + HF Daily"]
-        G["track_github.py<br/>Seed Check + Search"]
+flowchart TB
+    subgraph Entry ["1. Orchestration and Declarative Config"]
+        direction LR
+        CFG(["⚙️ config/taxonomy.yml<br/>Queries · Weights · Blocklist"])
+        TRG(["⏰ GitHub Actions<br/>Daily 01:30 UTC / Manual"])
+        CFG -.->|"configures"| TRG
     end
 
-    subgraph Curation ["2. Filtering, Scoring & State"]
+    subgraph LitPipe ["2a. Literature Ingestion and Curation"]
         direction TB
-        P["Negative Exclusion → Modality Anchor<br/>→ Weighted Scoring → JSON Dedupe"]
-        R["Daily Star Snapshots<br/>→ 7d / 30d Velocity"]
+        FA["fetch_arxiv.py · seed_classics.py<br/>arXiv API · HF Daily · Classics Check"]
+        GATE["Three-Stage Quality Gate<br/>Exclusion → Anchor → Tiered Score"]
+        DBP[("data/papers.json<br/>+ docs/*.md tables")]
+        FA --> GATE --> DBP
     end
 
-    subgraph Synthesis ["3. Synthesis & Rendering"]
+    subgraph RepoPipe ["2b. Open-Source Ecosystem Tracking"]
         direction TB
-        M["update_metadata.py<br/>Stats Sync + Digest"]
-        C["render_charts.py<br/>Light/Dark Vector SVGs"]
+        TG["track_github.py<br/>Seed Repos · Keyword Search"]
+        VEL["Precision and Velocity Engine<br/>Blocklist · 7d / 30d Star Δ"]
+        DBR[("data/repos.json<br/>+ docs/projects.md")]
+        TG --> VEL --> DBR
     end
 
-    V["check_md.py<br/>Tables / Links / Markers<br/>→ Idempotent Commit"]
+    subgraph Synth ["3. Synthesis, Rendering and Integrity Gate"]
+        direction LR
+        UM["update_metadata.py<br/>EN / ZH READMEs<br/>Digest · stats.json"]
+        RC["render_charts.py<br/>Light / Dark<br/>Vector SVGs"]
+        CHK(["check_md.py<br/>Tables · Links · SVGs<br/>→ Idempotent Commit"])
+        UM --> RC --> CHK
+    end
 
-    T --> A & G
-    A --> P --> M
-    G --> R --> M
-    M --> C --> V
+    Entry --> LitPipe
+    Entry --> RepoPipe
+    LitPipe --> Synth
+    RepoPipe --> Synth
 
+    classDef config fill:#F5F3FF,stroke:#8B5CF6,stroke-width:1.5px,color:#0F172A
     classDef trigger fill:#F8FAFC,stroke:#64748B,stroke-width:1.5px,color:#0F172A
-    classDef stage fill:#EFF6FF,stroke:#3B82F6,stroke-width:1.5px,color:#0F172A
-    classDef verify fill:#ECFDF5,stroke:#10B981,stroke-width:1.5px,color:#0F172A
+    classDef paper fill:#EFF6FF,stroke:#3B82F6,stroke-width:1.5px,color:#0F172A
+    classDef repo fill:#FFFBEB,stroke:#F59E0B,stroke-width:1.5px,color:#0F172A
+    classDef store fill:#ECFEFF,stroke:#06B6D4,stroke-width:1.5px,color:#0F172A
+    classDef synth fill:#F1F5F9,stroke:#475569,stroke-width:1.5px,color:#0F172A
+    classDef verify fill:#ECFDF5,stroke:#10B981,stroke-width:2px,color:#0F172A
 
-    class T trigger
-    class A,G,P,R,M,C stage
-    class V verify
+    class CFG config
+    class TRG trigger
+    class FA,GATE paper
+    class TG,VEL repo
+    class DBP,DBR store
+    class UM,RC synth
+    class CHK verify
+
+    style Entry fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style LitPipe fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style RepoPipe fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style Synth fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 ### Classification & Weighted Scoring Specification

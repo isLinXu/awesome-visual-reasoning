@@ -69,24 +69,22 @@
 
 ```mermaid
 flowchart TB
-    F["🌐 Multimodal Reasoning · 多模态推理底座<br/>RLVR · 过程奖励模型 (PRM) · 测试时扩展 · Omni-Modal 统一架构"]
+    F["🌐 多模态推理底座 · Multimodal Reasoning<br/>RLVR / GRPO · 过程奖励模型 (PRM)<br/>测试时计算扩展 · Omni-Modal 统一架构"]
 
-    L["🧠 Latent Visual Reasoning<br/>潜在视觉推理<br/>连续隐状态 · 隐 Token 监督 · 视觉中间态"]
-    A["🤖 Agentic Vision<br/>智能体视觉<br/>主动感知 · GUI / Computer-Use · 视觉工具调用"]
-    V["🎬 Video Reasoning<br/>视频推理<br/>时序因果推演 · 长视频记忆 · 流式在线推理"]
+    subgraph Core ["核心视觉推理范式"]
+        direction LR
+        L["🧠 潜在视觉推理<br/>Latent Visual Reasoning<br/>连续隐状态 · 隐 Token<br/>视觉中间态推理"]
+        A["🤖 智能体视觉<br/>Agentic Vision<br/>主动感知闭环 · GUI 交互<br/>视觉工具调用"]
+        V["🎬 视频推理<br/>Video Reasoning<br/>时序因果推演 · 长视频记忆<br/>流式在线推理"]
 
-    E["⚡ Efficient Visual Reasoning · 视觉推理效率（横切约束）<br/>视觉 Token 剪枝与归并 · 动态分辨率 · Thinking Budget 与早停控制"]
+        L <-->|"内隐 ↔ 外显"| A
+        A <-->|"主动检索 ↔ 时序"| V
+    end
 
-    F --> L
-    F -- "提供训练范式、奖励信号与评测基座" --> A
-    F --> V
+    E["⚡ 视觉推理效率 · Efficient Visual Reasoning（横切约束）<br/>视觉 Token 剪枝与归并 · 动态分辨率<br/>Thinking Budget 控制 · 自适应早停"]
 
-    L <-->|"内隐表征 ↔ 外显工具"| A
-    A <-->|"主动检索 ↔ 时序展开"| V
-
-    L --> E
-    A -- "共同瓶颈：视觉 Token 与推理计算预算" --> E
-    V --> E
+    F -->|"提供共性训练范式 · 奖励信号 · 评测基座"| Core
+    Core -->|"共同受限于视觉 Token 与测试时计算预算"| E
 
     classDef foundation fill:#ECFEFF,stroke:#06B6D4,stroke-width:2px,color:#0F172A
     classDef latent fill:#F5F3FF,stroke:#8B5CF6,stroke-width:2px,color:#0F172A
@@ -99,6 +97,8 @@ flowchart TB
     class A agentic
     class V video
     class E efficient
+
+    style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 ### 分支定位与收录概览
@@ -243,41 +243,63 @@ awesome-visual-reasoning/
 ## 自动化文献追踪与评分管线
 
 ```mermaid
-flowchart LR
-    T["⏰ 定时触发<br/>GitHub Actions<br/>Daily 01:30 UTC"]
-
-    subgraph Ingestion ["1. 多源数据采集"]
-        direction TB
-        A["fetch_arxiv.py<br/>arXiv API + HF Daily"]
-        G["track_github.py<br/>种子校验 + 关键词检索"]
+flowchart TB
+    subgraph Entry ["1. 调度触发与声明式配置"]
+        direction LR
+        CFG(["⚙️ config/taxonomy.yml<br/>检索式 · 评分权重 · 黑名单"])
+        TRG(["⏰ GitHub Actions<br/>每日 01:30 UTC / 手动触发"])
+        CFG -.->|"驱动配置"| TRG
     end
 
-    subgraph Curation ["2. 过滤、评分与持久化"]
+    subgraph LitPipe ["2a. 文献采集与质量门控"]
         direction TB
-        P["负向域剔除 → 模态锚定<br/>→ 加权评分 → JSON 去重"]
-        R["每日 Star 快照累积<br/>→ 7d / 30d 增速计算"]
+        FA["fetch_arxiv.py · seed_classics.py<br/>arXiv API · HF Daily · 奠基校验"]
+        GATE["三阶段质量门控<br/>负向剔除 → 模态锚定 → 分层评分"]
+        DBP[("data/papers.json<br/>+ docs/*.md 文献表")]
+        FA --> GATE --> DBP
     end
 
-    subgraph Synthesis ["3. 文档与图表合成"]
+    subgraph RepoPipe ["2b. 开源生态快照追踪"]
         direction TB
-        M["update_metadata.py<br/>统计刷新 + 自动周报"]
-        C["render_charts.py<br/>双主题 SVG 矢量图表"]
+        TG["track_github.py<br/>种子校验 · 关键词检索"]
+        VEL["精确去噪与增速引擎<br/>黑名单过滤 · 7d / 30d Star Δ"]
+        DBR[("data/repos.json<br/>+ docs/projects.md")]
+        TG --> VEL --> DBR
     end
 
-    V["check_md.py<br/>表格 / 链接 / 标记自检<br/>→ 幂等自动提交"]
+    subgraph Synth ["3. 统计合成、渲染与自检"]
+        direction LR
+        UM["update_metadata.py<br/>中英 README 同步<br/>自动周报 · stats.json"]
+        RC["render_charts.py<br/>浅色 / 深色<br/>矢量 SVG 图表"]
+        CHK(["check_md.py<br/>表格 · 链接 · SVG<br/>→ 幂等自动提交"])
+        UM --> RC --> CHK
+    end
 
-    T --> A & G
-    A --> P --> M
-    G --> R --> M
-    M --> C --> V
+    Entry --> LitPipe
+    Entry --> RepoPipe
+    LitPipe --> Synth
+    RepoPipe --> Synth
 
+    classDef config fill:#F5F3FF,stroke:#8B5CF6,stroke-width:1.5px,color:#0F172A
     classDef trigger fill:#F8FAFC,stroke:#64748B,stroke-width:1.5px,color:#0F172A
-    classDef stage fill:#EFF6FF,stroke:#3B82F6,stroke-width:1.5px,color:#0F172A
-    classDef verify fill:#ECFDF5,stroke:#10B981,stroke-width:1.5px,color:#0F172A
+    classDef paper fill:#EFF6FF,stroke:#3B82F6,stroke-width:1.5px,color:#0F172A
+    classDef repo fill:#FFFBEB,stroke:#F59E0B,stroke-width:1.5px,color:#0F172A
+    classDef store fill:#ECFEFF,stroke:#06B6D4,stroke-width:1.5px,color:#0F172A
+    classDef synth fill:#F1F5F9,stroke:#475569,stroke-width:1.5px,color:#0F172A
+    classDef verify fill:#ECFDF5,stroke:#10B981,stroke-width:2px,color:#0F172A
 
-    class T trigger
-    class A,G,P,R,M,C stage
-    class V verify
+    class CFG config
+    class TRG trigger
+    class FA,GATE paper
+    class TG,VEL repo
+    class DBP,DBR store
+    class UM,RC synth
+    class CHK verify
+
+    style Entry fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style LitPipe fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style RepoPipe fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style Synth fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 ### 文献分类与加权评分机制

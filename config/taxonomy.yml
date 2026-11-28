@@ -103,6 +103,9 @@ categories:
       - {id: "2509.24251", expect: "latent visual reasoning", note: "把隐推理正式搬到视觉域的代表作，确立了'隐视觉推理'这一提法"}
       - {id: "2406.09403", expect: "visual sketchpad", note: "把草图/标注当视觉思维链，隐视觉派最直观的范式"}
       - {id: "2501.07542", expect: "visualization-of-thought", note: "多模态可视化思维链：先在心里'画出'中间图再推理"}
+      - {id: "2502.12134", expect: "softcot", note: "软思维链（SoftCoT）：用轻量辅助模型生成连续隐思考 token，开启免全量微调隐推理路线"}
+      - {id: "2505.22525", expect: "thinking with generated images", note: "原生图像生成辅助思考的代表作：验证在多步推理中生成视觉中间态的可行性"}
+      - {id: "2506.17218", expect: "machine mental imagery", note: "Mirage：用隐式视觉 token 在多模态推理中构建机器心理意象，连接隐状态与视觉表征"}
       - {id: "2506.23918", expect: "thinking with images", note: "综述：系统梳理'用图像思考'的谱系、方法与开放问题，入门首选"}
     keywords:
       strong:
@@ -156,6 +159,11 @@ categories:
       - {id: "2312.08914", expect: "cogagent", note: "早期 GUI 视觉 agent 的代表，确立了高分辨率屏幕理解的必要性"}
       - {id: "2411.17465", expect: "showui", note: "轻量视觉-语言-行动模型，展示 UI 引导的 token 选择策略"}
       - {id: "2403.12966", expect: "chain-of-spot", note: "按需放大局部区域的交互式视觉推理，'主动看'的最早范式之一"}
+      - {id: "2503.21620", expect: "ui-r1", note: "将 R1 式强化学习率先引入 GUI 动作预测，展示小样本 RL 在屏幕交互中的高效率"}
+      - {id: "2504.00906", expect: "agent s2", note: "组合式通专协同 CUA 框架（Mixture-of-Grounding + 层次规划），刷新 OSWorld 标杆"}
+      - {id: "2504.10458", expect: "gui-r1", note: "跨桌面/网页/移动端的通用 R1 式 GUI-VLA 模型，确立统一动作空间 GRPO 范式"}
+      - {id: "2505.14362", expect: "deepeyes", note: "无冷启动 SFT 的端到端 RL 框架，激励模型自主调用裁剪/放大执行'用图思考'"}
+      - {id: "2505.15966", expect: "pixel reasoner", note: "好奇心驱动的像素空间 RL（zoom-in / 选帧），系统验证像素级主动推理增益"}
     keywords:
       strong:
         - "agentic vision"
@@ -208,6 +216,9 @@ categories:
       - {id: "2408.10188", expect: "longvila", note: "长上下文视频建模的系统性工程：从训练并行到数据配比"}
       - {id: "2501.13826", expect: "video-mmmu", note: "视频中的知识获取评测，把'看视频学习'单独量化"}
       - {id: "2403.11481", expect: "videoagent", note: "记忆增强的视频 agent：主动检索关键帧而非全量喂入"}
+      - {id: "2503.00540", expect: "rekv", note: "面向流式视频问答的上下文 KV-Cache 检索（ReKV），奠定流式长视频记忆检索范式"}
+      - {id: "2503.21776", expect: "video-r1", note: "提出时序感知 T-GRPO，将 R1 式可验证强化学习系统推广至视频推理"}
+      - {id: "2504.06958", expect: "videochat-r1", note: "通过多任务强化微调（RFT）显著强化视频时空定位与感知推理能力"}
     keywords:
       strong:
         - "video reasoning"
@@ -256,6 +267,13 @@ categories:
       - {id: "2404.12390", expect: "blink", note: "揭示 VLM 视觉感知短板的经典分析：人类一眼就会，模型却错"}
       - {id: "2406.18521", expect: "charxiv", note: "真实论文图表理解，专打细粒度科学图表读取"}
       - {id: "2403.09611", expect: "mm1", note: "系统消融多模态预训练的配方，理解'为什么这样训'必读"}
+      - {id: "2412.05271", expect: "internvl2.5", note: "首个在 MMMU 突破 70% 的开源多模态模型系列，系统探索模型/数据与测试时扩展"}
+      - {id: "2502.13923", expect: "qwen2.5-vl", note: "原生动态分辨率与绝对时间编码的代表作，成为 2025–2026 多模态 RLVR 与 Agent 公共底座"}
+      - {id: "2503.01785", expect: "visual-rft", note: "视觉强化微调（Visual-RFT）：将可验证奖励扩展至检测/分类/细粒度定位等视觉任务"}
+      - {id: "2503.06749", expect: "vision-r1", note: "冷启动 CoT + 渐进式思考抑制训练（PTST），2025 多模态 R1 浪潮早期标志作"}
+      - {id: "2503.07365", expect: "mm-eureka", note: "大规模规则化强化学习探索多模态'顿悟时刻'，确立开源多模态 RLVR 训练基线"}
+      - {id: "2503.10615", expect: "r1-onevision", note: "通过跨模态形式化表征推进通用多模态深度推理"}
+      - {id: "2504.08837", expect: "vl-rethinker", note: "选择性样本回放与强制反思机制，将开源模型 MathVista 推升至 80%+"}
     keywords:
       strong:
         - "multimodal reasoning"
@@ -299,7 +317,12 @@ categories:
     classics:
       - {id: "2403.06764", expect: "image is worth 1/2 tokens", note: "视觉 token 剪枝的开创性工作：图像 token 的注意力极稀疏，砍掉大部分几乎不掉点"}
       - {id: "2403.15388", expect: "prumerge", note: "自适应 token 归并，把'压多少'交给数据决定而非固定比例"}
+      - {id: "2410.04417", expect: "sparsevlm", note: "文本引导的无训练视觉 token 稀疏化与回收机制，高效 VLM 推理重要基线"}
+      - {id: "2410.17247", expect: "pyramiddrop", note: "金字塔式逐层冗余削减，系统验证不同 LLM 深度对视觉 token 的差异化需求"}
+      - {id: "2412.04467", expect: "visionzip", note: "视觉编码器侧主导 token 压缩，与文本无关即可大幅降低下游预填充开销"}
+      - {id: "2412.13303", expect: "fastvlm", note: "混合高效视觉编码器设计，从视觉侧源头显著降低高分辨率编码延迟"}
       - {id: "2502.10954", expect: "overthinking", note: "测试时学会'停止思考'，多模态过度思考治理的代表"}
+      - {id: "2503.02175", expect: "divprune", note: "将视觉 token 剪枝形式化为最大最小多样性问题（MMDP），高压缩率下显著优于纯注意力剪枝"}
     keywords:
       strong:
         - "visual token compression"

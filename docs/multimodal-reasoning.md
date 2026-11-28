@@ -68,6 +68,7 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-25 | **Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models** | Dezhi Luo, Fengyuan Yu et al. | Video generation models are increasingly evaluated as visual reasoners: given a first frame and… | [📄 2611.34813](https://arxiv.org/abs/2611.34813) 🤗 |
 | 2026-11-25 | **VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates** | Mingyu Su, Wei Wu et al. | Multimodal large language models (MLLMs) have made substantial progress in visual reasoning… | [📄 2611.33751](https://arxiv.org/abs/2611.33751) `cs.CV` |
 | 2026-11-25 | **Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models** | Kyungmin Min, Soyeon Kim et al. | Answering a knowledge-based visual question requires first recognizing the entity in the image… | [📄 2611.34681](https://arxiv.org/abs/2611.34681) `cs.CV` |
 | 2026-11-25 | **Can image generation help visual reasoning? An empirical study** | Xueyang Yu, Yifan Jing et al. | Language models think in words; then multimodal models might think in images… | [📄 2611.34935](https://arxiv.org/abs/2611.34935) `cs.LG` |
@@ -267,7 +268,6 @@ SFT（图文指令）
 | 2026-08-26 | **VBVR-Pro: A Scalable and Verifiable Suite for Native Visual Reasoning** | Junxiang Xu, Ruisi Wang et al. | Native visual reasoning treats visual generation as the medium of reasoning itself: visual stat... | [📄 2608.26105](https://arxiv.org/abs/2608.26105) `cs.CV` |
 | 2026-08-24 | **Read-Best Is Not Steer-Best: A Probing--Steering Layer Dissociation in Omni-Modal Large Language Models** | Yibo Wang, Jisheng Dang et al. | Omni-modal large language models integrate text, audio... | [📄 2609.22135](https://arxiv.org/abs/2609.22135) `cs.CL` |
 | 2026-08-23 | **Think with Structured Grounding: Perceptual Reinforcement Learning for Chart and Visual-Tabular Understanding** | Changjiang Jiang, Qiannian Zhao et al. | Multimodal Large Language Models (MLLMs) capable of thinking with images often rely on external... | [📄 2608.22429](https://arxiv.org/abs/2608.22429) `cs.AI` |
-| 2026-08-23 | **UR$^{2}$-MLLM: Uncertainty-aware Revisit Reasoning in Multimodal Large Language Models for Radiology Report Generation** | Yucheng Chen, Yang Yu et al. | Radiologists generate diagnostic reports through iterative and selective revisiting of suspicio... | [📄 2608.22217](https://arxiv.org/abs/2608.22217) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

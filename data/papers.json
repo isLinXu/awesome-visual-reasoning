@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T09:52:46Z",
+  "updated": "2026-11-28T09:11:40Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10901,6 +10901,17 @@
       ],
       "score": 7.5,
       "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.34813": {
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34813",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "",
       "first_seen": "2026-11-25"
     }
   }

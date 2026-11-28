@@ -1,0 +1,70 @@
+\section[Video Reasoning]{Video Reasoning: Bounded Memory Sufficiency and Temporal Causality}
+\label{sec:video}
+
+Video Reasoning (231 tracked 2026 papers, 23.3\%; 88.3\% \texttt{cs.CV}) instantiates Definition~\ref{def:pomdp} over a temporal stream $\Obs = V_{1:L}$ whose raw pixel volume grows linearly with duration $L$ while task-relevant causal cues remain highly sparse.
+
+\subsection{An Information-Theoretic Lower Bound on Query-Agnostic Video Compression}
+A central architectural debate in long-video modeling pits \emph{query-agnostic compressed neural memory} (compressing the entire video into a fixed token budget before seeing $q$) against \emph{two-stage indexed retrieval / active search}. Information theory yields an explicit lower bound separating these regimes:
+
+\begin{proposition}[Error Floor of Query-Agnostic Bounded-Memory Video Compression]
+\label{prop:video_dpi}
+Let a video stream $V_{1:L}$ contain $K$ mutually independent temporal events $\{E_1, \dots, E_K\}$ each with entropy $H(E_k) \ge h_0 > 0$ bits, and let $M_L = \Psi(V_{1:L})$ be any query-agnostic memory representation with bounded capacity $H(M_L) \le B_{\mathrm{mem}}$ bits. For a retrospective query $Q \sim \mathrm{Unif}\{1, \dots, K\}$ requesting $E_Q$, the average conditional uncertainty over the target event satisfies
+\begin{equation}
+\label{eq:video_lower_bound}
+    \frac{1}{K}\sum_{k=1}^{K} H(E_k \mid M_L) \;\ge\; h_0 \;-\; \frac{B_{\mathrm{mem}}}{K}.
+\end{equation}
+In particular, whenever $K\,h_0 > B_{\mathrm{mem}}$, any query-agnostic fixed-budget memory incurs a strictly positive irreducible information loss that approaches $h_0$ as video duration $L \propto K \to \infty$.
+\end{proposition}
+
+\begin{proof}
+Because $M_L$ is a deterministic or stochastic function of $V_{1:L}$ independent of $Q$, the joint mutual information satisfies $I(E_1, \dots, E_K;\, M_L) \le H(M_L) \le B_{\mathrm{mem}}$. Expanding via the chain rule and using the independence of $\{E_k\}_{k=1}^K$ (which implies $H(E_k \mid E_{<k}) = H(E_k)$ and conditioning reduces entropy, $H(E_k \mid M_L, E_{<k}) \le H(E_k \mid M_L)$):
+\[
+    B_{\mathrm{mem}} \;\ge\; I(E_{1:K};\, M_L)
+    \;=\; \sum_{k=1}^{K} \Bigl[H(E_k) - H(E_k \mid M_L, E_{<k})\Bigr]
+    \;\ge\; \sum_{k=1}^{K} \Bigl[h_0 - H(E_k \mid M_L)\Bigr].
+\]
+Rearranging and dividing by $K$ yields Equation~\eqref{eq:video_lower_bound}. By Fano's inequality, any decoder predicting $E_Q$ solely from $(M_L, Q)$ therefore suffers an irreducible error probability bounded away from zero whenever $B_{\mathrm{mem}}/K < h_0$.
+\end{proof}
+
+\begin{remark}[Temporal Redundancy and Effective Independent Event Count]
+\label{rem:video_effective_k}
+Real-world videos exhibit substantial temporal correlation across adjacent frames, so raw frame count vastly exceeds the number of independent semantic events. Accordingly, $K$ in Proposition~\ref{prop:video_dpi} should be interpreted not as raw frame count, but as the \emph{effective independent event count}---formally, the rate--distortion degrees of freedom $K_{\mathrm{eff}} = H(V_{1:L}) / h_0$ representing distinct, mutually non-redundant causal episodes over horizon $L$. Even after factoring out frame-level redundancy, $K_{\mathrm{eff}}$ scales linearly with multi-hour or multi-day duration, preserving the asymptotic error floor of query-agnostic fixed-budget memory.
+\end{remark}
+
+Proposition~\ref{prop:video_dpi} and Remark~\ref{rem:video_effective_k} explain a striking empirical pattern in 2026 video reasoning: once video length moves from minutes to hours or days ($K_{\mathrm{eff}} \gg B_{\mathrm{mem}}/h_0$), query-agnostic neural compression inevitably loses fine-grained retrospective evidence, whereas \textbf{query-conditioned two-stage systems} (retaining a compact searchable index and selectively re-encoding high-resolution frames conditioned on $Q$) bypass the bound by making the compression operator $\Phi_{\theta_{\mathrm{vis}}}(V_{1:L}; Q)$ query-dependent.
+
+\subsection{Task Hierarchy and Four Architectural Regimes}
+Foundational works established video instruction dialogue (\textsc{Video-ChatGPT}~\cite{maaz2023videochatgpt}), 20-task temporal order sensitivity (\textsc{MVBench}~\cite{li2023mvbench}), duration-stratified hour-long benchmarking (\textsc{Video-MME}~\cite{fu2024videomme}), disciplinary knowledge acquisition (\textsc{Video-MMMU}~\cite{hu2025videommmu}), sequence-parallel long-context training (\textsc{LongVILA}~\cite{chen2024longvila}), and memory-augmented keyframe search (\textsc{VideoAgent}~\cite{fan2024videoagent}). Bridging toward 2026, early-2025 milestones introduced training-free in-context KV-cache retrieval for streaming video QA (\textsc{ReKV}~\cite{di2025rekv}), temporal-order-aware GRPO (\textsc{Video-R1}~\cite{feng2025videor1}), and spatio-temporal reinforcement fine-tuning (\textsc{VideoChat-R1}~\cite{li2025videochatr1}).
+
+Tasks across our corpus stratify into six ascending complexity tiers: (1) coarse summarization; (2) temporal event localization; (3) cross-frame entity coreference; (4) causal and counterfactual inference; (5) long-horizon counting and object state tracking; and (6) strictly causal online streaming QA. Table~\ref{tab:video_strategies} compares the four architectural regimes addressing this hierarchy.
+
+\begin{table}[t]
+\centering
+\caption{Comparison of the four architectural regimes in Video Reasoning relative to Proposition~\ref{prop:video_dpi}.}
+\label{tab:video_strategies}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.50cm} L{3.55cm} L{3.80cm} Y}
+\toprule
+\thdr{Regime} & \thdr{Mechanism} & \thdr{Representative Works} & \thdr{Scaling Behavior \& Failure Mode} \\
+\midrule
+Principled Sparse Sampling & Optimal transport, empirical-null selection, or adaptive token allocation & \textsc{NullTok}~\cite{zhang2026nulltok}, \citet{zhao2026otframe}, \textsc{TESS}~\cite{lu2026tess}, \textsc{AdaAlloc}~\cite{an2026adaalloc} & Low latency; fragile if sparse heuristics miss brief events \\
+\addlinespace[2pt]
+Compressed \& Structured Memory & Long-context parallelism, KV-cache retrieval, grid attention, or JSON indexes & \textsc{LongVILA}~\cite{chen2024longvila}, \textsc{ReKV}~\cite{di2025rekv}, \textsc{FCA}~\cite{eltahir2026fca}, \citet{feng2026dynamicvideo}, \textsc{VideoJSON}~\cite{guo2026videojson} & Bounded memory; query-agnostic neural summaries hit Prop.~\ref{prop:video_dpi} floor \\
+\addlinespace[2pt]
+Event-Structured Retrieval (RAG) & Pre-indexed event chains and event-centric temporal CoT & \textsc{EC-RAG}~\cite{qin2026ecrag}, \textsc{EventCoT}~\cite{song2026eventcot}, \textsc{EventLens}~\cite{zhang2026eventlens} & Scales to multi-hour archives; bounded by event segmentation errors \\
+\addlinespace[2pt]
+Dual-System Active Video Agents & Decoupled System-1 search + System-2 answering, RL sandboxes, multi-video agents & \textsc{VideoAgent}~\cite{fan2024videoagent}, \textsc{LoopSeek}~\cite{wang2026loopseek}, \textsc{VMSA}~\cite{choi2026vmsa}, \textsc{CueKFS}~\cite{kang2026cuekfs}, \textsc{RACER}~\cite{huang2026racer} & Bypasses Prop.~\ref{prop:video_dpi} via query-conditioned recall; higher multi-turn latency \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Key 2026 Architectural Developments}
+Four major research threads illustrate the shift toward query-conditioned, structured temporal reasoning:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Dual-System Decoupling and Interactive Video RL:} \textsc{LoopSeek}~\cite{wang2026loopseek} explicitly decouples lightweight System-1 visual search from deliberate System-2 answering. Parallel agentic systems advance cue-driven keyframe selection (\textsc{CueKFS}~\cite{kang2026cuekfs}), reflective tool-based retrieval (\textsc{RACER}~\cite{huang2026racer}), adaptive reasoning pacing (\textsc{VideoScout}~\cite{xu2026videoscout}), skill-based memory agents (\textsc{VMSA}~\cite{choi2026vmsa}), co-evolving memory and retrieval (\textsc{VideoEvolve}~\cite{xu2026videoevolve}), interactive RL environments (\textsc{VideoGym}~\cite{wang2026videogym}), and global multi-video coordination (\textsc{MVAgent}~\cite{wei2026mvagent}).
+    \item \textbf{Minimal Structured Harnesses Challenging Bespoke Neural Memory:} Directly echoing Proposition~\ref{prop:video_dpi}, \textsc{VideoJSON}~\cite{guo2026videojson} demonstrates that a minimal structured JSON index harness outperforms specialized neural memory networks on multi-day videos, while \textsc{VidHarness}~\cite{liang2026vidharness} evolves cost-efficient video harnesses automatically.
+    \item \textbf{Event-Structure RL and Sparse-from-Dense Supervision:} Extending temporal GRPO (\textsc{Video-R1}~\cite{feng2025videor1}) and spatio-temporal RFT (\textsc{VideoChat-R1}~\cite{li2025videochatr1}), \textsc{Less from More}~\cite{sun2026lessfrommore} reinforces sparse-frame reasoning using dense-frame references, \textsc{EventLens}~\cite{zhang2026eventlens} rewards alignment with temporal event structure, and \textsc{EventCoT}~\cite{song2026eventcot} structures temporal localization as event-centric chains of thought.
+    \item \textbf{Causal Streaming Recall, Bias Diagnosis, and Degradation Robustness:} For strictly causal streaming video QA, \citet{cui2026streamingrecall} introduce context-aware multi-evidence recall linking past observations to present queries; \textsc{FCA}~\cite{eltahir2026fca} and modular dynamic-granularity models~\cite{feng2026dynamicvideo} scale single-pass probing; and new diagnostic studies expose long-video MLLM biases~\cite{liang2026videobias}, visual-degradation fragility (\textsc{GRAPE-Bench}~\cite{zhang2026grapebench}), and $360^\circ$ omnidirectional challenges (\textsc{OmniV-Bench}~\cite{yang2026omnivbench}).
+\end{itemize}

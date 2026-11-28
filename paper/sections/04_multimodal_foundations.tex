@@ -1,0 +1,100 @@
+\section[Multimodal Foundations]{Multimodal Reasoning Foundations: Credit Assignment and Grounded Post-Training}
+\label{sec:multimodal}
+
+Multimodal Reasoning Foundations (321 tracked 2026 papers, 32.4\%) supply the pretrained architectures, post-training algorithms, and verification models that populate $R_{\mathrm{out}}$ and $R_{\mathrm{vis}}$ in Equation~\eqref{eq:unified_obj}. Following systematic pre-training ablations (\textsc{MM1}~\cite{mckinzie2024mm1}) and scaled open-weight backbones with dynamic high-resolution and native temporal encoding (\textsc{InternVL2.5}~\cite{chen2024internvl25}, \textsc{Qwen2.5-VL}~\cite{bai2025qwen25vl}), the early-2025 post-training wave rapidly ported Reinforcement Learning with Verifiable Rewards (RLVR) and group-relative policy optimization (GRPO) to vision---spanning verifiable open-vocabulary perception rewards (\textsc{Visual-RFT}~\cite{liu2025visualrft}), cold-start CoT with progressive thinking suppression (\textsc{Vision-R1}~\cite{huang2025visionr1}), large-scale multimodal rule-based RL (\textsc{MM-Eureka}~\cite{meng2025mmeureka}), cross-modal formalization (\textsc{R1-Onevision}~\cite{yang2025r1onevision}), and slow-thinking forced reflection (\textsc{VL-Rethinker}~\cite{wang2025vlrethinker}).
+
+\paragraph{Pre-Encoder Perceptual Bottlenecks: Vision Backbones and Resolution Scaling.}
+Before post-training or decoding even begins, upstream visual encoding imposes a hard perceptual ceiling on $I(\hat{y}; I \mid q)$ (Figure~\ref{fig:pre_encoder}). Two architectural choices dominate this front-end bottleneck: (i) \emph{pretraining objective mismatch}---language-aligned contrastive encoders (CLIP/SigLIP) optimize global caption similarity and systematically discard fine-grained spatial orientation, low-level geometry, and dense local texture (directly fueling \textsc{BLINK}-style perceptual failures~\cite{fu2024blink}), prompting hybrid fusion with self-supervised dense visual representations (e.g., DINO-based iterative refinement~\cite{an2026loopxdino}) and hybrid convolutional--attention encoders (\textsc{FastVLM}~\cite{vasu2024fastvlm}); and (ii) \emph{resolution scaling geometry}---dynamic multi-crop tiling (\textsc{InternVL2.5}~\cite{chen2024internvl25}) elevates local pixel acuity but introduces \emph{cross-tile boundary fragmentation} that severs global chart axes and multi-object layouts across patch seams, whereas native dynamic-resolution ViTs with windowed attention and 2D Rotary Position Embeddings (\textsc{Qwen2.5-VL}~\cite{bai2025qwen25vl}) preserve contiguous spatial topology without tile-seam artifacts. Even with lossless front-end encoding, however, transferring text-domain outcome-only RLVR directly to visual tasks exposes a structural credit-assignment failure.
+
+\input{figures/fig_pre_encoder}
+
+\subsection{Gradient Attribution Imbalance Under Outcome-Only Multimodal RLVR}
+
+\begin{proposition}[Gradient Attribution Imbalance in Outcome-Only RLVR]
+\label{prop:rlvr}
+Consider a factored multimodal policy $\pi_\theta(z, \hat{y} \mid I, q) = p_{\theta_{\mathrm{dec}}}\bigl(z, \hat{y} \mid \phi_{\theta_{\mathrm{vis}}}(I), q\bigr)$ optimized with binary outcome-only reward $r(\hat{y}, y^*) = \mathbb{I}[\hat{y} = y^*]$ ($R_{\mathrm{vis}} \equiv 0$) and centered group advantage $A(\xi) = r(\hat{y}, y^*) - \bar{r}$, where $\bar{r} = \E_{\xi \sim \pi_\theta}[r(\hat{y}, y^*)] \in (0, 1)$. Let $\mathcal{U}$ denote the event that a trajectory $\xi$ is visually ungrounded---formally, $\pi_\theta(z, \hat{y} \mid I, q) = \pi_\theta(z, \hat{y} \mid \tilde{I}, q)$ for counterfactual image $\tilde{I} \perp y^* \mid q$---and let $p_{\mathrm{prior}} = \PP(\hat{y} = y^* \mid \mathcal{U}, q) > 0$ be its question-only guessing rate. Then:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt]
+    \item The score-function gradient on $\mathcal{U}$ vanishes identically for the visual parameters ($\nabla_{\theta_{\mathrm{vis}}} \log \pi_\theta(\xi) = \mathbf{0}$) while remaining non-zero for language parameters with expected positive reinforcement proportional to $\PP(\mathcal{U}) \cdot p_{\mathrm{prior}}(1 - \bar{r}) > 0$ on correct guesses;
+    \item Consequently, whenever $\bar{r} < p_{\mathrm{prior}}$ or visual encoder gradients are attenuated relative to language decoder gradients, outcome-only RLVR amplifies language-prior trajectories without increasing conditional visual mutual information $I(\hat{y}; I \mid q)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By the chain rule on the factored policy, the score-function gradient decomposes into two parameter blocks:
+\[
+    \nabla_{\theta_{\mathrm{vis}}} \log \pi_\theta(\xi) = \Bigl(\frac{\partial \phi_{\theta_{\mathrm{vis}}}(I)}{\partial \theta_{\mathrm{vis}}}\Bigr)^\top \nabla_{\phi} \log p_{\theta_{\mathrm{dec}}}(z, \hat{y} \mid \phi, q),
+    \qquad
+    \nabla_{\theta_{\mathrm{dec}}} \log \pi_\theta(\xi) = \nabla_{\theta_{\mathrm{dec}}} \log p_{\theta_{\mathrm{dec}}}(z, \hat{y} \mid \phi, q).
+\]
+On the ungrounded event $\mathcal{U}$, invariance of $p_{\theta_{\mathrm{dec}}}$ to image perturbation implies $\nabla_{\phi} \log p_{\theta_{\mathrm{dec}}} = \mathbf{0}$, hence $\nabla_{\theta_{\mathrm{vis}}} \log \pi_\theta(\xi) = \mathbf{0}$ identically. By contrast, partitioning the expected language-parameter gradient $\E[A(\xi)\nabla_{\theta_{\mathrm{dec}}}\log \pi_\theta(\xi)]$ over $\mathcal{U} \cap \{r=1\}$ yields positive weight $\PP(\mathcal{U}, r=1)(1 - \bar{r}) = \PP(\mathcal{U})\,p_{\mathrm{prior}}(1 - \bar{r}) > 0$ whenever $p_{\mathrm{prior}} > 0$ and $\bar{r} < 1$. In particular, for closed-form visual questions (e.g., 4-way multiple choice with $p_{\mathrm{prior}} \ge 0.25$ or strong text-shortcut correlations), visually blind trajectories receive strictly positive reinforcement on every lucky rollout, reinforcing $\theta_{\mathrm{dec}}$ shortcuts while leaving $\theta_{\mathrm{vis}}$ unupdated.
+\end{proof}
+
+\begin{remark}[Continuous Weak-Dependence Generalization]
+\label{rem:weak_vis}
+Proposition~\ref{prop:rlvr} does not require strict zero visual sensitivity ($\nabla_\phi \log p_{\theta_{\mathrm{dec}}} = \mathbf{0}$). Under the realistic \emph{weak visual dependence} regime where $\|\nabla_\phi \log p_{\theta_{\mathrm{dec}}}(\xi)\|_2 \le \varepsilon$ with bounded encoder Jacobian $\|\partial \phi / \partial \theta_{\mathrm{vis}}\|_{\mathrm{op}} \le L_\phi$, the visual block gradient satisfies $\|\nabla_{\theta_{\mathrm{vis}}} \log \pi_\theta(\xi)\|_2 \le L_\phi \varepsilon$. Whenever $L_\phi \varepsilon \ll \|\nabla_{\theta_{\mathrm{dec}}} \log \pi_\theta(\xi)\|_2$ under shared learning rates, first-order policy steps remain dominated by $\theta_{\mathrm{dec}}$ updates along language-prior trajectories, trapping optimization in the same visually ungrounded local optimum.
+\end{remark}
+
+Proposition~\ref{prop:rlvr} and Remark~\ref{rem:weak_vis} provide a unified mathematical explanation for three empirical diagnoses reported in late-2026 literature. \citet{cho2026wrongmodule} demonstrate empirically that standard GRPO misallocates policy updates across vision encoders, projectors, and language backbones, resolving this through \emph{module-specific policy optimization}. \citet{bi2026persistence} further show that visual sensitivity alone does not guarantee \emph{claim retractability}: models frequently persist in hallucinated claims even when visual evidence contradicts them, motivating persistence-aware credit assignment. Meanwhile, \textsc{TIGER}~\cite{lau2026tiger} identifies the \emph{reasoning-access gap}, proving that visual features may encode task-relevant facts internally yet remain inaccessible to language decoding during multi-step reasoning.
+
+\subsection{Principled Mechanisms for Visually Grounded Optimization}
+To restore non-zero visual credit ($R_{\mathrm{vis}} \neq 0$) and break the ungrounded equilibrium of Proposition~\ref{prop:rlvr}, recent post-training methods pair counterfactual data synthesis (Figure~\ref{fig:data_flywheel}) with progressive refinements of the RLVR advantage estimator (contrasted alongside visual token pruning operators in Section~\ref{sec:efficient}, Figure~\ref{fig:operators}(A)):
+\begin{equation}
+\label{eq:rlvr_operators}
+    \underbrace{A(\xi) = r - \bar{r}}_{\text{Outcome-Only GRPO}}
+    \;\;\longrightarrow\;\;
+    \underbrace{A(\xi) + \alpha\,\Delta_{\mathrm{cf}}(\xi)}_{\text{Counterfactual Grounding}}
+    \;\;\longrightarrow\;\;
+    \underbrace{w_t^{\mathrm{vis}}(\xi)\,A(\xi) + \beta\,r_t^{\mathrm{PRM}}(z_t, o_t)}_{\text{Token-Level \& Relational PRM Credit}},
+\end{equation}
+where $\Delta_{\mathrm{cf}}(\xi)$ contrasts log-likelihoods against image-ablated counterfactuals, $w_t^{\mathrm{vis}}(\xi)$ reweights individual tokens by perceptual grounding attribution, and $r_t^{\mathrm{PRM}}$ supplies step-level relational verification. Across the corpus, these algorithmic advances organize into five complementary pillars (Table~\ref{tab:multimodal_methods}):
+
+\paragraph{1. Counterfactual Visual Regularization and On-Policy Self-Distillation.}
+A direct implication of Proposition~\ref{prop:rlvr} is that ungrounded trajectories $\mathcal{U}$ can be penalized by contrasting policy likelihoods under original versus counterfactual visual inputs, $\Delta_{\mathrm{cf}}(\xi) = \log \pi_\theta(\xi \mid I, q) - \log \pi_\theta(\xi \mid \tilde{I}, q)$. Recent works operationalize this principle via evidence-ablated negative images~\cite{liu2026ablatednegatives}, deceptive contextual augmentations (\textsc{MIRA}~\cite{yin2026mira}), visual counterfactual on-policy distillation (\textsc{VC-OPD}~\cite{feng2026vcopd}), visual supervision allocation in on-policy self-distillation (\textsc{VisAlloc}~\cite{xu2026visalloc}), and dual-level visual cue anchoring~\cite{song2026anchoring}.
+
+\paragraph{2. Token-Level and Evidence-Aligned Credit Assignment.}
+Rather than assigning a uniform scalar advantage $A(\xi)$ to every token in a trajectory, \citet{zhang2026tokenadvantage} weight updates by token-level perception-grounded advantage estimation, while \citet{zhang2026pairwiserlvr} combine pairwise token contrast with adaptive trajectory confidence. \textsc{ViCARD}~\cite{huang2026vicard} implements reward-gated visual credit distillation, \textsc{RAVEC}~\cite{yang2026ravec} aligns rewards with explicit visual evidence correction, and \citet{jiang2026structuredgrounding} apply perceptual RL over structured chart and tabular groundings.
+
+\paragraph{3. Relational and Calibrated Process Reward Models.}
+Conventional visual PRMs often detect arithmetic slips while endorsing perceptually false premises. \textsc{RelPRM}~\cite{zhang2026relprm} grounds step-level verification in relational visual evidence, whereas \textsc{HumblePRM}~\cite{reddy2026humbleprm} trains PRMs for calibrated abstention when visual evidence is genuinely ambiguous. Complementarily, \citet{sathish2026selfverif} use RL to elicit native self-verification directly within multimodal reasoning policies.
+
+\paragraph{4. Interleaved Refocusing, Native Unified Architectures, and Synthetic Data Flywheels.}
+A complementary architectural thread relaxes single-pass encoding by enabling mid-chain visual updates: \textsc{VAPOR}~\cite{su2026vapor} performs sparse visual updates during reasoning, \citet{wang2026lookahead} use lookahead prediction for adaptive visual refocusing, and \textsc{DRT}~\cite{xu2026drt} constructs dense grounded traces. Interleaved image--text reasoners such as \textsc{ThinkMorph-SSL}~\cite{gu2026thinkmorph} and \textsc{AVTR}~\cite{shen2026avtr} incorporate visual imagination, while \citet{luo2026mentalimagery} diagnose and cure latent collapse in mental imagery. Importantly, \citet{yu2026imggenreasoning} provide a disciplined empirical boundary: auxiliary image generation reliably improves spatial and geometric manipulation tasks, yet often degrades fine-grained recognition due to generative error propagation. Across broader modalities, \textsc{WeMM-Video}~\cite{tang2026wemmvideo}, text-centric omni-modal post-training~\cite{cheng2026omnitext}, \textsc{ReMo} token compression~\cite{yoo2026remo}, cross-modal visual reasoning distillation~\cite{yang2026distilling}, and difficulty-aware metacognitive routing (\textsc{ThinkWise}~\cite{zhou2026thinkwise}) extend these foundations toward omni-modal deployment.
+
+\paragraph{5. Verifiable Data and Gym Synthesis Kernels.}
+At the pretraining and data-engine level, two structural shifts condition downstream visual reasoning: (i) \emph{native unified multimodal architectures}---contrasting discrete visual-token autoregressive backbones against hybrid continuous-feature and diffusion backbones---determine whether continuous visual states $\Feat$ can be manipulated without quantization loss (Section~\ref{sec:latent}); and (ii) \emph{verifiable synthetic data and environment flywheels} attack linguistic prior dominance (Equation~\eqref{eq:grounding_deficit}) at its source by constructing training distributions where query-only mutual information approaches zero ($I(y^*; q) \approx 0$). Operationally, high-signal visual RLVR corpora converge on three synthesis kernels (Figure~\ref{fig:data_flywheel}):
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt]
+    \item \emph{Programmatic Rendering Engines:} Specifying charts, geometric proofs, or visual puzzles in executable code (Python/Matplotlib/3D renderers) prior to pixel rendering yields 100\% exact intermediate step truth and zero-cost counterfactual negative images $\tilde{I}$ via single-parameter mutations (\textsc{VBVR-Pro}~\cite{xu2026vbvrpro});
+    \item \emph{Executable State Sandboxes:} Evaluating interactive GUI or workspace trajectories directly against live OS filesystems, DOM trees, or simulator states eliminates fallible LLM-as-a-judge noise (\textsc{OSWorld}~\cite{xie2024osworld}, \textsc{DeskForge}~\cite{gurbuz2026deskforge}, \textsc{MAI-Gym}~\cite{tong2026maigym}, \textsc{MedUIGym}~\cite{qiao2026meduigym}); and
+    \item \emph{Perception-to-Reasoning Reverse Synthesis:} Extracting dense bounding boxes, OCR spans, and relational scene graphs to reverse-construct multi-hop grounded questions and hard perceptual negatives (\textsc{MIRA}~\cite{yin2026mira}, \textsc{DRT}~\cite{xu2026drt}).
+\end{itemize}
+
+\input{figures/fig_data_flywheel}
+
+\begin{remark}[Multimodal Reasoning Alignment Tax]
+\label{rem:alignment_tax}
+Scaling domain-specific visual RLVR (e.g., on mathematical diagrams or scientific plots) frequently induces an \emph{alignment tax}: heavy outcome-driven post-training can degrade general-purpose VQA, fine-grained visual recognition, and instruction following, while encouraging reward hacking against brittle string or bounding-box verifiers~\cite{huang2025visionr1,wang2026vericua,yu2026imggenreasoning}. Preserving broad perceptual competence alongside deep reasoning requires balancing mixed-domain multi-task RL curricula, KL-divergence anchoring to base visual-instruction policies, proactive learned verifiers (\textsc{VeriCUA}~\cite{wang2026vericua}), and disciplined trade-offs between cold-start SFT and pure RL from base checkpoints~\cite{meng2025mmeureka,zheng2025deepeyes}.
+\end{remark}
+
+\begin{table}[t]
+\centering
+\caption{Comparative synthesis of post-training and architectural paradigms within Multimodal Reasoning Foundations.}
+\label{tab:multimodal_methods}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.65cm} L{3.55cm} L{3.55cm} Y}
+\toprule
+\thdr{Paradigm} & \thdr{Mechanism Addressing $R_{\mathrm{vis}}$} & \thdr{Representative Works} & \thdr{Remaining Limitations} \\
+\midrule
+Module-Aware \& Counterfactual RLVR & Separate $(\theta_{\mathrm{vis}}, \theta_{\mathrm{dec}})$ updates; penalize image-ablated invariance & \citet{cho2026wrongmodule}, \citet{bi2026persistence}, \citet{liu2026ablatednegatives}, \textsc{MIRA}~\cite{yin2026mira}, \textsc{VC-OPD}~\cite{feng2026vcopd} & Cost of generating faithful counterfactual visual negatives \\
+\addlinespace[2pt]
+Token / Evidence Credit Assignment & Per-token visual grounding weights and reward-gated distillation & \citet{zhang2026tokenadvantage}, \citet{zhang2026pairwiserlvr}, \textsc{ViCARD}~\cite{huang2026vicard}, \textsc{RAVEC}~\cite{yang2026ravec} & Sensitivity to noisy visual attribution estimators \\
+\addlinespace[2pt]
+Relational \& Calibrated PRMs & Step-level relational verification and ambiguity abstention & \textsc{RelPRM}~\cite{zhang2026relprm}, \textsc{HumblePRM}~\cite{reddy2026humbleprm}, \citet{sathish2026selfverif} & Verifier compute overhead; reward model distribution shift \\
+\addlinespace[2pt]
+Interleaved \& Omni-Modal Reasoning & Sparse mid-chain visual updates, visual imagination, audio--video unification & \textsc{VAPOR}~\cite{su2026vapor}, \textsc{ThinkMorph-SSL}~\cite{gu2026thinkmorph}, \textsc{AVTR}~\cite{shen2026avtr}, \textsc{WeMM-Video}~\cite{tang2026wemmvideo} & Generative error propagation~\cite{yu2026imggenreasoning}; omni-modal alignment cost \\
+\addlinespace[2pt]
+Verifiable Data \& Gym Synthesis & Drive $I(y^*; q) \to 0$ via code rendering, OS state checks \& scene-graph QA & \textsc{VBVR-Pro}~\cite{xu2026vbvrpro}, \textsc{DeskForge}~\cite{gurbuz2026deskforge}, \textsc{MAI-Gym}~\cite{tong2026maigym} & Sim-to-real visual gap; sandbox maintenance cost \\
+\bottomrule
+\end{tabularx}
+\end{table}

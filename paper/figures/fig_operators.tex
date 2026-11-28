@@ -1,0 +1,148 @@
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    every node/.style={font=\sffamily},
+    panelhdr/.style={font=\sffamily\footnotesize\bfseries, text=AcadNavy, anchor=west},
+    colhdr/.style={font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center},
+    nodebox/.style={rectangle, rounded corners=1.8pt, draw=#1!80, fill=#1!10, line width=0.7pt, align=center, inner xsep=3.5pt, inner ysep=2.5pt, font=\sffamily\tiny, text=AcadNavy},
+    arr/.style={-{Stealth[length=1.7mm,width=1.2mm]}, line width=0.75pt, draw=AcadSlate!85},
+    pill/.style={rectangle, rounded corners=1.8pt, draw=#1!65, fill=#1!8, line width=0.6pt, align=center, inner xsep=5pt, inner ysep=2.5pt, font=\sffamily\tiny, text=#1!90!black}
+]
+
+% ================= PANEL [A]: MULTIMODAL RLVR ADVANTAGE OPERATORS =================
+\node[panelhdr] at (0, 0.35) {[A] MULTIMODAL RLVR ADVANTAGE OPERATORS (SECTION~\ref{sec:multimodal}, EQ.~\eqref{eq:rlvr_operators})};
+\draw[AcadNavy!40, line width=0.65pt] (0, 0.12) -- (16.2, 0.12);
+
+% Vertical column dividers for Panel A
+\draw[dashed, LightRule, line width=0.65pt] (5.30, -0.05) -- (5.30, -3.55);
+\draw[dashed, LightRule, line width=0.65pt] (10.85, -0.05) -- (10.85, -3.55);
+
+% --- Col A1: Standard GRPO (Outcome-Only) ---
+\node[colhdr] at (2.55, -0.22) {1.\ Standard GRPO (Outcome-Only)};
+\node[nodebox=AcadTeal, minimum width=0.62cm, minimum height=0.52cm] (a1_I) at (0.45, -1.15) {\scriptsize\textbf{$I$}};
+\node[nodebox=AcadSlate, minimum width=0.62cm, minimum height=0.52cm] (a1_q) at (0.45, -2.00) {\scriptsize\textbf{$q$}};
+\node[nodebox=AcadNavy, minimum width=0.95cm, minimum height=0.52cm] (a1_enc) at (1.65, -1.15) {$\Phi_{\theta_{\mathrm{vis}}}$};
+\node[nodebox=AcadNavy, minimum width=0.95cm, minimum height=0.52cm] (a1_dec) at (1.65, -2.00) {$f_{\theta_{\mathrm{dec}}}$};
+\node[nodebox=AcadBlue, minimum width=0.70cm, minimum height=0.75cm] (a1_r) at (2.90, -1.58) {Verif.\\[-1pt]$\bar{r}$};
+\draw[arr] (a1_I) -- (a1_enc);
+\draw[arr] (a1_q) -- (a1_dec);
+\draw[arr] (a1_enc.east) -- (a1_r.west);
+\draw[arr] (a1_dec.east) -- (a1_r.west);
+\node[font=\sffamily\scriptsize, text=AcadNavy, anchor=west] at (3.32, -1.58) {$A(\xi) = r - \bar{r}$};
+\node[pill=AcadAmber, text width=4.65cm] at (2.55, -3.05) {
+    \textbf{$\nabla_{\theta_{\mathrm{vis}}}\log \pi_\theta \approx \mathbf{0}$ on ungrounded rollouts}\\[-0.5pt]
+    Reinforces language-prior shortcut (Prop.~\ref{prop:rlvr})
+};
+
+% --- Col A2: Counterfactual Regularization ---
+\node[colhdr] at (8.08, -0.22) {2.\ Counterfactual Grounding};
+\node[nodebox=AcadTeal, minimum width=0.62cm, minimum height=0.50cm] (a2_I) at (5.88, -1.10) {\scriptsize\textbf{$I$}};
+\node[nodebox=AcadAmber, minimum width=0.62cm, minimum height=0.50cm] (a2_It) at (5.88, -2.05) {\scriptsize\textbf{$\tilde{I}$}};
+\node[nodebox=AcadNavy, minimum width=0.85cm, minimum height=0.50cm] (a2_e1) at (7.02, -1.10) {$\theta_{\mathrm{vis}}$};
+\node[nodebox=AcadNavy, minimum width=0.85cm, minimum height=0.50cm] (a2_e2) at (7.02, -2.05) {$\theta_{\mathrm{vis}}$};
+\node[nodebox=AcadBlue, minimum width=0.52cm, minimum height=0.50cm] (a2_y1) at (8.05, -1.10) {$\pi(I)$};
+\node[nodebox=AcadBlue, minimum width=0.52cm, minimum height=0.50cm] (a2_y2) at (8.05, -2.05) {$\pi(\tilde{I})$};
+\draw[arr] (a2_I) -- (a2_e1);
+\draw[arr] (a2_It) -- (a2_e2);
+\draw[arr] (a2_e1) -- (a2_y1);
+\draw[arr] (a2_e2) -- (a2_y2);
+\draw[AcadSlate, line width=0.6pt] (8.40,-0.92) -- (8.52,-0.92) -- (8.52,-2.23) -- (8.40,-2.23);
+\node[font=\sffamily\tiny, text=AcadNavy, align=left, anchor=west] at (8.58, -1.58) {
+    $A_{\mathrm{cf}} = A(\xi) + \alpha \Delta_{\mathrm{cf}}$\\[2pt]
+    $\Delta_{\mathrm{cf}} = \log\frac{\pi(\xi\mid I,q)}{\pi(\xi\mid \tilde{I},q)}$
+};
+\node[pill=AcadTeal, text width=4.85cm] at (8.08, -3.05) {
+    \textbf{Active visual gradient $\nabla_{\theta_{\mathrm{vis}}} \neq \mathbf{0}$}\\[-0.5pt]
+    Penalizes image-invariant trajectories ($\mathcal{U}$)
+};
+
+% --- Col A3: Perception-Grounded Token & PRM Credit ---
+\node[colhdr] at (13.52, -0.22) {3.\ Token-Level \& Relational PRM Credit};
+\node[font=\sffamily\tiny, text=AcadSlate] at (12.60, -0.78) {Weighted trajectory tokens ($w_t^{\mathrm{vis}}$)};
+% Token strip with variable shading
+\foreach \k/\sh in {0/85, 1/35, 2/90, 3/25, 4/80}{
+    \filldraw[fill=AcadTeal!\sh, draw=AcadNavy!80, rounded corners=1pt, line width=0.55pt] (11.15+\k*0.58, -1.50) rectangle (11.60+\k*0.58, -1.05);
+}
+\node[font=\sffamily\tiny, text=AcadNavy] at (12.55, -1.78) {$w_1^{\mathrm{vis}} \quad\;\; \cdots \quad\;\; w_t^{\mathrm{vis}}$};
+\draw[arr] (14.08, -1.28) -- (14.52, -1.28);
+% VLM Decoder trapezoid
+\filldraw[fill=SubtleBg, draw=AcadNavy!80, line width=0.75pt] (14.56,-0.78) -- (15.48,-0.95) -- (15.48,-1.60) -- (14.56,-1.78) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, align=center] at (15.02,-1.28) {PRM /\\Dec.};
+\draw[arr] (15.52, -1.28) -- (15.86, -1.28);
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, anchor=west] at (15.88, -1.28) {$\hat{y}$};
+\node[font=\sffamily\scriptsize, text=AcadNavy] at (13.52, -2.28) {$A_t = w_t^{\mathrm{vis}} A(\xi) + \beta\,r_t^{\mathrm{PRM}}(z_t, o_t)$};
+\node[pill=AcadBlue, text width=4.85cm] at (13.52, -3.05) {
+    \textbf{Step- \& token-aligned visual credit}\\[-0.5pt]
+    Isolates perceptual vs.\ deductive errors
+};
+
+% ================= PANEL [B]: THREE GENERATIONS OF TOKEN PRUNING =================
+\node[panelhdr] at (0, -4.10) {[B] THREE GENERATIONS OF VISUAL TOKEN PRUNING OPERATORS (SECTION~\ref{sec:efficient}, EQ.~\eqref{eq:pruning_operators})};
+\draw[AcadNavy!40, line width=0.65pt] (0, -4.33) -- (16.2, -4.33);
+
+% Vertical column dividers for Panel B
+\draw[dashed, LightRule, line width=0.65pt] (5.30, -4.50) -- (5.30, -8.35);
+\draw[dashed, LightRule, line width=0.65pt] (10.85, -4.50) -- (10.85, -8.35);
+
+% --- Col B1: Gen-1 Cross-Attention Saliency ---
+\node[colhdr] at (2.55, -4.68) {Gen-1: Cross-Attention Saliency};
+\node[font=\sffamily\scriptsize, text=AcadNavy] at (2.55, -5.12) {$s_i = \mathrm{Attn}(q, v_i)$};
+\node[nodebox=AcadBlue, minimum width=0.58cm, minimum height=0.45cm] (b1_q) at (0.65, -5.85) {\scriptsize $q$};
+% 5 visual tokens: 2 kept (teal), 3 dropped (light gray dashed)
+\foreach \k/\kept in {0/1, 1/0, 2/1, 3/0, 4/0}{
+    \ifnum\kept=1
+        \filldraw[fill=AcadTeal!85, draw=AcadNavy!80, rounded corners=1pt, line width=0.6pt] (1.60+\k*0.68, -6.72) rectangle (2.10+\k*0.68, -6.22);
+        \draw[arr, draw=AcadBlue!85] (b1_q.east) to[out=-15,in=115] (1.85+\k*0.68, -6.20);
+    \else
+        \filldraw[fill=AcadGray!20, draw=AcadGray!70, dashed, rounded corners=1pt, line width=0.5pt] (1.60+\k*0.68, -6.72) rectangle (2.10+\k*0.68, -6.22);
+        \draw[AcadAmber!85, line width=0.55pt] (1.67+\k*0.68,-6.65) -- (2.03+\k*0.68,-6.29);
+    \fi
+}
+\node[font=\sffamily\tiny, text=AcadSlate] at (3.20, -7.02) {Drop low-attention patches (e.g., FastV)};
+\node[pill=AcadSlate, text width=4.65cm] at (2.55, -7.80) {
+    \textbf{Fast \& simple, but sink-biased}\\[-0.5pt]
+    Clusters on salient patches; drops sparse context
+};
+
+% --- Col B2: Gen-2 Relevance-Diversity / MMDP ---
+\node[colhdr] at (8.08, -4.68) {Gen-2: Relevance--Diversity / MMDP};
+\node[font=\sffamily\scriptsize, text=AcadNavy] at (8.08, -5.12) {$s_i^{\mathrm{div}} = s_i - \eta \max_{j \in \mathcal{S}} \mathrm{sim}(v_i, v_j)$};
+% Two clusters of tokens with similarity suppression arcs
+\foreach \k/\col in {0/AcadTeal!85, 1/AcadGray!25, 2/AcadBlue!80, 3/AcadGray!25, 4/AcadPlum!75}{
+    \filldraw[fill=\col, draw=AcadNavy!75, rounded corners=1pt, line width=0.55pt] (6.15+\k*0.78, -6.68) rectangle (6.67+\k*0.78, -6.18);
+}
+\draw[AcadAmber!85, dashed, line width=0.65pt] (6.41,-6.15) to[out=45,in=135] node[above=-1pt, font=\sffamily\tiny, text=AcadAmber!90!black] {dup} (7.19,-6.15);
+\draw[AcadAmber!85, dashed, line width=0.65pt] (7.97,-6.15) to[out=45,in=135] node[above=-1pt, font=\sffamily\tiny, text=AcadAmber!90!black] {dup} (8.75,-6.15);
+\draw[AcadTeal!85, line width=0.7pt] (6.41,-6.72) to[out=-25,in=-155] (7.97,-6.72);
+\draw[AcadTeal!85, line width=0.7pt] (7.97,-6.72) to[out=-25,in=-155] (9.53,-6.72);
+\node[font=\sffamily\tiny, text=AcadSlate] at (8.08, -7.08) {Max--min diversity coverage (e.g., DivPrune, VisionZip)};
+\node[pill=AcadBlue, text width=4.85cm] at (8.08, -7.80) {
+    \textbf{Redundancy protection across scene}\\[-0.5pt]
+    Preserves spatially diverse visual coverage
+};
+
+% --- Col B3: Gen-3 Causal / Output-Shift Fidelity ---
+\node[colhdr] at (13.52, -4.68) {Gen-3: Causal / Output-Shift Fidelity};
+\node[font=\sffamily\scriptsize, text=AcadNavy] at (13.52, -5.12) {$s_i^{\mathrm{out}} = \KL\bigl(p(y\mid V,q)\,\|\,p(y\mid V_{\setminus i},q)\bigr)$};
+% Tokens with fine OCR micro-patch highlighted
+\foreach \k/\col in {0/AcadNavy!75, 1/AcadGray!25, 2/AcadTeal!80, 3/AcadAmber!85}{
+    \filldraw[fill=\col, draw=AcadNavy!75, rounded corners=1pt, line width=0.55pt] (11.20+\k*0.64, -6.58) rectangle (11.70+\k*0.64, -6.08);
+}
+\node[font=\sffamily\tiny\bfseries, text=white] at (13.37, -6.33) {OCR};
+\draw[arr] (13.78, -6.33) -- (14.28, -6.33);
+\filldraw[fill=SubtleBg, draw=AcadNavy!80, line width=0.75pt] (14.32,-5.85) -- (15.26,-6.02) -- (15.26,-6.64) -- (14.32,-6.82) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, align=center] at (14.79,-6.33) {VLM\\Dec.};
+\draw[arr] (15.30, -6.33) -- (15.65, -6.33);
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, anchor=west] at (15.67, -6.33) {$p(y)$};
+\node[font=\sffamily\tiny, text=AcadSlate] at (13.52, -7.08) {Output-shift \& causal pruning (e.g., CausalPrune, CAR)};
+\node[pill=AcadTeal, text width=4.85cm] at (13.52, -7.80) {
+    \textbf{Task-causal fidelity under high compression}\\[-0.5pt]
+    Protects critical fine-print OCR \& chart cues
+};
+
+\end{tikzpicture}%
+}
+\caption{Unified algorithmic comparison of core optimization and compression operators. \textbf{(A)}~Evolution of multimodal RLVR advantage estimators from outcome-only GRPO to counterfactual visual regularization and token/relational-PRM credit assignment (Equation~\eqref{eq:rlvr_operators}). \textbf{(B)}~Evolution of visual token pruning scores from first-generation cross-attention saliency to relevance--diversity balancing and causal output-shift fidelity (Equation~\eqref{eq:pruning_operators}).}
+\label{fig:operators}
+\end{figure}

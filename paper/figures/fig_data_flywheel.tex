@@ -1,0 +1,149 @@
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    every node/.style={font=\sffamily},
+    panelhdr/.style={font=\sffamily\footnotesize\bfseries, text=AcadNavy, anchor=west},
+    stage/.style={rectangle, rounded corners=2.5pt, draw=#1!75, fill=white, line width=0.85pt, align=center, inner xsep=6pt, inner ysep=5.5pt, text=AcadNavy},
+    vcrd/.style={rectangle, rounded corners=2.5pt, draw=#1!60, fill=white, line width=0.8pt, minimum width=5.12cm, inner xsep=6pt, inner ysep=6pt, align=center, text=AcadNavy},
+    arr/.style={-{Stealth[length=2.0mm,width=1.4mm]}, line width=0.9pt, draw=AcadNavy!80}
+]
+
+% ================= TOP HALF: PROGRAMMATIC COUNTERFACTUAL FLYWHEEL =================
+\begin{scope}[on background layer]
+    \filldraw[fill=SubtleBg!55, draw=AcadNavy!55, rounded corners=3.5pt, line width=0.8pt] (0, 0.20) rectangle (16.2, -3.70);
+\end{scope}
+\node[
+    rectangle, rounded corners=1.8pt, fill=white, draw=AcadNavy!45, line width=0.5pt,
+    font=\sffamily\scriptsize\bfseries, text=AcadNavy, inner xsep=7pt, inner ysep=2pt
+] at (8.10, 0.20) {THE PROGRAMMATIC SYNTHESIS \& COUNTERFACTUAL DATA FLYWHEEL};
+
+% Stage 1: Programmatic Parameterization
+\node[stage=AcadNavy, minimum width=2.85cm, minimum height=2.45cm] (S1) at (1.72, -1.55) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (1.72, -0.62) {1.\ Programmatic\\[-1pt]Parameterization};
+% Mini code file icon
+\filldraw[fill=SubtleBg, draw=AcadBlue!80, rounded corners=1.2pt, line width=0.65pt] (1.02,-1.10) rectangle (2.42,-2.15);
+\node[font=\ttfamily\tiny\bfseries, text=AcadBlue] at (1.72,-1.32) {</>\; spec.py};
+\draw[AcadTeal!80, line width=0.7pt] (1.18,-1.55) -- (2.10,-1.55);
+\draw[AcadSlate!70, line width=0.7pt] (1.18,-1.74) -- (2.25,-1.74);
+\draw[AcadAmber!85, line width=0.7pt] (1.18,-1.93) -- (1.92,-1.93);
+\node[font=\sffamily\tiny, text=AcadSlate] at (1.72,-2.45) {DSL / Scene / Plot Code};
+
+% Arrow S1 -> S2
+\draw[arr] (S1.east) -- node[above=2pt, font=\sffamily\tiny, text=AcadNavy, align=center] {Params \&\\[-1pt]Logic Truth} (4.62, -1.55);
+
+% Stage 2: Counterfactual Render Engines
+\node[stage=AcadBlue, minimum width=3.15cm, minimum height=2.45cm] (S2) at (6.22, -1.55) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (6.22, -0.62) {2.\ Counterfactual\\[-1pt]Render Engines};
+% Mini rendered 3D bar/scene icon
+\filldraw[fill=SubtleBg, draw=AcadGray!60, rounded corners=1pt, line width=0.55pt] (5.12,-1.10) rectangle (7.32,-2.15);
+\fill[AcadNavy!85] (5.38,-2.02) rectangle (5.68,-1.52);
+\fill[AcadTeal!85] (5.76,-2.02) rectangle (6.06,-1.28);
+\fill[AcadBlue!80] (6.14,-2.02) rectangle (6.44,-1.65);
+\fill[AcadAmber!85] (6.52,-2.02) rectangle (6.82,-1.38);
+\draw[AcadSlate, line width=0.5pt] (5.28,-2.02) -- (7.05,-2.02);
+\node[font=\sffamily\tiny, text=AcadSlate] at (6.22,-2.45) {Matplotlib / Blender / TikZ};
+
+% Split arrows from S2 -> (Original I, Counterfactual \tilde{I}) -> S3
+\draw[arr, rounded corners=2pt] (S2.east) -- (8.12,-1.55) |- (8.65,-0.98);
+\draw[arr, rounded corners=2pt] (S2.east) -- (8.12,-1.55) |- (8.65,-2.12);
+
+\node[rectangle, rounded corners=1.8pt, draw=AcadTeal!75, fill=white, line width=0.7pt, text width=2.55cm, align=center, inner ysep=3.5pt] (OrigI) at (9.95, -0.98) {
+    \scriptsize\textbf{\color{AcadNavy}Original Image $I$}\\[-1pt]
+    \tiny\color{AcadSlate}Exact visual logic truth
+};
+\node[rectangle, rounded corners=1.8pt, draw=AcadAmber!80, fill=white, line width=0.7pt, text width=2.55cm, align=center, inner ysep=3.5pt] (CfI) at (9.95, -2.12) {
+    \scriptsize\textbf{\color{AcadAmber!90!black}Counterfactual $\tilde{I}$}\\[-1pt]
+    \tiny\color{AcadSlate}1-param ablated negative
+};
+
+\draw[arr] (OrigI.east) -- (11.78, -0.98);
+\draw[arr] (CfI.east) -- (11.78, -2.12);
+
+% Stage 3: Multimodal RLVR Training & Verification
+\node[stage=AcadTeal, minimum width=4.05cm, minimum height=2.45cm] (S3) at (13.85, -1.55) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (13.85, -0.62) {3.\ Multimodal RLVR\\[-1pt]Training \& Verification};
+% Circular flywheel arrows framing I(y*; q) \approx 0
+\draw[-{Stealth[length=1.7mm,width=1.2mm]}, line width=0.85pt, draw=AcadBlue] (13.25,-1.18) arc[start angle=145, end angle=35, radius=0.72cm];
+\draw[-{Stealth[length=1.7mm,width=1.2mm]}, line width=0.85pt, draw=AcadTeal] (14.45,-1.92) arc[start angle=-35, end angle=-145, radius=0.72cm];
+\node[font=\sffamily\footnotesize\bfseries, text=AcadNavy] at (13.85, -1.55) {$I(y^*; q) \approx 0$};
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (12.42, -1.55) {Data-\\[-1pt]centric};
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (15.26, -1.55) {RLVR\\[-1pt]policy};
+\node[font=\sffamily\tiny, text=AcadTeal!90!black] at (13.85, -2.45) {Linguistic shortcuts neutralized};
+
+% Closed feedback loop arrow across bottom of top panel
+\draw[arr, rounded corners=3pt, draw=AcadNavy!75] (S3.south) -- ++(0,-0.45) -| node[pos=0.25, rectangle, rounded corners=1.5pt, fill=white, draw=LightRule, inner xsep=5pt, inner ysep=1.2pt, font=\sffamily\tiny\itshape, text=AcadSlate] {Hard-failure mining \& adaptive difficulty re-sampling} (S1.south);
+
+% ================= BOTTOM HALF: THREE VERIFIER & SYNTHESIS KERNELS =================
+\node[panelhdr] at (0, -4.18) {THREE VERIFIABLE DATA \& ENVIRONMENT SYNTHESIS KERNELS (A--C)};
+\draw[AcadNavy!40, line width=0.65pt] (0, -4.40) -- (16.2, -4.40);
+
+% Card [A]: Programmatic Image Verification
+\node[vcrd=AcadNavy, minimum height=3.55cm] (VA) at (2.56, -6.38) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (2.56, -4.92) {[A] Programmatic Rendering\\[-1pt]\tiny\normalfont\color{AcadGray}(e.g., \textsc{VBVR-Pro})};
+% Mini geometry plot inside Card A
+\begin{scope}[shift={(0.48,-7.15)}]
+    \filldraw[fill=SubtleBg!60, draw=LightRule, rounded corners=1.5pt, line width=0.55pt] (0,0) rectangle (4.16,1.75);
+    % Axes
+    \draw[-{Stealth[length=1.4mm,width=1.0mm]}, AcadNavy!80, line width=0.55pt] (0.25,0.65) -- (2.35,0.65) node[right=-1pt, font=\tiny] {$x$};
+    \draw[-{Stealth[length=1.4mm,width=1.0mm]}, AcadNavy!80, line width=0.55pt] (1.10,0.12) -- (1.10,1.62) node[above=-2pt, font=\tiny] {$y$};
+    % Shaded polygon
+    \filldraw[fill=AcadTeal!35, draw=AcadNavy, line width=0.65pt] (0.55,0.28) -- (0.95,1.25) -- (2.05,1.45) -- (1.60,0.48) -- cycle;
+    \draw[dashed, AcadSlate, line width=0.45pt] (0.55,0.28) -- (2.05,1.45);
+    \node[font=\sffamily\tiny\bfseries, text=AcadNavy, align=left] at (3.28,1.18) {Exact Ground\\[-1pt]Truth Formula};
+    \node[font=\sffamily\scriptsize, text=AcadTeal!90!black] at (3.28,0.58) {$y^* = f(\mathrm{Params})$};
+\end{scope}
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (2.56, -7.68) {100\% exact step truth \& zero-cost counterfactual $\tilde{I}$};
+
+% Card [B]: Executable State Sandboxes
+\node[vcrd=AcadBlue, minimum height=3.55cm] (VB) at (8.10, -6.38) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (8.10, -4.92) {[B] Executable State Sandboxes\\[-1pt]\tiny\normalfont\color{AcadGray}(e.g., \textsc{OSWorld}, \textsc{MAI-Gym}, \textsc{DeskForge})};
+% Mini desktop / DOM tree window inside Card B
+\begin{scope}[shift={(6.02,-7.15)}]
+    \filldraw[fill=SubtleBg!60, draw=LightRule, rounded corners=1.5pt, line width=0.55pt] (0,0) rectangle (4.16,1.75);
+    % Window frame
+    \filldraw[fill=white, draw=AcadNavy!75, rounded corners=1.2pt, line width=0.6pt] (0.18,0.20) rectangle (2.65,1.55);
+    \fill[AcadNavy!18] (0.18,1.34) rectangle (2.65,1.55);
+    \fill[AcadSlate] (0.30,1.445) circle (1.3pt);
+    \fill[AcadSlate] (0.44,1.445) circle (1.3pt);
+    % DOM/FS tree nodes
+    \filldraw[fill=AcadNavy!15, draw=AcadNavy!70, rounded corners=0.8pt] (0.45,1.02) rectangle (1.15,1.22);
+    \filldraw[fill=AcadTeal!75, draw=AcadNavy!80, rounded corners=0.8pt] (1.30,0.68) rectangle (2.35,0.88);
+    \filldraw[fill=AcadBlue!25, draw=AcadBlue!80, rounded corners=0.8pt] (1.30,0.34) rectangle (2.15,0.54);
+    \draw[AcadSlate, line width=0.55pt] (0.80,1.02) |- (1.30,0.78);
+    \draw[AcadSlate, line width=0.55pt] (0.80,1.02) |- (1.30,0.44);
+    % Verified checkmark badge
+    \filldraw[fill=AcadTeal!15, draw=AcadTeal, line width=0.75pt] (3.40,0.85) circle (0.32cm);
+    \draw[AcadTeal!90!black, line width=1.1pt] (3.26,0.85) -- (3.36,0.74) -- (3.56,0.98);
+    \node[font=\sffamily\tiny\bfseries, text=AcadNavy, align=center] at (3.40,1.42) {State Verif.};
+\end{scope}
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (8.10, -7.68) {Deterministic OS / DOM / CLI state verification};
+
+% Card [C]: Dense Perception-to-Reasoning Synthesis
+\node[vcrd=AcadTeal, minimum height=3.55cm] (VC) at (13.64, -6.38) {};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (13.64, -4.92) {[C] Perception-to-Reasoning\\[-1pt]\tiny\normalfont\color{AcadGray}(e.g., \textsc{MIRA}, \textsc{DRT})};
+% Mini camera / 3D scene-graph frame inside Card C
+\begin{scope}[shift={(11.56,-7.15)}]
+    \filldraw[fill=SubtleBg!60, draw=LightRule, rounded corners=1.5pt, line width=0.55pt] (0,0) rectangle (4.16,1.75);
+    % Camera viewfinder
+    \filldraw[fill=AcadNavy!8, draw=AcadNavy!75, rounded corners=1.2pt, line width=0.6pt] (0.18,0.20) rectangle (2.55,1.55);
+    \node[font=\sffamily\tiny\bfseries, text=AcadNavy, anchor=north west] at (0.24,1.52) {Scene};
+    % Ground grid + objects + bounding boxes
+    \draw[AcadGray!55, line width=0.35pt] (0.24,0.42) -- (2.48,0.42);
+    \draw[AcadGray!55, line width=0.35pt] (0.45,0.22) -- (0.90,0.88);
+    \draw[AcadGray!55, line width=0.35pt] (2.25,0.22) -- (1.80,0.88);
+    \filldraw[fill=AcadBlue!75, draw=AcadNavy, line width=0.5pt] (0.55,0.45) rectangle (0.95,0.98);
+    \filldraw[fill=AcadTeal!80, draw=AcadNavy, line width=0.5pt] (1.35,0.38) rectangle (2.15,0.75);
+    \draw[dashed, AcadAmber!90!black, line width=0.65pt] (0.48,0.38) rectangle (1.02,1.05);
+    \draw[dashed, AcadAmber!90!black, line width=0.65pt] (1.28,0.32) rectangle (2.22,0.82);
+    % Extracted structured cues
+    \node[font=\sffamily\tiny\bfseries, text=AcadNavy, align=left] at (3.34,1.20) {Extract Cues:};
+    \node[font=\sffamily\tiny, text=AcadSlate, align=left] at (3.34,0.68) {Boxes / OCR\\[-1pt]Coords $(x,y,d)$\\[-1pt]Scene Graphs};
+\end{scope}
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (13.64, -7.68) {Reverse-constructed multi-hop QA \& hard negatives};
+
+\end{tikzpicture}%
+}
+\caption{Verifiable data and environment synthesis for visually grounded RLVR (Section~\ref{sec:multimodal}). \textbf{Top:}~A closed-loop programmatic synthesis flywheel generates paired dense original images $I$ and single-parameter counterfactual negatives $\tilde{I}$, driving query-only mutual information $I(y^*; q) \to 0$ to eliminate linguistic shortcuts. \textbf{Bottom:}~Three operational verifier kernels spanning programmatic rendering (A), deterministic OS/DOM state sandboxes (B), and perception-to-reasoning reverse synthesis (C).}
+\label{fig:data_flywheel}
+\end{figure}

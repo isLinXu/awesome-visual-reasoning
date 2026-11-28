@@ -1,0 +1,53 @@
+\section[Agentic Vision]{Agentic Vision: Active Epistemic Information Seeking and Environmental Control}
+\label{sec:agentic}
+
+Agentic Vision (239 tracked 2026 papers, 24.1\%; 70.2\% of track-attributed GitHub stars) activates the external action kernel $\pi_{\theta_{\mathrm{pol}}}(a_t \mid z_{t-1}, q)$ in Equation~\eqref{eq:pomdp_act}, replacing static single-turn encoding with an iterative perception--decision--action cycle.
+
+\subsection{Expected Value of Sample Information and Implicit--Explicit Duality}
+Across our corpus, external visual actions decompose into four operational classes, $\Act = \Act_{\mathrm{attn}} \cup \Act_{\mathrm{annot}} \cup \Act_{\mathrm{ret}} \cup \Act_{\mathrm{env}}$: \emph{attentional} (crop, zoom, high-resolution resampling), \emph{annotational} (drawing boxes, masks, or editing visual canvases), \emph{retrieval} (image search, visual RAG, cross-frame lookup), and \emph{environmental} (desktop/web/mobile GUI interaction and hybrid CLI execution). Under Definition~\ref{def:unified_obj}, a Bayes-optimal visual agent invokes action $a_t \in \Act$ over terminating ($\varnothing$) if and only if its expected \textbf{Epistemic Information Gain} (or equivalently, Expected Value of Sample Information) exceeds its execution cost:
+\begin{equation}
+\label{eq:agentic_evsi}
+    a_t^* \;=\; \argmax_{a \in \Act \cup \{\varnothing\}}\; \E_{o_t \sim \Env(\Obs, a)}\!\Bigl[\IG\bigl(y^*;\, o_t \mid z_{t-1}, q\bigr)\Bigr] \;-\; \lambda_{\mathrm{act}}\, C_{\mathrm{act}}(a).
+\end{equation}
+
+Equation~\eqref{eq:agentic_evsi} illuminates an important \textbf{implicit--explicit duality} linking Section~\ref{sec:latent} and Section~\ref{sec:agentic}. Attentional and annotational actions externalize intermediate visual computation into inspectable environmental operations at latency cost $C_{\mathrm{act}}(a) \gg C_{\mathrm{delib}}$, whereas latent visual reasoning executes analogous transformations internally at minimal latency but reduced observability. Consequently, empirical progress in 2026 moves simultaneously in both directions: \textsc{Tool-to-Self}~\cite{cui2026tooltoself} uses scaffolded reinforcement learning to internalize external visual tools into native model parameters; $R^2$~\cite{zhao2026r2redundant} explicitly suppresses redundant tool invocations when marginal information gain falls below $\lambda_{\mathrm{act}} C_{\mathrm{act}}$; and conversely, \textsc{RISE}~\cite{liu2026rise} and \citet{wu2026recurrentsearch} embed implicit state representations and recurrent latent search inside GUI grounding policies.
+
+\begin{table}[t]
+\centering
+\caption{Comparative taxonomy of Agentic Vision sub-tracks, foundational milestones, 2026 systems, and unresolved systems/algorithmic challenges.}
+\label{tab:agentic_subtracks}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.55cm} L{3.60cm} L{3.75cm} Y}
+\toprule
+\thdr{Sub-Track} & \thdr{Foundational Milestones} & \thdr{2026 Frontier Systems} & \thdr{Unresolved Technical Bottleneck} \\
+\midrule
+GUI / Computer-Use Agents & \textsc{CogAgent}~\cite{hong2023cogagent}, \textsc{OSWorld}~\cite{xie2024osworld}, \textsc{OmniParser}~\cite{lu2024omniparser}, \textsc{ShowUI}~\cite{lin2024showui}, \textsc{UI-TARS}~\cite{qin2025uitars}, \textsc{Agent S2}~\cite{agashe2025agents2}, \textsc{UI-R1}~\cite{lu2025uir1}, \textsc{GUI-R1}~\cite{luo2025guir1} & \textsc{MintAct}~\cite{gao2026mintact}, \textsc{RISE}~\cite{liu2026rise}, \textsc{HybridCUA}~\cite{chen2026hybridcua}, \textsc{UI-Mate}~\cite{ding2026uimate}, \textsc{ScienceCUA}~\cite{li2026sciencecua} & Spatial credit assignment, asynchronous UI drift, long-horizon recovery \\
+\addlinespace[2pt]
+Evidence-Seeking Visual Search & \textsc{Chain-of-Spot}~\cite{liu2024chainofspot}, \textsc{DeepEyes}~\cite{zheng2025deepeyes}, \textsc{Pixel Reasoner}~\cite{su2025pixelreasoner} & \textsc{EVA}~\cite{lei2026eva}, \textsc{ToolSmith}~\cite{sun2026toolsmith}, \textsc{PyraFault}~\cite{wang2026trustzoom} & Optimal stopping, multi-crop provenance, conflicting evidence fusion \\
+\addlinespace[2pt]
+Visual Tool Orchestration & \textsc{Visual Sketchpad}~\cite{hu2024sketchpad} & \textsc{Paint What You See}~\cite{liu2026paintwhatyousee}, \citet{cui2026datacentrictool}, \textsc{Tool-to-Self}~\cite{cui2026tooltoself}, $R^2$~\cite{zhao2026r2redundant} & Data-centric RL vs.\ brittle reward shaping; redundant tool latency \\
+\addlinespace[2pt]
+Verification, Speed \& Security & --- & \textsc{VeriCUA}~\cite{wang2026vericua}, \textsc{NightWatch}~\cite{su2026nightwatch}, \textsc{MAI-Gym}~\cite{tong2026maigym}, \citet{zhang2026promptinj} & Adaptive visual prompt injection, verifier reliability, P95 latency \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{GUI and Computer-Use Agents: From Screen Parsing to Verifiable RL Gyms}
+Early GUI agents established high-resolution screen perception (\textsc{CogAgent}~\cite{hong2023cogagent}), pure-vision element parsing replacing brittle DOM accessibility trees (\textsc{OmniParser}~\cite{lu2024omniparser}), UI-guided token selection (\textsc{ShowUI}~\cite{lin2024showui}), realistic operating-system evaluation (\textsc{OSWorld}~\cite{xie2024osworld}), and unified end-to-end grounding--action policies (\textsc{UI-TARS}~\cite{qin2025uitars}). During 2025, this foundation expanded through compositional generalist--specialist Mixture-of-Grounding and hierarchical planning (\textsc{Agent S2}~\cite{agashe2025agents2}) alongside rule-based GUI reinforcement learning (\textsc{UI-R1}~\cite{lu2025uir1}, cross-platform \textsc{GUI-R1}~\cite{luo2025guir1}). Throughout 2026, GUI research progressed along three major axes (Table~\ref{tab:agentic_subtracks}):
+\begin{itemize}[leftmargin=1.5em, itemsep=1.5pt]
+    \item \textbf{Interactive RL Sandboxes and Domain Verticals:} Moving past offline human-trajectory cloning, \textsc{MAI-Gym}~\cite{tong2026maigym} provides unified mobile/desktop RL environments, \textsc{DeskForge}~\cite{gurbuz2026deskforge} synthesizes dense desktop supervision, \textsc{MedUIGym}~\cite{qiao2026meduigym} targets clinical GUI workflows, and \textsc{ScienceCUA}~\cite{li2026sciencecua} introduces execution-guided skill evolution for scientific software.
+    \item \textbf{Credit Assignment, Replayable Memory, and Training-Free Adaptation:} \textsc{SCA}~\cite{yang2026sca} performs spatial credit assignment over action coordinates, \citet{li2026nextscreenshot} apply gated hindsight distillation from subsequent screenshots, \textsc{EchoPath}~\cite{zhao2026echopath} equips agents with execution-level replayable memory, \textsc{Bel}~\cite{fan2026bel} achieves training-free step-level policy improvement, and \citet{yang2026marginreward} alongside \textsc{UI-Mate}~\cite{ding2026uimate} advance self-evolving margin rewards and in-context demonstration transfer.
+    \item \textbf{Hybrid Execution and Latency Compression:} \textsc{HybridCUA}~\cite{chen2026hybridcua} learns to combine visual GUI interaction with deterministic CLI calls when available, \textsc{MintAct}~\cite{gao2026mintact} unifies digital visual interaction, and \textsc{STP-GUI}~\cite{wang2026stpgui} introduces spatially aware token pruning specifically tailored to web-GUI agents.
+\end{itemize}
+
+\subsection{Active Visual Search, Synchronization, and Adversarial Security}
+Beyond OS automation, active perception increasingly mitigates hallucinations in general multimodal reasoning. Following early interactive region-zooming (\textsc{Chain-of-Spot}~\cite{liu2024chainofspot}), 2025 RL frameworks demonstrated that native pixel-space actions emerge directly from verifiable outcome and curiosity rewards without cold-start SFT trajectories (\textsc{DeepEyes}~\cite{zheng2025deepeyes}, \textsc{Pixel Reasoner}~\cite{su2025pixelreasoner}). Building on this wave, 2026 systems advance evidence-seeking visual search (\textsc{EVA}~\cite{lei2026eva}), automated search-tool synthesis (\textsc{ToolSmith}~\cite{sun2026toolsmith}), dexterous visual tool manipulation (\textsc{Paint What You See}~\cite{liu2026paintwhatyousee}), and data-centric RL showing stronger generalization than hand-tuned reward shaping~\cite{cui2026datacentrictool}.
+
+At the same time, real-world deployment exposed critical systems and security vulnerabilities reflected in the \texttt{cs.CR} and \texttt{cs.HC} tails of Figure~\ref{fig:bib_subjects}:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1.5pt]
+    \item \textbf{Asynchronous Environment Synchronization:} \citet{srinivasan2026stalescreen} analyze how stale screenshots and asynchronous UI loads invalidate static turn-based assumptions, motivating proactive continuous observation (\textsc{NightWatch}~\cite{su2026nightwatch}) and standardized wall-clock speed benchmarking (\textsc{cua-speedrun}~\cite{aggarwal2026cuaspeedrun}).
+    \item \textbf{Proactive Verification and Cross-Magnification Provenance:} \textsc{VeriCUA}~\cite{wang2026vericua} learns proactive verification to guard against reward hacking in GUI RL, while \textsc{PyraFault}~\cite{wang2026trustzoom} demonstrates that whole-slide pathology agents require cross-magnification provenance verification to detect alignment failures across zoom levels.
+    \item \textbf{Adversarial Visual Threats:} \citet{zhang2026promptinj} systematically benchmark web-agent defenses against adaptive visual prompt injection, while \citet{zhang2026motioncaptcha} introduce motion-only CAPTCHAs exposing temporal blind spots in screenshot-driven GUI agents.
+\end{enumerate}

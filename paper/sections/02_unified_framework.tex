@@ -1,0 +1,91 @@
+\section[Unified Framework]{A Unified Decision-Theoretic Framework for Visual Reasoning}
+\label{sec:framework}
+
+Application-driven taxonomies (e.g., partitioning visual reasoning into mathematical QA, chart understanding, desktop automation, and video QA) describe \emph{where} systems are evaluated but fail to explain \emph{why} disparate algorithmic mechanisms succeed or fail. To establish a principled analytical basis, we formulate visual reasoning as \emph{compute-constrained active perceptual inference}.
+
+\subsection{Visual Reasoning as Active Perceptual Inference}
+
+\begin{definition}[Active Visual Reasoning Process]
+\label{def:pomdp}
+Let $\Obs$ denote an underlying visual environment or sensory source (a high-resolution static image $I$, an interactive operating system or physical workspace, or an irreversible temporal video stream $V_{1:L}$ of duration $L$), and let $q \in \Qspace$ denote a task query with ground-truth target or goal verifier $y^*$. A visual reasoning system with parameters $\theta = (\theta_{\mathrm{vis}}, \theta_{\mathrm{pol}}, \theta_{\mathrm{dec}})$ executes a stochastic trajectory $\xi = (a_{1:T}, o_{1:T}, z_{1:T}, \hat{y})$ over a possibly random stopping horizon $T \ge 1$ via four coupled operators:
+\begin{align}
+    a_t &\sim \pi_{\theta_{\mathrm{pol}}}(\cdot \mid z_{t-1}, q), \qquad o_t = \Env(\Obs, a_t), \label{eq:pomdp_act}\\
+    \tilde{o}_t &= \Phi_{\theta_{\mathrm{vis}}}(o_t;\, z_{t-1}, q), \label{eq:pomdp_comp}\\
+    z_t &= f_{\theta_{\mathrm{dec}}}\bigl(z_{t-1},\, \tilde{o}_t,\, q\bigr) \in \Zspace, \label{eq:pomdp_state}\\
+    \hat{y} &\sim p_{\theta_{\mathrm{dec}}}(\cdot \mid z_T, q), \label{eq:pomdp_out}
+\end{align}
+where $\Env$ is an observation oracle returning incremental visual evidence $o_t$ given perceptual or environmental action $a_t \in \Act$; $\Phi_{\theta_{\mathrm{vis}}}$ is a budgeted perceptual compression operator (e.g., dynamic tiling, visual token pruning, merging, or continuous parameterization); and $z_t \in \Zspace$ is the internal reasoning state residing in discrete natural language ($\Vocab^*$), continuous hidden-state space ($\mathbb{R}^d$), or visual feature space ($\Feat$). Passive single-pass MLLMs correspond to the degenerate special case $\Act = \emptyset$, $T = 1$, $o_1 = I$, and $\Zspace = \Vocab^*$.
+\end{definition}
+
+\begin{definition}[Rate--Distortion--Computation Objective]
+\label{def:unified_obj}
+Given nonnegative Lagrange multipliers $\boldsymbol{\lambda} = (\lambda_{\mathrm{in}}, \lambda_{\mathrm{think}}, \lambda_{\mathrm{act}}) \in \mathbb{R}_{\ge 0}^3$ pricing perceptual encoding, internal deliberation, and external interaction costs respectively, an optimal visual reasoner maximizes
+\begin{equation}
+\label{eq:unified_obj}
+    \mathcal{J}(\theta;\, \boldsymbol{\lambda}) \;=\; \E_{\xi \sim p_\theta}\Biggl[
+        \underbrace{R_{\mathrm{out}}(\hat{y}, y^*)}_{\text{Outcome Verifiability}}
+        \;+\; \sum_{t=1}^{T} \underbrace{R_{\mathrm{vis}}(z_t, o_t)}_{\text{Perceptual Grounding}}
+        \;-\; \lambda_{\mathrm{in}} \underbrace{C_{\mathrm{enc}}(\tilde{o}_{1:T})}_{\text{Visual Token Cost}}
+        \;-\; \lambda_{\mathrm{think}} \underbrace{C_{\mathrm{delib}}(z_{1:T})}_{\text{Deliberation Cost}}
+        \;-\; \lambda_{\mathrm{act}} \underbrace{C_{\mathrm{act}}(a_{1:T})}_{\text{Action Latency}}
+    \Biggr].
+\end{equation}
+\end{definition}
+
+\begin{remark}[Operationalizing $R_{\mathrm{vis}}$ via Tractable Surrogates]
+\label{rem:rvis_surrogate}
+In theoretical analysis, the step-level grounding reward $R_{\mathrm{vis}}(z_t, o_t)$ represents a conditional pointwise mutual information criterion, such as $\log \frac{p(z_t \mid o_t, q)}{p(z_t \mid \tilde{o}_t^{\mathrm{cf}}, q)}$ against a counterfactual image $\tilde{o}_t^{\mathrm{cf}} \perp y^* \mid q$. Because this ground-truth density ratio is unobservable during real-world training, the four post-training families reviewed in Section~\ref{sec:multimodal}---counterfactual visual negatives ($\Delta_{\mathrm{cf}}$), token-level perceptual attribution, relational PRMs, and visual self-distillation---all function as \emph{tractable variational lower bounds or empirical surrogates} for $R_{\mathrm{vis}}(z_t, o_t)$.
+\end{remark}
+
+\input{figures/fig_architecture}
+
+\subsection{Axis-Aligned Projections onto Five Coupled Design Dimensions}
+Definitions~\ref{def:pomdp} and~\ref{def:unified_obj} reveal that the five principal literature tracks are not ad-hoc topical clusters, but axis-aligned projections of $\mathcal{J}(\theta; \boldsymbol{\lambda})$ along five coupled design dimensions (Figure~\ref{fig:architecture}, Table~\ref{tab:theoretical_unification}), whose internal tensor and control flows are contrasted side-by-side in Figure~\ref{fig:comp_graph}:
+\begin{enumerate}[leftmargin=1.6em, itemsep=2pt]
+    \item \textbf{Multimodal Reasoning Foundations (Credit Assignment Axis):} Holds $\Act = \emptyset$ and $\Zspace = \Vocab^*$ (or interleaved image--text traces) while designing optimization algorithms and surrogates for $R_{\mathrm{out}} + \sum_t R_{\mathrm{vis}}$ that prevent outcome rewards from decoupling from visual grounding.
+    \item \textbf{Latent Visual Reasoning (State-Geometry Axis):} Replaces discrete $\Zspace = \Vocab^*$ with continuous vectors $\mathbb{R}^d$ or visual intermediates $\Feat$ to increase perceptual bandwidth $I(z_t; o_t \mid q)$ and lower sequential decode cost $C_{\mathrm{delib}}$, trading away native human legibility.
+    \item \textbf{Agentic Vision (External Action Axis):} Activates $\Act \neq \emptyset$ so the policy $\pi_{\theta_{\mathrm{pol}}}$ acquires incremental observations $o_t$ via zooming, cropping, visual retrieval, or GUI execution whenever expected epistemic information gain exceeds $\lambda_{\mathrm{act}} C_{\mathrm{act}}(a_t)$.
+    \item \textbf{Video Reasoning (Temporal Horizon Axis):} Instantiates $\Obs = V_{1:L}$ over long or streaming temporal sequences where raw token volume scales as $\Theta(L)$, imposing a bounded-memory sufficiency constraint $H(M_L) \le B_{\mathrm{mem}}$ over causal event histories.
+    \item \textbf{Efficient Visual Reasoning (Pareto-Frontier Axis):} Explicitly optimizes $\Phi_{\theta_{\mathrm{vis}}}$ and the optimal stopping step $T^*$ across varying compute prices $\boldsymbol{\lambda}$, tracing the Pareto envelope over accuracy, token count, latency, and peak memory.
+\end{enumerate}
+
+\input{figures/fig_computational_graph}
+
+\begin{table}[t]
+\centering
+\caption{Decision-theoretic projection of the five visual reasoning research fronts under Definitions~\ref{def:pomdp}--\ref{def:unified_obj}. Color swatches match Figures~\ref{fig:architecture}--\ref{fig:ecosystem_metrics}.}
+\label{tab:theoretical_unification}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.65cm} L{2.35cm} L{2.65cm} L{2.95cm} Y}
+\toprule
+\thdr{Research Front} & \thdr{Primary Axis in $\mathcal{J}(\theta; \boldsymbol{\lambda})$} & \thdr{Active Operator / Space} & \thdr{Core Structural Tension} & \thdr{Characteristic Failure Mode} \\
+\midrule
+\trackdot{AcadNavy}Multimodal Foundations & Credit assignment ($R_{\mathrm{out}}, R_{\mathrm{vis}}$) & Policy updates across $(\theta_{\mathrm{vis}}, \theta_{\mathrm{dec}})$ & Sparse verifiable reward vs.\ step-level perceptual truth & Shortcut equilibrium (Proposition~\ref{prop:rlvr}) \\
+\addlinespace[2pt]
+\trackdot{AcadPlum}Latent Visual Reasoning & State geometry ($\Zspace$) & $\Zspace = \mathbb{R}^d \cup \Feat$ & Continuous spatial fidelity vs.\ auditability & Quantization--collapse dilemma (Proposition~\ref{prop:latent_dilemma}) \\
+\addlinespace[2pt]
+\trackdot{AcadBlue}Agentic Vision & External policy ($\pi_{\theta_{\mathrm{pol}}}, \Act$) & $\Act_{\mathrm{attn}} \cup \Act_{\mathrm{annot}} \cup \Act_{\mathrm{ret}} \cup \Act_{\mathrm{env}}$ & Epistemic value of information vs.\ turn latency & Stale UI state, redundant tools, prompt injection \\
+\addlinespace[2pt]
+\trackdot{AcadAmber}Video Reasoning & Temporal stream ($\Obs = V_{1:L}$) & Bounded memory $H(M_L) \le B_{\mathrm{mem}}$ & Irreversible compression vs.\ retrospective recall & Temporal information floor (Proposition~\ref{prop:video_dpi}) \\
+\addlinespace[2pt]
+\trackdot{AcadTeal}Efficient Reasoning & Compute prices ($\lambda_{\mathrm{in}}, \lambda_{\mathrm{think}}$) & Compression $\Phi_{\theta_{\mathrm{vis}}}$, stopping step $T^*$ & Token reduction vs.\ fine-grained detail fidelity & OCR/chart cliff; cognitive overthinking (Proposition~\ref{prop:overthinking}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{remark}[Coupling Across Design Axes]
+Because the five terms of Equation~\eqref{eq:unified_obj} are coupled through the trajectory distribution $p_\theta(\xi)$, optimizing one design axis in isolation routinely triggers pathologies along another: scaling $T$ under fixed $\tilde{o}_1$ induces overthinking (Section~\ref{sec:efficient}); aggressive pruning $\Phi_{\theta_{\mathrm{vis}}}$ without task conditioning degrades visual PRMs and GUI grounding (Sections~\ref{sec:multimodal} and~\ref{sec:agentic}); and removing discrete text decoding without visual grounding anchors induces latent collapse (Section~\ref{sec:latent}).
+\end{remark}
+
+\subsection{Running Example: Unifying Five Paradigms on One Task}
+\label{sec:running_example}
+To make Equation~\eqref{eq:unified_obj} concrete, consider a realistic multi-evidence query: \emph{comparing the inflection slope between Panel~(b) and Panel~(d) of a dense, multi-panel scientific figure (\textsc{CharXiv}~\cite{wang2024charxiv}), or verifying whether a specific equipment failure preceded a temperature spike across a 2-hour industrial video}. Viewed through Definition~\ref{def:unified_obj}, each research front attacks a distinct bottleneck of the same task:
+\begin{itemize}[leftmargin=1.5em, itemsep=1.5pt]
+    \item \emph{Multimodal Foundations} ensure that policy gradients from the final numerical answer ($R_{\mathrm{out}}$) reinforce genuine axis-tick reading ($R_{\mathrm{vis}}$) rather than plausible guesses from the caption;
+    \item \emph{Latent Visual Reasoning} carries continuous geometric slope and alignment representations across steps ($z_t \in \mathbb{R}^d \cup \Feat$) without forcing every intermediate coordinate into discrete text tokens ($C_{\mathrm{delib}}$);
+    \item \emph{Agentic Vision} actively crops and zooms onto dense legend boxes or error bars ($a_t \in \Act_{\mathrm{attn}}$) whenever initial encoding leaves high uncertainty, trading off tool latency ($C_{\mathrm{act}}$) for visual information gain;
+    \item \emph{Video Reasoning} indexes candidate failure timestamps over the 2-hour stream ($V_{1:L}$) so the model retrieves only causally relevant frames without exceeding memory capacity ($B_{\mathrm{mem}}$); and
+    \item \emph{Efficient Visual Reasoning} prunes blank margins and redundant background frames via $\Phi_{\theta_{\mathrm{vis}}}$ while halting deliberation at $T^*$ before extra reasoning turns introduce arithmetic or perceptual drift.
+\end{itemize}

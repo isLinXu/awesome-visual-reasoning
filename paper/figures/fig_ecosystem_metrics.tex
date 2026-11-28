@@ -1,0 +1,108 @@
+\begin{figure}[t]
+\centering
+\begin{subfigure}[t]{0.51\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar=2.5pt,
+    axis lines*=left,
+    width=\textwidth,
+    height=5.6cm,
+    bar width=8.5pt,
+    enlarge x limits=0.14,
+    ymin=0, ymax=84,
+    ylabel={\scriptsize Relative Share (\%)},
+    ylabel style={font=\sffamily, text=AcadSlate, yshift=-2pt},
+    symbolic x coords={Multi.,Agentic,Video,Effic.,Latent},
+    xtick=data,
+    xticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    yticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    ymajorgrids=true,
+    grid style={dashed, gray!22},
+    nodes near coords={\pgfmathprintnumber[fixed,precision=1]{\pgfplotspointmeta}},
+    nodes near coords style={font=\sffamily\tiny, text=AcadSlate, anchor=south, yshift=0.8pt},
+    legend style={
+        at={(0.5,1.03)}, anchor=south, legend columns=2,
+        font=\sffamily\tiny, text=AcadSlate, draw=none, fill=none, column sep=6pt
+    },
+    legend image code/.code={
+        \draw[#1, draw=none, rounded corners=0.7pt] (0cm,-0.07cm) rectangle (0.21cm,0.09cm);
+    },
+    axis line style={draw=AcadSlate!75, line width=0.6pt},
+    tick style={draw=AcadSlate!75, line width=0.5pt}
+]
+\addplot+[fill=AcadNavy!88, draw=none, rounded corners=0.8pt] coordinates {
+    (Multi.,32.4) (Agentic,24.1) (Video,23.3) (Effic.,13.1) (Latent,7.2)
+};
+\addplot+[fill=AcadAmber!90, draw=none, rounded corners=0.8pt] coordinates {
+    (Multi.,23.4) (Agentic,70.2) (Video,5.8) (Effic.,0.1) (Latent,0.5)
+};
+
+% Key imbalance callout
+\node[
+    rectangle, rounded corners=1.5pt, fill=AcadAmber!10, draw=AcadAmber!55, line width=0.45pt,
+    font=\sffamily\tiny\bfseries, text=AcadAmber!90!black, inner xsep=3.5pt, inner ysep=1.5pt,
+    align=center
+] at (axis cs:Effic.,50) {$2.31\times$ HHI gap\\[-1pt]\normalfont Latent+Effic.\ $=0.6\%$ stars};
+
+\legend{Papers ($\mathrm{HHI}=0.239$), GitHub Stars ($\mathrm{HHI}=0.551$)}
+\end{axis}
+\end{tikzpicture}
+\caption{Paper share vs.\ GitHub star share across tracks.}
+\label{fig:eco_stars}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.47\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar=2.5pt,
+    axis lines*=left,
+    width=\textwidth,
+    height=5.6cm,
+    bar width=8.5pt,
+    enlarge x limits=0.14,
+    ymin=0, ymax=14.2,
+    ylabel={\scriptsize Share of Indexed Papers (\%)},
+    ylabel style={font=\sffamily, text=AcadSlate, yshift=-2pt},
+    symbolic x coords={Multi.,Agentic,Video,Effic.,Latent},
+    xtick=data,
+    xticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    yticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    ymajorgrids=true,
+    grid style={dashed, gray!22},
+    nodes near coords={\pgfmathprintnumber[fixed,precision=1]{\pgfplotspointmeta}},
+    nodes near coords style={font=\sffamily\tiny, text=AcadSlate, anchor=south, yshift=0.8pt},
+    legend style={
+        at={(0.5,1.03)}, anchor=south, legend columns=2,
+        font=\sffamily\tiny, text=AcadSlate, draw=none, fill=none, column sep=6pt
+    },
+    legend image code/.code={
+        \draw[#1, draw=none, rounded corners=0.7pt] (0cm,-0.07cm) rectangle (0.21cm,0.09cm);
+    },
+    axis line style={draw=AcadSlate!75, line width=0.6pt},
+    tick style={draw=AcadSlate!75, line width=0.5pt}
+]
+\addplot+[fill=AcadTeal!88, draw=none, rounded corners=0.8pt] coordinates {
+    (Multi.,10.0) (Agentic,11.0) (Video,2.5) (Effic.,0.8) (Latent,2.8)
+};
+\addplot+[fill=AcadPlum!78, draw=none, rounded corners=0.8pt] coordinates {
+    (Multi.,8.5) (Agentic,2.0) (Video,0.5) (Effic.,0.0) (Latent,2.8)
+};
+
+% Corpus-wide linked-code average reference line
+\draw[dashed, line width=0.65pt, draw=AcadTeal!85] (axis cs:Multi.,6.2) -- (axis cs:Latent,6.2);
+\node[
+    rectangle, rounded corners=1.2pt, fill=white, inner xsep=2.5pt, inner ysep=0.8pt,
+    font=\sffamily\tiny, text=AcadTeal!90!black, anchor=south east
+] at (axis cs:Latent,6.4) {Corpus avg.\ (6.2\%)};
+
+\legend{Linked Code URL, HF Daily Featured}
+\end{axis}
+\end{tikzpicture}
+\caption{Public code-link and HF Daily rates (801 doc rows).}
+\label{fig:eco_code}
+\end{subfigure}
+\caption{Converging evidence of an open-source infrastructure imbalance. \textbf{(a)}\hspace{0.25em}Track-level star concentration ($\mathrm{HHI}_{\mathrm{stars}} = 0.551$; repository $\mathrm{Gini} = 0.798$) is $2.31\times$ higher than publication concentration ($\mathrm{HHI}_{\mathrm{papers}} = 0.239$), with Agentic Vision absorbing 70.2\% of track-attributed stars while Latent (0.5\%) and Efficient (0.1\%) lag sharply. \textbf{(b)}\hspace{0.25em}Independently, linked public code rates among recent indexed preprints exhibit the same gradient (Agentic 11.0\%, Multimodal 10.0\% vs.\ Latent 2.8\%, Video 2.5\%, Efficient 0.8\%; dashed line shows corpus mean 6.2\%).}
+\label{fig:ecosystem_metrics}
+\end{figure}

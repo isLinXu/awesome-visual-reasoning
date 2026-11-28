@@ -1,0 +1,84 @@
+\section[Efficient Visual Reasoning]{Efficient Visual Reasoning: The Rate--Distortion--Computation Frontier}
+\label{sec:efficient}
+
+Efficient Visual Reasoning (130 tracked 2026 papers, 13.1\%; $12.67\times$ monthly growth between June and October 2026) governs the compression operator $\Phi_{\theta_{\mathrm{vis}}}$ and compute multipliers $\boldsymbol{\lambda}$ in Equation~\eqref{eq:unified_obj}. Unlike text-only reasoning, multimodal inference incurs a \textbf{bimodal cost ledger}: prefill computation over hundreds to thousands of visual tokens ($C_{\mathrm{enc}}$) compounded by sequential autoregressive decoding over multi-step reasoning traces ($C_{\mathrm{delib}}$).
+
+\subsection{Cognitive Overthinking and Optimal Stopping Under Fixed Perception}
+A pervasive empirical puzzle in multimodal reasoning models is \emph{overthinking}: on perceptually straightforward visual questions, allowing longer chains of thought frequently \emph{decreases} accuracy~\cite{bao2025overthinking,zhou2026thinkwise}. Modeling step-level reasoning under a fixed visual observation explains this phenomenon formally:
+
+\begin{proposition}[Onset of Overthinking and Marginal-Utility Stopping Rule]
+\label{prop:overthinking}
+Consider a passive visual reasoner ($\Act = \emptyset$, fixed encoded image $\tilde{o}$) whose step-$t$ answer accuracy is $p_t = \PP(\text{correct at } t) \in (0, 1)$. Define the history-marginalized effective step-transition rates $\delta_t = \PP(\text{correct}_{t+1} \mid \text{incorrect}_t) \ge 0$ (deductive recovery) and $\epsilon_t = \PP(\text{incorrect}_{t+1} \mid \text{correct}_t) > 0$ (perceptual hallucination drift). Then, without requiring the underlying autoregressive Transformer to be Markovian:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt]
+    \item Expected accuracy changes by $\Delta p_t = p_{t+1} - p_t = (1 - p_t)\delta_t - p_t \epsilon_t$, so accuracy strictly degrades ($\Delta p_t < 0$) whenever
+    \begin{equation}
+    \label{eq:overthinking_cond}
+        \frac{\delta_t}{\epsilon_t} \;<\; \frac{p_t}{1 - p_t};
+    \end{equation}
+    \item Under per-step deliberation cost $\lambda_{\mathrm{think}}\,\Delta C_{\mathrm{delib}} \ge 0$, the myopically optimal stopping step satisfies
+    \begin{equation}
+    \label{eq:stopping_rule}
+        T^* \;=\; \inf\Bigl\{ t \ge 1 \;:\; (1 - p_t)\delta_t - p_t \epsilon_t \;\le\; \lambda_{\mathrm{think}}\,\Delta C_{\mathrm{delib}} \Bigr\}.
+    \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Viewing $\delta_t$ and $\epsilon_t$ as effective marginal transition probabilities obtained by marginalizing over the full autoregressive history $z_{1:t}$, the law of total probability holds unconditionally (even for non-Markovian Transformers):
+\[
+    p_{t+1} = p_t(1 - \epsilon_t) + (1 - p_t)\delta_t \implies \Delta p_t = p_{t+1} - p_t = (1 - p_t)\delta_t - p_t\epsilon_t.
+\]
+Hence $\Delta p_t < 0 \iff (1 - p_t)\delta_t < p_t\epsilon_t \iff \delta_t / \epsilon_t < p_t / (1 - p_t)$, establishing Equation~\eqref{eq:overthinking_cond}. Notably, even at zero compute price ($\lambda_{\mathrm{think}} = 0$), once deductive gain $\delta_t$ diminishes on bounded-complexity visual queries while visual-memory decay keeps $\epsilon_t > 0$, further reasoning strictly lowers accuracy. Incorporating the marginal compute cost $\lambda_{\mathrm{think}}\Delta C_{\mathrm{delib}}$ into the expected objective change $\Delta \mathcal{J}_t = \Delta p_t - \lambda_{\mathrm{think}}\Delta C_{\mathrm{delib}} \le 0$ directly yields Equation~\eqref{eq:stopping_rule}.
+\end{proof}
+
+\begin{corollary}[Breaking the Fixed-Perception Ceiling via Active Vision]
+\label{cor:active_break}
+Suppose at step $t \ge T^*$ (where fixed-perception reasoning has entered the overthinking regime, $(1 - p_t)\delta_t < p_t\epsilon_t$), the system activates an external perceptual action $a_t \in \Act$ (Section~\ref{sec:agentic}) yielding a fresh observation $o_t$ with positive epistemic information gain $\IG(y^*; o_t \mid z_t, q) > 0$, shifting transition rates to $(\delta_t', \epsilon_t')$ with $\delta_t' > \delta_t$ and $\epsilon_t' < \epsilon_t$. Whenever $(1 - p_t)\delta_t' - p_t\epsilon_t' > \lambda_{\mathrm{act}} C_{\mathrm{act}}(a_t) + \lambda_{\mathrm{think}}\Delta C_{\mathrm{delib}}$, active perception strictly breaks the fixed-perception accuracy ceiling of Proposition~\ref{prop:overthinking} and restores positive marginal utility.
+\end{corollary}
+
+\begin{proof}
+Substituting $(\delta_t', \epsilon_t')$ into $\Delta p_t' = (1 - p_t)\delta_t' - p_t\epsilon_t'$ immediately gives $\Delta \mathcal{J}_t' = \Delta p_t' - \lambda_{\mathrm{act}} C_{\mathrm{act}}(a_t) - \lambda_{\mathrm{think}}\Delta C_{\mathrm{delib}} > 0 \ge \Delta \mathcal{J}_t$, strictly improving expected objective value over both halting and continuing passive deliberation.
+\end{proof}
+
+Proposition~\ref{prop:overthinking} and Corollary~\ref{cor:active_break} clarify why single-axis test-time scaling (increasing $T$ alone) fails on vision tasks: without either reducing $\epsilon_t$ via better visual grounding (Section~\ref{sec:multimodal}) or acquiring new observations via active perception ($\Act \neq \emptyset$, Section~\ref{sec:agentic}), extra reasoning steps enter the overthinking regime whenever $p_t$ is already high. Compute-optimal scaling therefore requires \textbf{jointly allocating} perceptual input budget ($B_{\mathrm{vis}}$), internal deliberation depth ($T$), and external actions ($K$).
+
+\subsection{Visual Input Compression: From Heuristic Pruning to Principled Recovery}
+Early works demonstrated strong attention sparsity over visual tokens in deep LLM layers (\textsc{FastV}~\cite{chen2024fastv}) and adaptive token merging (\textsc{LLaVA-PruMerge}~\cite{shang2024prumerge}). A pivotal 2024~Q4--2025~Q1 wave broadened this design space across text-guided rank-adaptive sparsification with token recycling (\textsc{SparseVLM}~\cite{zhang2024sparsevlm}), progressive stage-wise pruning across decoder depth (\textsc{PyramidDrop}~\cite{xing2024pyramiddrop}), text-agnostic encoder-side dominant token compression (\textsc{VisionZip}~\cite{yang2024visionzip}), hybrid convolutional--attention vision encoders minimizing high-resolution token counts (\textsc{FastVLM}~\cite{vasu2024fastvlm}), and training-free Max--Min Diversity pruning (\textsc{DivPrune}~\cite{alvar2025divprune}). Mechanistically, token-importance scoring evolved across three successive operator generations (Figure~\ref{fig:operators}(B)):
+\begin{equation}
+\label{eq:pruning_operators}
+    \underbrace{s_i = \mathrm{Attn}(q, v_i)}_{\text{Gen-1: Attention Saliency}}
+    \;\;\longrightarrow\;\;
+    \underbrace{s_i^{\mathrm{div}} = s_i - \eta \max_{j \in \mathcal{S}} \mathrm{sim}(v_i, v_j)}_{\text{Gen-2: Relevance--Diversity / MMDP}}
+    \;\;\longrightarrow\;\;
+    \underbrace{s_i^{\mathrm{out}} = \KL\!\bigl(p(y \mid V, q) \,\|\, p(y \mid V_{\setminus i}, q)\bigr)}_{\text{Gen-3: Causal / Output-Shift Fidelity}},
+\end{equation}
+where $\mathcal{S}$ denotes the already-selected visual token subset and $V_{\setminus i}$ removes token $v_i$. Throughout 2026, visual input compression matured across five distinct methodological fronts:
+
+\input{figures/fig_operators}
+\begin{enumerate}[leftmargin=1.6em, itemsep=1.5pt]
+    \item \textbf{Reliability Auditing, Distortion Rectification, and Recovery:} \citet{song2026reliableprune} audit the unreliability of standard token-selection heuristics; \citet{cho2026rectifyprune} rectify feature-space distortions introduced by token reduction; \citet{huang2026reldiversity} analyze when naive relevance--diversity balancing backfires; and \citet{yin2026rescueprune} introduce lightweight post-training recovery that substantially rescues accuracy under aggressive pruning ratios.
+    \item \textbf{Principled Importance Criteria and Pre-LLM Pruning:} Moving beyond raw cross-attention weights, 2026 methods formulate information-gain pruning (\textsc{FP-Prune}~\cite{zhao2026fpprune}), counterfactual causal pruning (\textsc{CausalPrune}~\cite{zheng2026causalprune}), distribution-fidelity preservation (\textsc{DiFiT}~\cite{zhang2026difit}), decoder output shift reduction (\textsc{CAR}~\cite{jiang2026car}), LLM-free spectral structure pruning~\cite{shin2026spectralprune}, cross-modal residual guidance~\cite{ou2026residualprune}, dual task-aware importance (\textsc{DIPrune}~\cite{yang2026diprune}), stepwise and glance-then-select filtering~\cite{he2026stepwisetoken,wang2026glanceselect}, small-VLM disagreement reallocation~\cite{li2026disagreeprune}, and training-free pre-LLM pruning (\textsc{VPRune}~\cite{lv2026vprune}).
+    \item \textbf{Attention Sink Mechanics and Continuous Token Parameterization:} Recent analyses revealed the dual role of visual attention sinks---motivating both sink-bias removal (\textsc{SinkPruner}~\cite{li2026sinkpruner}) and explicit protection of sink tokens for coherent ViT spatial aggregation~\cite{wyatt2026sinktoken}. Going beyond discrete selection altogether, \citet{zhong2026beyondselection} introduce continuous \emph{token parameterization} to sustain accuracy at extreme compression ratios.
+    \item \textbf{Domain-Specialized, Looped-VLM, and KV-Cache Compression:} High-density domains expose failure cliffs of generic pruners, prompting budget-aware OCR compression~\cite{huang2026fineprint}, unified spatiotemporal video token pruning (\textsc{PURA}~\cite{sun2026pura}, \textsc{VidToC}~\cite{xiao2026vidtoc}), visual token compression for looped VLMs (\textsc{LoopZip}~\cite{huang2026loopzip}), and output-aware local page bases for KV-cache compression across long reasoning traces, long videos, and robotic episodes (\textsc{OVAL}~\cite{shahbazi2026oval}).
+    \item \textbf{Action-Guided Embodied Robotics (VLA) Compression:} Driven by the 8.5\% \texttt{cs.RO} share in Figure~\ref{fig:bib_subjects}, action-conditioned pruning retains only tokens causally linked to future motor execution: \textsc{APS-VLA}~\cite{xing2026apsvla}, \textsc{ActPrune}~\cite{moon2026actprune}, \textsc{FastVLA}~\cite{xu2026fastvla}, \textsc{FlowPAC}~\cite{cheng2026flowpac}, and offline probing (\textsc{POKE}~\cite{lee2026poke}).
+\end{enumerate}
+
+\subsection{Thinking-Budget Governance and 3D Compute-Optimal Scaling}
+Complementing visual input compression, thinking-budget methods directly operationalize Equation~\eqref{eq:stopping_rule}: learning to stop overthinking at test time~\cite{bao2025overthinking}, difficulty- and visual-complexity-aware metacognitive routing (\textsc{ThinkWise}~\cite{zhou2026thinkwise}), adaptive switching between low-cost latent states and explicit textual CoT~\cite{kang2026switchlatent,zhou2026thinkaloud}, and suppressing redundant external visual tool calls ($R^2$~\cite{zhao2026r2redundant}).
+
+Unifying visual compression, decoding depth, and external tool invocation under a total serving latency budget $B_{\mathrm{total}}$ yields an explicit \textbf{3D Test-Time Compute Allocation Problem}:
+\begin{equation}
+\label{eq:3d_scaling}
+    \max_{B_{\mathrm{vis}},\, T,\, K}\; \E\bigl[\mathrm{Acc}(B_{\mathrm{vis}}, T, K)\bigr]
+    \qquad \text{s.t.} \qquad
+    c_{\mathrm{prefill}}(B_{\mathrm{vis}}) \;+\; T \cdot c_{\mathrm{decode}}(B_{\mathrm{vis}}) \;+\; K \cdot c_{\mathrm{env}} \;\le\; B_{\mathrm{total}}.
+\end{equation}
+A critical systems insight revealed by Equation~\eqref{eq:3d_scaling} is the \textbf{bilinear KV-cache cross-term $T \cdot c_{\mathrm{decode}}(B_{\mathrm{vis}})$}: because visual tokens remain resident in the key--value cache throughout generation, uncompressed visual inputs ($B_{\mathrm{vis}}$) do not merely incur a one-time prefill penalty---they linearly amplify memory-bandwidth latency across \emph{every} autoregressive deliberation step $t = 1, \dots, T$ (and in multi-turn visual agents, each of the $K$ external actions further appends incremental visual tokens to the active KV cache, coupling $K$ directly into subsequent decode latency). Co-designing visual token reduction alongside optimal stopping $T^*$ therefore yields multiplicative, rather than merely additive, serving speedups.
+
+\paragraph{Practitioner's Decision Recipe Under Latency Constraints.}
+Translating Equation~\eqref{eq:3d_scaling} into concrete system architecture yields three actionable deployment regimes:
+\begin{itemize}[leftmargin=1.5em, itemsep=1.5pt]
+    \item \textbf{Hard Real-Time Closed-Loop Control ($B_{\mathrm{total}} < 50$\,ms; e.g., robotic VLA control, high-speed industrial inspection):} Disable autoregressive textual CoT ($T_{\mathrm{text}} = 0$) and external tools ($K = 0$); pair action-guided pre-LLM token pruning (\textsc{APS-VLA}~\cite{xing2026apsvla}, \textsc{FastVLA}~\cite{xu2026fastvla}) with shallow continuous latent state recurrences (\textsc{LaST0.5}~\cite{zhang2026last05}, \textsc{Physical Words}~\cite{liu2026physicalwords}).
+    \item \textbf{Interactive High-Density Visual Analysis ($B_{\mathrm{total}} \approx 1\text{--}5$\,s; e.g., scientific charts, pathology slides, desktop assistants):} Deploy bimodal metacognitive routing (\textsc{ThinkWise}~\cite{zhou2026thinkwise}, explicit--latent switching~\cite{kang2026switchlatent}) so low-uncertainty queries halt early at $T^*$ while high-uncertainty regions trigger bounded local crop/zoom actions ($K \le 3$; \textsc{Pixel Reasoner}~\cite{su2025pixelreasoner}, \textsc{EVA}~\cite{lei2026eva}) with cross-magnification provenance checks (\textsc{PyraFault}~\cite{wang2026trustzoom}).
+    \item \textbf{Offline Long-Horizon Archive Analysis ($B_{\mathrm{total}} \sim \text{minutes}$; e.g., multi-hour surveillance, meetings, multi-video forensics):} Avoid single-pass full-context compression (Proposition~\ref{prop:video_dpi}); build a lightweight structured System-1 event index (\textsc{VideoJSON}~\cite{guo2026videojson}, \textsc{EC-RAG}~\cite{qin2026ecrag}) paired with iterative query-conditioned System-2 high-resolution frame recall (\textsc{LoopSeek}~\cite{wang2026loopseek}, \textsc{RACER}~\cite{huang2026racer}).
+\end{itemize}

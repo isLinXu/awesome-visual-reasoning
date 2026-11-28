@@ -1,0 +1,145 @@
+\begin{figure}[t]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar stacked,
+    axis lines*=left,
+    width=\textwidth,
+    height=5.9cm,
+    bar width=12pt,
+    enlarge x limits=0.11,
+    ymin=0, ymax=305,
+    ylabel={\scriptsize Monthly Indexed Preprints},
+    ylabel style={font=\sffamily, text=AcadSlate, yshift=-2pt},
+    symbolic x coords={May*,Jun,Jul,Aug,Sep,Oct,Nov*},
+    xtick=data,
+    xticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    yticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    ymajorgrids=true,
+    grid style={dashed, gray!22},
+    legend style={
+        at={(0.5,1.03)}, anchor=south, legend columns=3,
+        font=\sffamily\tiny, text=AcadSlate, draw=none, fill=none, column sep=5pt
+    },
+    legend image code/.code={
+        \draw[#1, draw=none, rounded corners=0.7pt] (0cm,-0.07cm) rectangle (0.21cm,0.09cm);
+    },
+    axis line style={draw=AcadSlate!75, line width=0.6pt},
+    tick style={draw=AcadSlate!75, line width=0.5pt}
+]
+\addplot+[ybar, fill=AcadPlum!90, draw=white, line width=0.35pt] coordinates {
+    (May*,3) (Jun,14) (Jul,8) (Aug,4) (Sep,14) (Oct,17) (Nov*,11)
+};
+\addplot+[ybar, fill=AcadBlue!90, draw=white, line width=0.35pt] coordinates {
+    (May*,1) (Jun,13) (Jul,19) (Aug,35) (Sep,56) (Oct,62) (Nov*,53)
+};
+\addplot+[ybar, fill=AcadAmber!90, draw=white, line width=0.35pt] coordinates {
+    (May*,5) (Jun,35) (Jul,25) (Aug,35) (Sep,45) (Oct,46) (Nov*,40)
+};
+\addplot+[ybar, fill=AcadNavy!90, draw=white, line width=0.35pt] coordinates {
+    (May*,3) (Jun,54) (Jul,29) (Aug,50) (Sep,56) (Oct,79) (Nov*,50)
+};
+\addplot+[ybar, fill=AcadTeal!90, draw=white, line width=0.35pt] coordinates {
+    (May*,1) (Jun,3) (Jul,4) (Aug,17) (Sep,38) (Oct,38) (Nov*,29)
+};
+
+% Exact stacked bar totals
+\node[font=\sffamily\tiny\bfseries, text=AcadGray, above=1pt] at (axis cs:May*,13) {13};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1pt] at (axis cs:Jun,119) {119};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1pt] at (axis cs:Jul,85) {85};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1pt] at (axis cs:Aug,141) {141};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1pt] at (axis cs:Sep,209) {209};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1pt] at (axis cs:Oct,242) {242};
+\node[font=\sffamily\tiny\bfseries, text=AcadGray, above=1pt] at (axis cs:Nov*,183) {183};
+
+% Complete-month growth callout (Jun -> Oct)
+\draw[-{Stealth[length=1.7mm,width=1.2mm]}, dashed, line width=0.7pt, draw=AcadNavy!80]
+    (axis cs:Jun,155) -- (axis cs:Oct,282);
+\node[
+    rectangle, rounded corners=1.5pt, fill=white, draw=AcadNavy!40, line width=0.45pt,
+    font=\sffamily\tiny\bfseries, text=AcadNavy, inner xsep=3.5pt, inner ysep=1.2pt
+] at (axis cs:Jul,258) {$2.03\times$ (+19.4\% CMGR)};
+
+\legend{Latent, Agentic, Video, Multimodal, Efficient}
+\end{axis}
+\end{tikzpicture}
+\caption{Monthly volume by track (2026; *partial months).}
+\label{fig:bib_monthly}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar stacked,
+    axis lines*=left,
+    width=\textwidth,
+    height=5.9cm,
+    bar width=12.5pt,
+    enlarge y limits=0.14,
+    xmin=0, xmax=100,
+    xlabel={\scriptsize Primary arXiv Subject Share (\%)},
+    xlabel style={font=\sffamily, text=AcadSlate, yshift=2pt},
+    symbolic y coords={Efficient,Multimodal,Video,Agentic,Latent},
+    ytick=data,
+    yticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    xticklabel style={font=\sffamily\scriptsize, text=AcadSlate},
+    xmajorgrids=true,
+    grid style={dashed, gray!22},
+    legend style={
+        at={(0.5,1.03)}, anchor=south, legend columns=3,
+        font=\sffamily\tiny, text=AcadSlate, draw=none, fill=none, column sep=5pt
+    },
+    legend image code/.code={
+        \draw[#1, draw=none, rounded corners=0.7pt] (0cm,-0.07cm) rectangle (0.21cm,0.09cm);
+    },
+    axis line style={draw=AcadSlate!75, line width=0.6pt},
+    tick style={draw=AcadSlate!75, line width=0.5pt}
+]
+\addplot+[xbar, fill=AcadNavy!88, draw=white, line width=0.35pt] coordinates {
+    (46.5,Latent) (35.6,Agentic) (88.3,Video) (52.0,Multimodal) (77.7,Efficient)
+};
+\addplot+[xbar, fill=AcadBlue!82, draw=white, line width=0.35pt] coordinates {
+    (14.1,Latent) (36.0,Agentic) (6.1,Video) (16.8,Multimodal) (6.2,Efficient)
+};
+\addplot+[xbar, fill=AcadAmber!88, draw=white, line width=0.35pt] coordinates {
+    (14.1,Latent) (2.1,Agentic) (1.7,Video) (1.6,Multimodal) (8.5,Efficient)
+};
+\addplot+[xbar, fill=AcadPlum!82, draw=white, line width=0.35pt] coordinates {
+    (8.5,Latent) (6.7,Agentic) (0.9,Video) (11.8,Multimodal) (2.3,Efficient)
+};
+\addplot+[xbar, fill=AcadTeal!82, draw=white, line width=0.35pt] coordinates {
+    (8.5,Latent) (5.9,Agentic) (0.9,Video) (8.1,Multimodal) (4.6,Efficient)
+};
+\addplot+[xbar, fill=AcadGray!45, draw=white, line width=0.35pt] coordinates {
+    (8.5,Latent) (13.8,Agentic) (2.2,Video) (9.7,Multimodal) (0.8,Efficient)
+};
+
+% Crisp direct in-bar percentage annotations for salient segments
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:23.25,Latent) {46.5};
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:53.55,Latent) {14.1};
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:67.65,Latent) {14.1};
+
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:17.80,Agentic) {35.6};
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:53.60,Agentic) {36.0};
+\node[font=\sffamily\tiny\bfseries, text=AcadNavy] at (axis cs:93.10,Agentic) {13.8};
+
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:44.15,Video) {88.3};
+
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:26.00,Multimodal) {52.0};
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:60.40,Multimodal) {16.8};
+
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:38.85,Efficient) {77.7};
+\node[font=\sffamily\tiny\bfseries, text=white] at (axis cs:88.15,Efficient) {8.5};
+
+\legend{\texttt{cs.CV}, \texttt{cs.AI}, \texttt{cs.RO}, \texttt{cs.CL}, \texttt{cs.LG}, Other}
+\end{axis}
+\end{tikzpicture}
+\caption{Primary arXiv subject distribution ($\chi^2 = 254.15$).}
+\label{fig:bib_subjects}
+\end{subfigure}
+\caption{Temporal dynamics and disciplinary structure of the 991-paper 2026 tracked corpus. \textbf{(a)} Across the five complete calendar months (June--October 2026), unique monthly submissions grew from 119 to 242 ($2.03\times$, $19.4\%$ CMGR; September bar reflects 209 track assignments due to one multi-label paper); May* covers May 29--31 and Nov* covers November 1--25. \textbf{(b)} Contingency analysis on unique primary track assignments ($N=991$) rejects track--subject independence ($\chi^2 = 254.15$, $\mathrm{df}=20$, $p < 10^{-40}$, Cram\'er's $V = 0.253$), highlighting pronounced \texttt{cs.RO} adoption in Latent (14.1\%) and Efficient (8.5\%) tracks.}
+\label{fig:bibliometrics}
+\end{figure}

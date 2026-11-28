@@ -1,0 +1,60 @@
+\section[Roadmap and Conclusion]{Cross-Paradigm Convergence, Research Roadmap, and Conclusion}
+\label{sec:roadmap}
+
+Propositions~\ref{prop:rlvr}, \ref{prop:latent_dilemma}, \ref{prop:video_dpi}, and~\ref{prop:overthinking} collectively establish that single-axis improvements hit intrinsic mathematical ceilings unless visual grounding, continuous state fidelity, active observation, bounded memory, and compute allocation are co-designed.
+
+\subsection{Empirical Evidence and Four Cross-Paradigm Convergence Axes}
+To quantify cross-track convergence directly from our corpus rather than relying on qualitative anecdotes, we evaluate the secondary-track relevance score $S(p, c_{(2)})$ across all 991 indexed 2026 preprints using paper titles and indexed abstract snippets alone (a conservative lower bound on full-abstract overlap). Even under this strict bound, \textbf{95 / 991 papers (9.6\%)} simultaneously surpass the $\ge 3.0$ inclusion threshold on a second distinct track, peaking at \textbf{30 / 242 (12.4\%)} in October 2026. The strongest lexical interfaces connect Multimodal Foundations with Video (27), Agentic (25), Latent (16), and Efficient (15), alongside 12 direct cross-track papers bridging specialized paradigms (Agentic--Video, Latent--Video, Latent--Agentic, and Efficient--Video/Agentic). Four structural convergence axes crystallize this trend:
+\begin{enumerate}[leftmargin=1.6em, itemsep=2pt]
+    \item \textbf{Latent--Agentic Coupling (Implicit Search and Tool Internalization):} Rather than treating continuous latent thought and external visual tools as mutually exclusive, systems such as \textsc{RISE}~\cite{liu2026rise} and \citet{wu2026recurrentsearch} inject implicit latent state embeddings into GUI search, while \textsc{Tool-to-Self}~\cite{cui2026tooltoself} distills scaffolded external tool trajectories back into native model weights.
+    \item \textbf{Agentic--Video Coupling (Dual-System Active Temporal Reasoning):} Overcoming Proposition~\ref{prop:video_dpi}, long-video architectures increasingly adopt active perception loops---combining System-1 event indexing with System-2 reflective retrieval and RL environments (\textsc{LoopSeek}~\cite{wang2026loopseek}, \textsc{CueKFS}~\cite{kang2026cuekfs}, \textsc{RACER}~\cite{huang2026racer}, \textsc{VMSA}~\cite{choi2026vmsa}, \textsc{VideoGym}~\cite{wang2026videogym}).
+    \item \textbf{Latent \& Efficient Co-Design for Embodied Robotics (Real-Time VLA Control):} Consistent with elevated \texttt{cs.RO} shares in Latent (14.1\%) and Efficient (8.5\%) tracks, robotic manipulation is forcing tight co-design between continuous latent world-action models (\textsc{LaST0.5}~\cite{zhang2026last05}, \textsc{Physical Words}~\cite{liu2026physicalwords}, \citet{zhang2026motionlatent}) and action-guided token pruning (\textsc{APS-VLA}~\cite{xing2026apsvla}, \textsc{ActPrune}~\cite{moon2026actprune}, \textsc{FastVLA}~\cite{xu2026fastvla}).
+    \item \textbf{Full-Stack Efficiency (Joint Token--Depth Co-Optimization):} Emerging methods unify visual input compression, KV-cache management, and adaptive reasoning depth into a single compute stack (Equation~\eqref{eq:3d_scaling}), spanning looped-VLM token compression (\textsc{LoopZip}~\cite{huang2026loopzip}), output-aware KV bases (\textsc{OVAL}~\cite{shahbazi2026oval}), explicit--latent switching~\cite{kang2026switchlatent,zhou2026thinkaloud}, and difficulty-aware budgets (\textsc{ThinkWise}~\cite{zhou2026thinkwise}).
+\end{enumerate}
+
+\input{figures/fig_roadmap}
+
+\subsection{Phased Research Roadmap (2026--2028+)}
+Figure~\ref{fig:roadmap} organizes the trajectory of visual reasoning into three successive horizons:
+
+\paragraph{Horizon I (2026--2027): Epistemic Grounding and Measurement Rigor.}
+Immediate community effort must dismantle the linguistic shortcut equilibrium and standardize measurement: (i) replacing outcome-only RLVR with module-specific credit assignment~\cite{cho2026wrongmodule}, counterfactual visual negatives~\cite{liu2026ablatednegatives,feng2026vcopd}, and relational/calibrated PRMs~\cite{zhang2026relprm,reddy2026humbleprm}; (ii) mandating causal pathway-ablation benchmarks for latent visual reasoning~\cite{qiu2026latenttaxonomy,xiao2026rethinkinglatent}; (iii) hardening computer-use agents against asynchronous UI drift~\cite{srinivasan2026stalescreen}, false reward verification~\cite{wang2026vericua}, and visual prompt injection~\cite{zhang2026promptinj}; and (iv) adopting the four-pillar Pareto evaluation standard (Section~\ref{sec:benchmarks}).
+
+\paragraph{Horizon II (2027--2028): Cross-Paradigm Unification and Open Infrastructure Parity.}
+Mid-term progress will consolidate isolated prototypes into reusable architectures and software infrastructure: (i) \textbf{bimodal metacognitive controllers} routing dynamically between fast continuous latent computation and auditable natural-language chains~\cite{kang2026switchlatent,zhao2026selfexplainlatent}; (ii) \textbf{progressive tool-to-latent internalization} converting high-frequency zoom, crop, and measurement routines into single-pass native capabilities~\cite{cui2026tooltoself}; (iii) \textbf{dual-system video agents} pairing structured event indexes (\textsc{VideoJSON}~\cite{guo2026videojson}) with targeted System-2 recall; and (iv) \textbf{reversing the open-source ecosystem imbalance} (Figure~\ref{fig:ecosystem_metrics}) through serving-engine-native token pruning plugins and standardized latent-CoT training libraries.
+
+\paragraph{Horizon III (2028+): Compute-Optimal Autonomous Visual Intelligence.}
+Long-term systems will approximate Equation~\eqref{eq:unified_obj} end-to-end across digital and physical environments: (i) \textbf{unified world--action foundation models} executing real-time continuous visual reasoning inside closed-loop robotic policies; (ii) \textbf{lifelong streaming episodic memory} sustaining multi-evidence causal recall over multi-day video streams under strictly bounded memory; (iii) \textbf{joint 3D compute allocation} dynamically trading off perceptual input budget $B_{\mathrm{vis}}$, internal depth $T$, and external actions $K$ per query; and (iv) \textbf{self-verifying autonomy} equipped with provenance certification and calibrated abstention under open-world uncertainty.
+
+\subsection{Six Falsifiable Open Research Problems}
+Table~\ref{tab:open_problems} distills six open problems paired with concrete, falsifiable milestones to guide benchmark construction and algorithmic evaluation.
+
+\begin{table}[t]
+\centering
+\caption{Six open research problems in Visual Reasoning (2026--2028+) with concrete, falsifiable acceptance criteria.}
+\label{tab:open_problems}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.85cm} L{4.65cm} Y}
+\toprule
+\thdr{Open Problem} & \thdr{Theoretical / Empirical Bottleneck} & \thdr{Falsifiable Milestone / Acceptance Criterion} \\
+\midrule
+\textbf{\color{AcadNavy}OP1:} Grounded Visual Credit Assignment & Outcome-only RLVR reinforces ungrounded language shortcuts (Proposition~\ref{prop:rlvr})~\cite{cho2026wrongmodule,bi2026persistence}. & Relational PRMs detect $>95\%$ of perceptually false steps while preserving $<2\%$ drop under counterfactual image edits. \\
+\addlinespace[2pt]
+\textbf{\color{AcadNavy}OP2:} Causal Latent Faithfulness & Continuous latent vectors resist inspection and risk representation collapse (Proposition~\ref{prop:latent_dilemma})~\cite{qiu2026latenttaxonomy,luo2026mentalimagery}. & Standardized latent-ablation suites verify monotonic accuracy degradation under visual-latent perturbation plus faithful on-demand verbalization. \\
+\addlinespace[2pt]
+\textbf{\color{AcadNavy}OP3:} Bounded Streaming Causality & Query-agnostic memory hits an irreducible entropy floor over long streams (Proposition~\ref{prop:video_dpi})~\cite{guo2026videojson}. & Constant-memory dual-system streaming agents achieve $>80\%$ multi-evidence causal recall over 24-hour continuous video at sub-second query latency. \\
+\addlinespace[2pt]
+\textbf{\color{AcadNavy}OP4:} Joint $(B_{\mathrm{vis}}, T, K)$ Scaling & Input pruning, CoT length, and external tool calls are tuned independently, triggering overthinking (Proposition~\ref{prop:overthinking}). & A single metacognitive allocator strictly dominates fixed-resolution and fixed-CoT baselines everywhere along the accuracy--P95-latency Pareto frontier. \\
+\addlinespace[2pt]
+\textbf{\color{AcadNavy}OP5:} Epistemic \& Adversarial Safety & Visual prompt injection, stale UI states, and unverified zooms undermine deployment~\cite{zhang2026promptinj,wang2026trustzoom}. & Provenance verification and calibrated abstention reduce adaptive visual prompt-injection hijack rates below $1\%$ on live OS suites. \\
+\addlinespace[2pt]
+\textbf{\color{AcadNavy}OP6:} Open-Source Infrastructure Parity & Latent ($0.5\%$ stars, 2.8\% code) and Efficient ($0.1\%$ stars, 0.8\% code) lack reusable libraries (Figure~\ref{fig:ecosystem_metrics}). & Serving-engine-native Pareto pruning plugins and open latent-CoT training suites achieve community-wide baseline adoption. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Conclusion}
+\label{sec:conclusion}
+Visual reasoning has moved decisively beyond static perceptual recognition into a rich, interdisciplinary discipline uniting multimodal post-training, continuous latent computation, active agentic perception, long-horizon temporal modeling, and compute-optimal inference. By formulating these five fronts as axis-aligned projections along five coupled design dimensions of a single Active Perceptual Inference objective, proving four structural bounds governing RLVR grounding, latent quantization versus collapse, video memory compression, and cognitive overthinking, and auditing 1,039 verified papers alongside 127 open-source ecosystems, this paper provides a rigorous foundation for the next phase of research. Enduring progress over 2026--2028+ will depend not on scaling static vision encoders or unconstrained textual chains in isolation, but on building unified, empirically verifiable systems that ground every step in visual evidence while allocating perceptual and cognitive compute strictly on demand.

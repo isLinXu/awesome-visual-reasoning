@@ -1,0 +1,198 @@
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    every node/.style={font=\sffamily},
+    panelhdr/.style={font=\sffamily\footnotesize\bfseries, text=AcadNavy, anchor=west},
+    box/.style={rectangle, rounded corners=2pt, draw=#1!65, fill=#1!4, line width=0.8pt, align=center, inner sep=4pt, text=AcadNavy},
+    arr/.style={-{Stealth[length=2.0mm,width=1.4mm]}, line width=0.85pt, draw=AcadSlate!85}
+]
+
+% ================= PANEL [A]: ENCODER PRETRAINING MISMATCH =================
+\node[panelhdr] at (0, 0.35) {[A] FRONT-END ENCODER GEOMETRY: CONTRASTIVE POOLING VS.\ DENSE SPATIAL FEATURES};
+\draw[AcadNavy!40, line width=0.65pt] (0, 0.12) -- (16.2, 0.12);
+
+% Mini Dense Scientific Chart (Original Image I)
+\begin{scope}[shift={(0.05,-2.55)}]
+    \draw[draw=AcadNavy!75, fill=white, rounded corners=1.5pt, line width=0.8pt] (0,0) rectangle (2.75,2.15);
+    \node[font=\sffamily\tiny\bfseries, text=AcadNavy, above=1.5pt] at (1.375,2.15) {Target Visual Evidence};
+    \node[font=\sffamily\scriptsize, text=AcadSlate, below=2pt] at (1.375,0) {Dense Image $I$};
+    % 2x2 mini subplots
+    \foreach \ox/\oy in {0.18/1.15, 1.48/1.15, 0.18/0.18, 1.48/0.18}{
+        \draw[AcadGray!60, line width=0.4pt] (\ox,\oy) rectangle (\ox+1.08,\oy+0.82);
+        \draw[AcadNavy!70, line width=0.45pt] (\ox+0.12,\oy+0.12) -- (\ox+0.12,\oy+0.74);
+        \draw[AcadNavy!70, line width=0.45pt] (\ox+0.12,\oy+0.12) -- (\ox+0.98,\oy+0.12);
+    }
+    % Subplot 1: scatter trend
+    \foreach \px/\py in {0.35/1.38,0.48/1.46,0.55/1.55,0.68/1.58,0.82/1.72,0.95/1.78,1.06/1.82}{
+        \fill[AcadBlue!85] (\px,\py) circle (1.0pt);
+    }
+    \draw[AcadAmber, line width=0.6pt] (0.32,1.34) -- (1.10,1.84);
+    % Subplot 2: mini bars
+    \foreach \bx/\bh in {1.68/0.25,1.84/0.46,2.00/0.60,2.16/0.38,2.32/0.52}{
+        \fill[AcadTeal!85] (\bx,1.27) rectangle (\bx+0.11,1.27+\bh);
+    }
+    % Subplot 3: curve + ticks
+    \draw[AcadPlum, line width=0.65pt] (0.32,0.34) .. controls (0.58,0.82) and (0.85,0.42) .. (1.12,0.84);
+    % Subplot 4: dense scatter
+    \foreach \px/\py in {1.68/0.38,1.78/0.52,1.92/0.45,2.04/0.64,2.18/0.58,2.30/0.76,2.40/0.72}{
+        \fill[AcadNavy!75] (\px,\py) circle (1.0pt);
+    }
+\end{scope}
+
+% Parallel branching arrows from Dense Image I
+\draw[arr, rounded corners=3pt] (2.82,-1.15) -- (3.35,-1.15) |- (3.85,-0.75);
+\draw[arr, rounded corners=3pt] (2.82,-1.75) -- (3.35,-1.75) |- (3.85,-2.25);
+
+% Upper Branch: CLIP / SigLIP Contrastive Encoder (Trapezoid)
+\filldraw[fill=SubtleBg, draw=AcadSlate!80, line width=0.8pt] (3.85,-0.20) -- (5.95,-0.40) -- (5.95,-1.10) -- (3.85,-1.30) -- cycle;
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (4.90,-0.60) {Image--Text Encoder};
+\node[font=\sffamily\tiny, text=AcadSlate, align=center] at (4.90,-0.92) {CLIP / SigLIP (Contrastive)};
+
+\draw[arr] (5.97,-0.75) -- node[above=1pt, font=\sffamily\tiny, text=AcadSlate] {Global pooling} (7.55,-0.75);
+
+% Semantic Embedding Vector (compact 4-cell bar)
+\foreach \k in {0,1,2,3}{
+    \filldraw[fill=AcadSlate!55, draw=AcadNavy!75, line width=0.45pt] (7.60,-0.35-\k*0.21) rectangle (7.92,-0.56-\k*0.21);
+}
+\node[font=\sffamily\tiny, text=AcadNavy, align=center] at (8.75,-0.75) {Semantic\\[-1pt]Emb.\ $f_{\mathrm{sem}}$};
+
+\draw[arr] (9.45,-0.75) -- (10.10,-0.75);
+
+% Warning card (loss of fine geometry)
+\node[
+    rectangle, rounded corners=2pt, draw=AcadAmber!80, fill=AcadAmber!8,
+    line width=0.75pt, text width=5.65cm, align=left, inner xsep=7pt, inner ysep=5pt,
+    anchor=west
+] at (10.15,-0.75) {
+    \scriptsize\textbf{\color{AcadAmber!90!black}Loss of Fine Geometry \& Axis Ticks}\\[-0.5pt]
+    \tiny\color{AcadSlate}Global caption alignment discards orientation, fine OCR, and spatial offsets (drives \textsc{BLINK} / \textsc{CharXiv} errors).
+};
+
+% Lower Branch: Dense Self-Supervised / Hybrid ViT (Trapezoid)
+\filldraw[fill=AcadTeal!10, draw=AcadTeal!85, line width=0.85pt] (3.85,-1.70) -- (5.95,-1.90) -- (5.95,-2.60) -- (3.85,-2.80) -- cycle;
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (4.90,-2.10) {Dense / Hybrid Encoder};
+\node[font=\sffamily\tiny, text=AcadTeal!90!black, align=center] at (4.90,-2.42) {DINOv2 / FastViTHD};
+
+\draw[arr, draw=AcadTeal!85] (5.97,-2.25) -- node[above=1pt, font=\sffamily\tiny, text=AcadTeal!90!black] {Dense spatial map} (7.55,-2.25);
+
+% Spatially Grounded Feature Grid (4x2 mini grid)
+\foreach \r in {0,1,2,3}{
+    \foreach \c in {0,1}{
+        \filldraw[fill=AcadTeal!75, draw=AcadNavy!70, line width=0.4pt] (7.56+\c*0.20,-1.85-\r*0.21) rectangle (7.76+\c*0.20,-2.06-\r*0.21);
+    }
+}
+\node[font=\sffamily\tiny, text=AcadNavy, align=center] at (8.75,-2.25) {Spatially\\[-1pt]Grounded $f_{\mathrm{geo}}$};
+
+\draw[arr, draw=AcadTeal!85] (9.45,-2.25) -- (10.10,-2.25);
+
+% Success card (preserves spatial geometry)
+\node[
+    rectangle, rounded corners=2pt, draw=AcadTeal!75, fill=AcadTeal!8,
+    line width=0.75pt, text width=5.65cm, align=left, inner xsep=7pt, inner ysep=5pt,
+    anchor=west
+] at (10.15,-2.25) {
+    \scriptsize\textbf{\color{AcadTeal!90!black}Preserved Spatial \& Geometric Structure}\\[-0.5pt]
+    \tiny\color{AcadSlate}Retains dense local correspondences, fine tick alignment, and multi-object layout for downstream reasoning.
+};
+
+% ================= PANEL [B]: CROSS-TILE BOUNDARY FRAGMENTATION =================
+\node[panelhdr] at (0, -3.55) {[B] CROSS-TILE BOUNDARY FRAGMENTATION IN ANYRES VS.\ NATIVE DYNAMIC RESOLUTION};
+\draw[AcadNavy!40, line width=0.65pt] (0, -3.78) -- (16.2, -3.78);
+
+% 2x2 AnyRes Tile Grid
+\begin{scope}[shift={(0.05,-6.65)}]
+    \draw[draw=AcadNavy!80, fill=white, line width=0.85pt] (0,0) rectangle (3.30,2.50);
+    \draw[dashed, AcadTeal, line width=0.8pt] (1.15,0) -- (1.15,2.50);
+    \draw[dashed, AcadTeal, line width=0.8pt] (2.30,0) -- (2.30,2.50);
+    \draw[dashed, AcadTeal, line width=0.8pt] (0,1.25) -- (2.30,1.25);
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (0.575,1.88) {Tile 1};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (1.725,1.88) {Tile 2};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (0.575,0.62) {Tile 3};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (1.725,0.62) {Tile 4};
+    \node[font=\sffamily\tiny\bfseries, text=AcadSlate, align=center] at (2.80,1.25) {Global\\[-1pt]Thumb};
+    % Seam focus circle
+    \draw[densely dotted, AcadNavy, line width=0.85pt] (2.30,1.25) circle (0.28cm);
+    \node[font=\sffamily\scriptsize, text=AcadSlate, below=3pt] at (1.65,0) {AnyRes High-Res Tiling};
+\end{scope}
+
+% Projection cone from seam focus circle to Zoom Loupe
+\draw[densely dotted, AcadNavy!70, line width=0.7pt] (2.45,-5.14) -- (5.15,-4.22);
+\draw[densely dotted, AcadNavy!70, line width=0.7pt] (2.45,-5.66) -- (5.15,-6.58);
+
+% Zoomed Magnifier Loupe showing Tile-Edge Fracture
+\begin{scope}[shift={(5.45,-5.40)}]
+    \filldraw[fill=white, draw=AcadNavy, densely dotted, line width=0.95pt] (0,0) circle (1.22cm);
+    % Fractured chart axes right across the seam
+    \draw[AcadNavy, line width=0.75pt] (0,-1.05) -- (0,1.05);
+    \draw[AcadNavy, line width=0.75pt] (-1.08,0) -- (1.08,0);
+    % Dashed seam highlight
+    \draw[dashed, AcadAmber!90!black, line width=0.85pt] (0.04,-1.08) -- (0.04,1.08);
+    \draw[dashed, AcadAmber!90!black, line width=0.85pt] (-1.08,-0.04) -- (1.08,-0.04);
+    % Split tick labels
+    \node[font=\sffamily\tiny\bfseries, text=AcadAmber!90!black, align=center] at (-0.48,0.65) {Geometric\\[-1pt]Discontinuity};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (-0.42,0.22) {0.05};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (0.46,0.22) {0.10};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (-0.42,-0.25) {0.05};
+    \node[font=\sffamily\scriptsize, text=AcadNavy] at (0.46,-0.25) {0.10};
+    \node[font=\sffamily\scriptsize, text=AcadSlate, align=center, below=3pt] at (0,-1.22) {Boundary Fracture\\[-1pt]\tiny at Tile Edges};
+\end{scope}
+
+% Fan arrows from Zoom Loupe into ViT Patch Grid
+\draw[arr] (6.67,-5.05) to[out=20,in=180] (7.85,-4.45);
+\draw[arr] (6.70,-5.22) to[out=10,in=180] (7.85,-4.95);
+\draw[arr] (6.70,-5.58) to[out=-10,in=180] (7.85,-5.75);
+\draw[arr] (6.67,-5.75) to[out=-20,in=180] (7.85,-6.25);
+
+% ViT Patch Token Grid (5x3)
+\begin{scope}[shift={(7.95,-6.45)}]
+    \foreach \r in {0,1,2,3,4}{
+        \foreach \c in {0,1,2}{
+            \filldraw[fill=AcadTeal!80, draw=AcadNavy!75, rounded corners=0.8pt, line width=0.5pt] (\c*0.44,\r*0.44) rectangle (\c*0.44+0.34,\r*0.44+0.34);
+        }
+    }
+    % Highlight 2 fractured boundary patches in muted slate
+    \filldraw[fill=AcadGray!55, draw=AcadNavy!75, rounded corners=0.8pt, line width=0.5pt] (0,0) rectangle (0.34,0.34);
+    \filldraw[fill=AcadGray!55, draw=AcadNavy!75, rounded corners=0.8pt, line width=0.5pt] (0.88,0) rectangle (1.22,0.34);
+    \node[font=\sffamily\scriptsize, text=AcadSlate, align=center, below=3pt] at (0.61,0) {ViT Patch\\[-1pt]\tiny Tokens};
+\end{scope}
+
+\draw[arr] (9.35,-5.40) -- (10.05,-5.40);
+
+% Feature Fusion & Projection Trapezoid
+\filldraw[fill=SubtleBg, draw=AcadNavy!80, line width=0.85pt] (10.10,-4.25) -- (11.65,-4.55) -- (11.65,-6.25) -- (10.10,-6.55) -- cycle;
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (10.88,-5.40) {Feature\\Fusion \&\\Projection};
+\node[font=\sffamily\tiny, text=AcadSlate, below=3pt] at (10.88,-6.55) {MLP / Resampler};
+
+\draw[arr] (11.70,-5.40) -- (12.40,-5.40);
+
+% VLM Decoder Backbone Trapezoid with Visual KV Cache stack
+\filldraw[fill=SubtleBg, draw=AcadNavy!85, line width=0.9pt] (12.45,-4.20) -- (14.45,-4.50) -- (14.45,-6.30) -- (12.45,-6.60) -- cycle;
+% Stacked KV cards icon
+\filldraw[fill=white, draw=AcadNavy!70, rounded corners=1pt, line width=0.55pt] (13.05,-4.78) rectangle (13.95,-5.35);
+\filldraw[fill=AcadTeal!15, draw=AcadTeal!85, rounded corners=1pt, line width=0.6pt] (12.95,-4.88) rectangle (13.85,-5.45);
+\node[font=\sffamily\tiny\bfseries, text=AcadTeal!90!black] at (13.40,-5.16) {KV Cache};
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, align=center] at (13.45,-5.88) {VLM Decoder\\[-1pt]\scriptsize $f_{\theta_{\mathrm{dec}}}$};
+\node[font=\sffamily\tiny, text=AcadSlate, below=3pt] at (13.45,-6.60) {LLM Backbone};
+
+% Outputs
+\draw[arr] (14.50,-5.05) -- (15.10,-5.05);
+\node[font=\sffamily\scriptsize\bfseries, text=AcadNavy, anchor=west] at (15.14,-5.05) {Answer $\hat{y}$};
+\draw[arr] (14.50,-5.75) -- (15.10,-5.75);
+\node[font=\sffamily\scriptsize, text=AcadSlate, anchor=west] at (15.14,-5.75) {CoT $z_{1:T}$};
+
+% Bottom Comparison Strip: Native Dynamic ViT Remedy
+\node[
+    rectangle, rounded corners=2pt, draw=AcadBlue!50, fill=AcadBlue!5,
+    line width=0.65pt, minimum width=16.2cm, inner ysep=4.5pt, align=center,
+    font=\sffamily\scriptsize, text=AcadNavy
+] at (8.10,-8.02) {
+    \textbf{\color{AcadBlue}Architectural Remedy (Native Dynamic-Resolution ViT):}\;
+    Windowed attention + 2D-RoPE (e.g., Qwen2.5-VL) preserves arbitrary aspect ratios contiguously, eliminating cross-tile seam fractures.
+};
+
+\end{tikzpicture}%
+}
+\caption{Front-end perceptual bottlenecks preceding multimodal reasoning. \textbf{(A)}~Language-aligned contrastive encoders (CLIP/SigLIP) discard fine-grained spatial geometry and axis ticks under global semantic pooling, whereas dense self-supervised or hybrid encoders retain local structure. \textbf{(B)}~Dynamic multi-crop tiling (AnyRes) fractures contiguous chart axes and multi-object layouts across tile seams before tokens enter the LLM KV cache, motivating native dynamic-resolution ViTs with 2D-RoPE.}
+\label{fig:pre_encoder}
+\end{figure}

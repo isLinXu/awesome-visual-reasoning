@@ -1,0 +1,59 @@
+\section[Empirical Analysis]{Quantitative Bibliometric and Ecosystem Analysis}
+\label{sec:empirical}
+
+To test whether the theoretical structure of Section~\ref{sec:framework} reflects actual community dynamics, we audit a systematically curated corpus of \textbf{1,039 verified papers}---comprising \textbf{48} arXiv-verified foundational milestones spanning 2023--2025 (including the 2024~Q4--2025~Q3 transition wave across RLVR, agentic vision, streaming video, and visual compression) and \textbf{991} continuously indexed preprints published between May 29 and November 25, 2026---paired with daily longitudinal snapshots of \textbf{127} open-source GitHub repositories totaling \textbf{352,863} cumulative stars (Table~\ref{tab:taxonomy_overview}). The complete automated acquisition pipeline, three-stage quality gate, and scoring equations are documented in Appendix~\ref{app:methodology}.
+
+\begin{table}[t]
+\centering
+\caption{Quantitative summary of the audited corpus (cutoff: November 26, 2026). Score statistics report mean $\pm$ standard deviation and median [IQR] of the deterministic relevance score $S(p, c)$ (Appendix~\ref{app:methodology}); ``Code'' reports linked public code repositories among recent indexed document rows ($n=801$ across five track tables).}
+\label{tab:taxonomy_overview}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{Y r r c r r r}
+\toprule
+\thdr{Research Track} & \thdr{Found.} & \thdr{2026} & \thdr{Score Mean$\pm$SD / Med [IQR]} & \thdr{Code} & \thdr{Repos} & \thdr{Stars (Med.)} \\
+\midrule
+\trackdot{AcadNavy}Multimodal Foundations & 12 & 321 & $6.96\pm 2.69$ / $6.5\,[5.0, 8.5]$ & 10.0\% & 24 & 82,475 (385) \\
+\trackdot{AcadBlue}Agentic Vision & 11 & 239 & $7.07\pm 2.22$ / $7.0\,[5.0, 8.5]$ & 11.0\% & 61 & 247,948 (877) \\
+\trackdot{AcadAmber}Video Reasoning & 9 & 231 & $7.36\pm 2.75$ / $7.5\,[4.5, 9.0]$ & 2.5\% & 38 & 20,634 (194) \\
+\trackdot{AcadTeal}Efficient Reasoning & 8 & 130 & $6.17\pm 2.01$ / $6.0\,[4.5, 7.5]$ & 0.8\% & 2 & 192 (103) \\
+\trackdot{AcadPlum}Latent Visual Reasoning & 8 & 71 & $6.88\pm 3.07$ / $6.0\,[4.5, 9.0]$ & 2.8\% & 4 & 1,904 (169) \\
+\midrule
+\textbf{\color{AcadNavy}Total (Unique)} & \textbf{48} & \textbf{991} & --- & \textbf{6.2\%} & \textbf{127} & \textbf{352,863 (421)} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\input{figures/fig_bibliometrics}
+
+\subsection{Temporal Growth Dynamics (June--October 2026)}
+To avoid boundary-truncation distortion from partial ingestion months (May~29--31: 13 papers; November~1--25: 183 papers), we evaluate growth strictly over the five complete calendar months from June through October 2026 (Figure~\ref{fig:bib_monthly}). Unique monthly submissions rose from 119 (June) to 85 (July), 141 (August), 208 (September), and 242 (October)---a $2.03\times$ net expansion corresponding to a \textbf{19.4\% compound monthly growth rate (CMGR)}. Growth is markedly heterogeneous across tracks: \emph{Agentic Vision} expanded $4.77\times$ (from 13 to 62 papers/month) and \emph{Efficient Visual Reasoning} surged $12.67\times$ (from 3 to 38 papers/month in both September and October), whereas \emph{Video Reasoning} (35 to 46, $1.31\times$) and \emph{Multimodal Foundations} (54 to 79, $1.46\times$) grew from larger established baselines.
+
+\subsection{Disciplinary Stratification and Robotics Convergence}
+To test whether the five tracks draw from distinct academic communities, we construct the $5 \times 6$ contingency table of Track $\times$ Primary arXiv Subject (\texttt{cs.CV}, \texttt{cs.AI}, \texttt{cs.CL}, \texttt{cs.LG}, \texttt{cs.RO}, and \texttt{Other}; Figure~\ref{fig:bib_subjects}). Retaining strictly unique primary track assignments ($N = 991$, satisfying exact observation independence), a Pearson chi-square test decisively rejects disciplinary independence ($\chi^2 = 254.15$, $\mathrm{df} = 20$, $p < 10^{-40}$) with a moderate-to-large association effect size (Cram\'er's $V = 0.2532$); including the single multi-label boundary tie ($N = 992$ track assignments) yields virtually identical results ($\chi^2 = 254.91$, Cram\'er's $V = 0.2535$). Three substantive patterns stand out:
+\begin{enumerate}[leftmargin=1.6em, itemsep=2pt]
+    \item \textbf{Vision-Centric vs.\ AI-Interdisciplinary Split:} \emph{Video Reasoning} (88.3\% \texttt{cs.CV}) and \emph{Efficient Visual Reasoning} (77.7\% \texttt{cs.CV}) remain anchored in computer vision, whereas \emph{Agentic Vision} splits nearly evenly between \texttt{cs.AI} (36.0\%) and \texttt{cs.CV} (35.6\%) while exhibiting the largest interdisciplinary tail (13.8\% \texttt{Other}, led by \texttt{cs.CR} security with 10 papers and \texttt{cs.HC} human--computer interaction with 8 papers).
+    \item \textbf{Multi-Disciplinary Substrate:} \emph{Multimodal Foundations} exhibits the broadest subject dispersion (52.0\% \texttt{cs.CV}, 16.8\% \texttt{cs.AI}, 11.8\% \texttt{cs.CL}, 8.1\% \texttt{cs.LG}, plus 6 \texttt{cs.SD} omni-modal speech/audio papers).
+    \item \textbf{Embodied Robotics (\texttt{cs.RO}) Pull in Latent and Efficient Tracks:} Notably, \texttt{cs.RO} ties \texttt{cs.AI} as the second-largest primary category in \emph{Latent Visual Reasoning} (14.1\%, 10/71 papers) and ranks second in \emph{Efficient Visual Reasoning} (8.5\%, 11/130 papers), compared with only 1.6\%--2.1\% in the other three tracks. This statistically distinct robotics concentration reflects hard real-time control-loop constraints in Vision-Language-Action (VLA) policies, which cannot absorb either verbose textual CoT decoding or uncompressed multi-camera token streams.
+\end{enumerate}
+
+\input{figures/fig_ecosystem_metrics}
+
+\subsection{Concentration Indices and the Infrastructure Reproducibility Gap}
+Comparing research volume against open-source ecosystem adoption uncovers a pronounced structural asymmetry (Figure~\ref{fig:ecosystem_metrics}). Quantifying track-level concentration via the Herfindahl--Hirschman Index ($\mathrm{HHI} = \sum_{c=1}^5 s_c^2$, where $0.200$ denotes perfect uniformity across five tracks), we observe:
+\begin{equation}
+\label{eq:hhi}
+    \mathrm{HHI}_{\mathrm{papers}} = 0.239 \qquad \text{vs.} \qquad \mathrm{HHI}_{\mathrm{stars}} = 0.551 \quad (2.31\times \text{ higher concentration}).
+\end{equation}
+Across all 127 tracked repositories (predominantly Python: 91, TypeScript: 6, Rust: 6), star distribution is heavily skewed ($\mathrm{Gini} = 0.798$; median 421 stars, IQR $[142,\; 1{,}829]$). \emph{Agentic Vision} accounts for 24.1\% of indexed papers yet captures \textbf{70.2\%} of track-attributed GitHub stars (247,948 stars across 61 repositories; median 877), whereas \emph{Latent Visual Reasoning} (0.54\%, 4 repos) and \emph{Efficient Visual Reasoning} (0.05\%, 2 repos) remain severely under-represented in reusable software infrastructure. Decomposing the Agentic Vision repositories reveals an even sharper nuance: the top 10 repositories alone concentrate \textbf{80.3\%} of all Agentic stars (199,154 / 247,948), driven predominantly by developer-facing desktop and browser automation stacks (\texttt{UI-TARS-desktop}, \texttt{cua}, \texttt{page-agent}, \texttt{agent-desktop}, \texttt{OmniParser}), whereas pure scientific training scaffolds (e.g., modular RLVR trainers, latent-CoT libraries, and Pareto pruning engines) remain scarce across \emph{all} tracks.
+
+Crucially, an independent metric extracted directly from the repository's indexed Markdown tables corroborates this imbalance (Figure~\ref{fig:eco_code}). Because each track document retains up to the 200 most recent entries for display (200 each for Multimodal, Agentic, and Video; 130 for Efficient; and 71 for Latent, totaling $n = 801$ recent indexed rows), linked public code availability reaches 11.0\% in Agentic Vision (22/200) and 10.0\% in Multimodal Foundations (20/200), but drops sharply to 2.8\% in Latent (2/71), 2.5\% in Video (5/200), and just 0.8\% in Efficient Visual Reasoning (1/130).
+
+\subsection{Threats to Validity and Sensitivity Verification}
+Rigorous interpretation of these empirical findings requires noting three methodological threats to validity:
+\begin{itemize}[leftmargin=1.5em, itemsep=1.5pt]
+    \item \textbf{Construct Validity (Lexical Track Assignment):} Automated assignment via deterministic keyword scoring (Appendix~\ref{app:methodology}) guarantees reproducibility and eliminates subjective cherry-picking, but may under-index papers introducing non-standard terminology. Two internal diagnostics confirm strong boundary separation: first, across all $N=991$ tracked papers, the deterministic top-1 vs.\ top-2 track score margin has median $6.0$ (IQR $[4.0, 7.5]$), with $91.4\%$ ($906/991$) exceeding a $3.0$-point separation and $69.1\%$ ($685/991$) exceeding $4.5$ points; second, varying the inclusion cutoff across $S(p, c^*) \ge \{3.0, 4.5, 6.0, 7.5\}$ ($N = 991 \to 435$, Appendix Table~\ref{tab:sensitivity}) strengthens disciplinary stratification monotonically (Cram\'er's $V$: $0.253 \to 0.290$, all $p < 10^{-20}$) while preserving track balance ($\mathrm{HHI}_{\mathrm{papers}} \in [0.239, 0.249]$) and elevated \texttt{cs.RO} shares in both Latent and Efficient tracks. To support external human verification without fabricating annotations, we release both a deterministic 100-paper stratified audit manifest (\texttt{paper/scripts/audit\_sample\_100.csv}) and a turnkey evaluation script (\texttt{paper/scripts/eval\_audit.py}) computing accuracy, Macro-$F_1$, dual-annotator Cohen's $\kappa$ with 95\% confidence intervals, and a LaTeX confusion matrix.
+    \item \textbf{Internal Validity (Ingestion Window, Historical Continuity, and Code Detection):} Because continuous automated indexing spans May 29--November 25, 2026, complete-month growth statistics strictly exclude partial boundary months (May, November) and do not extrapolate velocity to earlier periods; historical continuity across the 2024~Q4--2025~Q3 transition period is instead maintained explicitly through our expanded 48-paper curated foundational backbone. Linked code rates reflect explicit URLs detected in arXiv abstracts or HuggingFace metadata at ingestion time and therefore represent a conservative lower bound on eventual code release.
+    \item \textbf{External Validity (GitHub Stars as Ecosystem Proxy):} GitHub stars conflate academic research utility with broader developer enthusiasm (especially for consumer desktop and browser agents in Agentic Vision). Nevertheless, convergence between repository concentration ($\mathrm{HHI}_{\mathrm{stars}} = 0.551$) and arXiv code-link rates confirms a genuine disparity in open-source tooling maturity.
+\end{itemize}

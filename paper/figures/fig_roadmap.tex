@@ -1,0 +1,92 @@
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    every node/.style={font=\sffamily},
+    phase/.style={
+        rectangle, rounded corners=2.5pt, draw=#1!55, fill=white,
+        line width=0.85pt, minimum width=5.12cm, text width=4.52cm, align=left, inner xsep=8pt, inner ysep=7.5pt, text=AcadNavy
+    },
+    hdr/.style={
+        rectangle, rounded corners=2.5pt, fill=#1, text=white,
+        font=\sffamily\footnotesize\bfseries, align=center, inner ysep=5.5pt, inner xsep=5pt, minimum width=5.12cm
+    },
+    badge/.style={
+        rectangle, rounded corners=1.5pt, fill=#1!12, draw=#1!45, line width=0.45pt,
+        font=\sffamily\tiny\bfseries, text=#1, inner xsep=4pt, inner ysep=1.5pt
+    },
+    arrow/.style={-{Stealth[length=2.2mm,width=1.6mm]}, line width=1.05pt, draw=AcadSlate!85}
+]
+
+% Top Timeline Spine
+\node[badge=AcadNavy] (T1) at (0, 0.72) {HORIZON I $\;\cdot\;$ 2026--2027};
+\node[badge=AcadBlue] (T2) at (5.54, 0.72) {HORIZON II $\;\cdot\;$ 2027--2028};
+\node[badge=AcadTeal] (T3) at (11.08, 0.72) {HORIZON III $\;\cdot\;$ 2028+};
+\draw[arrow] (T1.east) -- (T2.west);
+\draw[arrow] (T2.east) -- (T3.west);
+
+% Integrated Horizon Cards (total width: 3*5.12 + 2*0.42 = 16.20cm)
+\node[hdr=AcadNavy] (H1) at (0, 0) {Grounding \& Measurement Rigor};
+\node[hdr=AcadBlue] (H2) at (5.54, 0) {Architectural \& Ecosystem Unification};
+\node[hdr=AcadTeal] (H3) at (11.08, 0) {Compute-Optimal Autonomy};
+
+\node[phase=AcadNavy, anchor=north, minimum height=4.65cm] (P1) at ([yshift=2pt]H1.south) {
+    \scriptsize
+    {\bfseries\color{AcadNavy}1.\ Grounded Credit Assignment}\\
+    {\color{AcadSlate}Module-aware RLVR, counterfactual visual negatives \& relational PRMs.}\\[4.5pt]
+    {\bfseries\color{AcadNavy}2.\ Latent Causal Auditing}\\
+    {\color{AcadSlate}Mandatory latent-pathway ablation and visual-evidence reconstruction suites.}\\[4.5pt]
+    {\bfseries\color{AcadNavy}3.\ Agentic Safety \& Sync}\\
+    {\color{AcadSlate}Stale-UI checks, proactive reward verifiers \& visual prompt-injection defenses.}\\[4.5pt]
+    {\bfseries\color{AcadNavy}4.\ Multi-Axis Pareto Reporting}\\
+    {\color{AcadSlate}Joint accuracy--token--P95-latency--VRAM reporting across benchmarks.}
+};
+
+\node[phase=AcadBlue, anchor=north, minimum height=4.65cm] (P2) at ([yshift=2pt]H2.south) {
+    \scriptsize
+    {\bfseries\color{AcadBlue}1.\ Bimodal Metacognitive Routing}\\
+    {\color{AcadSlate}Uncertainty-gated switching between latent trajectories and explicit CoT.}\\[4.5pt]
+    {\bfseries\color{AcadBlue}2.\ Tool-to-Latent Internalization}\\
+    {\color{AcadSlate}Distilling validated crop/zoom/search skills into native forward passes.}\\[4.5pt]
+    {\bfseries\color{AcadBlue}3.\ Dual-System Video Agents}\\
+    {\color{AcadSlate}Decoupling structured System-1 event indexes from System-2 recall.}\\[4.5pt]
+    {\bfseries\color{AcadBlue}4.\ Open Infrastructure Parity}\\
+    {\color{AcadSlate}Serving-engine-native pruning plugins \& reusable latent-CoT training suites.}
+};
+
+\node[phase=AcadTeal, anchor=north, minimum height=4.65cm] (P3) at ([yshift=2pt]H3.south) {
+    \scriptsize
+    {\bfseries\color{AcadTeal}1.\ Embodied World--Action Models}\\
+    {\color{AcadSlate}Real-time continuous visual reasoning inside closed-loop VLA policies.}\\[4.5pt]
+    {\bfseries\color{AcadTeal}2.\ Lifelong Streaming Memory}\\
+    {\color{AcadSlate}Constant-budget episodic memory over multi-day causal video streams.}\\[4.5pt]
+    {\bfseries\color{AcadTeal}3.\ Joint $(B_{\mathrm{vis}}, T, K)$ Scaling}\\
+    {\color{AcadSlate}Unified query-adaptive allocation across resolution, depth \& actions.}\\[4.5pt]
+    {\bfseries\color{AcadTeal}4.\ Certified Self-Verification}\\
+    {\color{AcadSlate}Calibrated abstention \& counterfactual self-correction in open worlds.}
+};
+
+% Subtle inter-card progression arrows
+\draw[arrow] (P1.east) -- (P2.west);
+\draw[arrow] (P2.east) -- (P3.west);
+
+% Bottom Anchor Strip connecting Open Problems OP1-OP6
+\node[
+    rectangle, rounded corners=2pt, draw=LightRule, fill=SubtleBg,
+    line width=0.65pt, minimum width=16.20cm, inner ysep=4.5pt, align=center,
+    font=\sffamily\tiny, text=AcadSlate, anchor=north
+] at ([yshift=-0.28cm]P2.south) {
+    \textbf{\color{AcadNavy}Falsifiable Open-Problem Anchors (Table~\ref{tab:open_problems}):}\quad
+    \textbf{OP1} Grounded Credit $\;\cdot\;$
+    \textbf{OP2} Latent Faithfulness $\;\cdot\;$
+    \textbf{OP3} Streaming Causality $\;\cdot\;$
+    \textbf{OP4} Joint $(B_{\mathrm{vis}},T,K)$ $\;\cdot\;$
+    \textbf{OP5} Adversarial Safety $\;\cdot\;$
+    \textbf{OP6} Open Tooling
+};
+
+\end{tikzpicture}%
+}
+\caption{Three-horizon research roadmap for visual reasoning (2026--2028+), structured around progressive resolution of epistemic grounding (Horizon~I), cross-paradigm architectural and infrastructure unification (Horizon~II), and compute-optimal open-world autonomy (Horizon~III), anchored by six falsifiable open problems.}
+\label{fig:roadmap}
+\end{figure}

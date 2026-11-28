@@ -1,0 +1,91 @@
+\section[Benchmarks and Evaluation]{Benchmarks, Diagnostic Stress-Tests, and Evaluation Protocols}
+\label{sec:benchmarks}
+
+Rigorous scientific progress in visual reasoning depends critically on evaluation protocols that distinguish genuine visual inference from linguistic shortcutting, measure robustness under realistic degradation, and normalize accuracy by computational cost. Table~\ref{tab:benchmarks} synthesizes 15 representative foundational and 2026 benchmarks spanning all five tracks, explicitly auditing whether each suite natively includes image-ablated/counterfactual baselines (\textbf{Blind/CF}) and compute/latency metrics (\textbf{Cost}).
+
+\begin{table}[t]
+\centering
+\caption{Master comparative audit of 15 representative visual reasoning benchmarks (2023--2026). ``Blind/CF'' indicates whether the benchmark natively reports image-ablated or counterfactual grounding diagnostics; ``Cost'' indicates native token-budget or wall-clock latency reporting.}
+\label{tab:benchmarks}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\textwidth}{L{2.90cm} L{1.40cm} L{1.75cm} c c Y}
+\toprule
+\thdr{Benchmark} & \thdr{Track} & \thdr{Modality / Horizon} & \thdr{Blind/CF} & \thdr{Cost} & \thdr{Primary Diagnostic Target} \\
+\midrule
+\textsc{MMMU}~\cite{yue2023mmmu} & Multimodal & Static image & \xmark & \xmark & College-level multi-discipline multimodal reasoning \\
+\textsc{MathVista}~\cite{lu2023mathvista} & Multimodal & Static image & \xmark & \xmark & Visual mathematical reasoning across diagrams \& plots \\
+\textsc{BLINK}~\cite{fu2024blink} & Multimodal & Multi-image & \cmark & \xmark & Low-level visual perception gaps vs.\ linguistic priors \\
+\textsc{CharXiv}~\cite{wang2024charxiv} & Multimodal & Scientific chart & \cmark & \xmark & Realistic, dense scientific plot reading \& fine print \\
+\textsc{VBVR-Pro}~\cite{xu2026vbvrpro} & Multimodal & Static / native & \cmark & \xmark & Scalable, programmatically verifiable native visual reasoning \\
+\textsc{ThinkWise}~\cite{zhou2026thinkwise} & Multi./Eff. & Static image & \xmark & \cmark & Difficulty-aware metacognition \& thinking-budget routing \\
+\addlinespace[2pt]\midrule\addlinespace[2pt]
+\textsc{OSWorld}~\cite{xie2024osworld} & Agentic & Live OS GUI & \xmark & \xmark & Open-ended multi-step tasks in real desktop OS \\
+\textsc{MedUIGym}~\cite{qiao2026meduigym} & Agentic & Clinical GUI & \xmark & \xmark & Dense, domain-critical clinical GUI automation \\
+\textsc{cua-speedrun}~\cite{aggarwal2026cuaspeedrun} & Agentic & Live desktop & \xmark & \cmark & Standardized wall-clock execution speed of CUAs \\
+\textsc{Paint What You See}~\cite{liu2026paintwhatyousee} & Agentic & Interactive canvas & \xmark & \xmark & Dexterous external visual tool manipulation \\
+\addlinespace[2pt]\midrule\addlinespace[2pt]
+\textsc{MVBench}~\cite{li2023mvbench} & Video & Short video & \cmark & \xmark & Sensitivity to temporal order vs.\ single-frame shortcuts \\
+\textsc{Video-MME}~\cite{fu2024videomme} & Video & Short--hour video & \xmark & \xmark & Duration-stratified evaluation (short, medium, hour-long) \\
+\textsc{Video-MMMU}~\cite{hu2025videommmu} & Video & Lecture video & \xmark & \xmark & Disciplinary knowledge acquisition from video streams \\
+\textsc{GRAPE-Bench}~\cite{zhang2026grapebench} & Video & Degraded video & \cmark & \xmark & Persistence of video reasoning under visual degradation \\
+\textsc{OmniV-Bench}~\cite{yang2026omnivbench} & Video & $360^\circ$ video & \xmark & \xmark & Immersive omnidirectional spatiotemporal reasoning \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Empirical Performance and Compute Synthesis Across Representative Systems}
+To complement our benchmark audit with a quantitative empirical anchor, Table~\ref{tab:empirical_leaderboard} synthesizes officially reported primary-source scores across representative proprietary baselines, scaled open-weight MLLMs, RLVR reasoners, GUI/pixel-search agents, long-video models, and visual token compression regimes. All entries are reported strictly under their respective authors' verified evaluation protocols (detailed in the caption) without cross-paper interpolation.
+
+\begin{table}[t]
+\centering
+\caption{Verified cross-system empirical synthesis across representative visual reasoning paradigms (primary-source official scores only; best verified score per column in \textbf{bold}; ``---'' indicates not natively reported under comparable protocol). \textsc{MMMU} reports validation scores (InternVL2.5-78B with CoT; test split $61.8$); \textsc{MathVista} reports \texttt{test-mini}; \textsc{Video-MME} reports \texttt{w/o / w/ subtitles}; \textsc{OSWorld} reports absolute raw-screenshot task success rate (Agent S2 reports 15-step / 50-step budgets).}
+\label{tab:empirical_leaderboard}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{3.1cm} c c c c Y}
+\toprule
+\thdr{System / Paradigm} & \thdr{MMMU} & \thdr{MathVista} & \thdr{Video-MME} & \thdr{OSWorld} & \thdr{Compute Regime \& Additional Verified Metrics} \\
+\midrule
+\multicolumn{6}{l}{\textbf{\scriptsize\color{AcadSlate}Generalist Frontier \& Open-Weight Backbones}} \\
+GPT-4o (API ref.)~\cite{fu2024blink,wang2024charxiv,fu2024videomme,xie2024osworld} & 69.1 & 63.8 & 71.9 / 77.2 & 5.3--10.5 & 384 frames (Video-MME); \textsc{BLINK} 60.0 (human 95.7); \textsc{CharXiv-R} 47.1 \\
+InternVL2.5-78B~\cite{chen2024internvl25} & 70.1 & 72.3 & 72.1 / 74.0 & --- & Dynamic high-res + CoT; \textsc{MVBench} 76.4 \\
+Qwen2.5-VL-72B~\cite{bai2025qwen25vl} & \textbf{70.2} & 74.8 & \textbf{73.3 / 79.1} & --- & Native dynamic ViT + abs.-time video; \textsc{MMMU-Pro} 51.1 \\
+\addlinespace[2pt]\midrule\addlinespace[2pt]
+\multicolumn{6}{l}{\textbf{\scriptsize\color{AcadSlate}Multimodal RLVR Deliberative Reasoners}} \\
+Vision-R1 (7B / 72B)~\cite{huang2025visionr1} & --- & 73.5 / 78.2 & --- & --- & Cold-start CoT + PTST RLVR (32B reaches 76.4) \\
+VL-Rethinker-72B~\cite{wang2025vlrethinker} & --- & \textbf{80.3} & --- & --- & Selective Sample Replay + Forced Rethinking RL \\
+\addlinespace[2pt]\midrule\addlinespace[2pt]
+\multicolumn{6}{l}{\textbf{\scriptsize\color{AcadSlate}Agentic GUI \& Active Pixel-Search Systems}} \\
+UI-TARS-72B~\cite{qin2025uitars} & --- & --- & --- & 24.6 & End-to-end screenshot GUI agent (50-step budget) \\
+Agent S2~\cite{agashe2025agents2} & --- & --- & --- & \textbf{27.0 / 34.5} & Mixture-of-Grounding + hierarchical planning (15 / 50 steps; $+18.9\% / +32.7\%$ rel.\ gain) \\
+Pixel Reasoner-7B~\cite{su2025pixelreasoner} & --- & --- & --- & --- & Curiosity pixel-space RL; V$^*$Bench 84.0; InfographicsVQA 84.0 \\
+\addlinespace[2pt]\midrule\addlinespace[2pt]
+\multicolumn{6}{l}{\textbf{\scriptsize\color{AcadSlate}Long-Video Scaling \& Visual Input Compression Regimes}} \\
+LongVILA-7B~\cite{chen2024longvila} & --- & --- & 50.5 / 65.1 & --- & Sequence-parallel long context (256 frames); \textsc{MVBench} 67.1 \\
+FastV / PruMerge / VisionZip / DivPrune~\cite{chen2024fastv,shang2024prumerge,yang2024visionzip,alvar2025divprune} & --- & --- & --- & --- & 50\%--94\% visual token reduction (in-LLM, encoder-side, or MMDP) across image/video VLM backbones \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three structural conclusions emerge directly from Table~\ref{tab:empirical_leaderboard}. First, deliberative RLVR yields substantial gains on symbolic and mathematical reasoning---lifting 72B open-weight accuracy on \textsc{MathVista} from $74.8$ (Qwen2.5-VL-72B) to $78.2$ (Vision-R1-72B) and $80.3$ (VL-Rethinker-72B)---yet single-pass perception remains far behind humans on fine-grained visual discrimination (\textsc{BLINK} $60.0$ vs.\ $95.7$) and dense scientific plots (\textsc{CharXiv-R} $47.1$), underscoring why active pixel-space search (Pixel Reasoner-7B: $84.0$ on V$^*$Bench) is required to break the fixed-perception ceiling (Corollary~\ref{cor:active_break}). Second, specialized grounding and action policies (UI-TARS-72B: $24.6$ on 50-step \textsc{OSWorld}; Agent S2: $27.0 / 34.5$ on 15/50-step \textsc{OSWorld}) achieve $2.3\times$--$3.3\times$ higher success rates than raw generalist API baselines ($5.3$--$10.5$), confirming that external action spaces $\Act$ cannot be replaced by static multimodal scaling alone. Third, the pronounced off-diagonal sparsity (``---'') across Table~\ref{tab:empirical_leaderboard} is itself a central diagnostic finding: RLVR, agentic, video, and token-compression studies rarely evaluate across shared suites or report standardized token/latency budgets, directly illustrating the evaluation fragmentation audited below.
+
+\subsection{Four Systemic Evaluation Failure Modes}
+Auditing empirical evaluations across our 1,039-paper corpus reveals four recurrent methodological flaws that currently obscure fair comparison:
+\begin{enumerate}[leftmargin=1.6em, itemsep=2pt]
+    \item \textbf{Unmeasured Linguistic Leakage:} Many widely cited multimodal leaderboards fail to report text-only (image-ablated) baselines alongside full multimodal accuracy. Without measuring the visual grounding margin $\Delta_{\mathrm{vis}} = \mathrm{Acc}(I, q) - \mathrm{Acc}(\tilde{I}, q)$ under counterfactual or shuffled images~\cite{fu2024blink,liu2026ablatednegatives}, improvements in language-only CoT are misattributed to visual reasoning.
+    \item \textbf{Pathway Unverifiability in Latent Models:} Latent visual reasoning papers frequently report end-task accuracy without causal pathway ablations (e.g., zeroing or permuting latent states at inference) or visual-evidence perturbation tests, leaving open whether continuous slots perform grounded visual computation or act as opaque extra layers~\cite{qiu2026latenttaxonomy,xiao2026rethinkinglatent}.
+    \item \textbf{Cost-Blind Efficiency and Agentic Comparisons:} Comparing a single-pass VLM against a 15-turn visual search agent or a 4,000-token RLVR trace using accuracy alone ignores $10\times$--$50\times$ differences in wall-clock latency and GPU memory. Similarly, reporting token pruning accuracy only on low-resolution VQA hides catastrophic failures on fine-print OCR and dense scientific charts~\cite{wang2024charxiv,huang2026fineprint}.
+    \item \textbf{Asynchronous Non-Determinism in GUI Suites:} Live desktop and web environments exhibit variable page-load latencies and dynamic DOM mutations~\cite{srinivasan2026stalescreen}; evaluations that omit retry bounds, stale-screenshot diagnostics, and adversarial visual prompt-injection checks~\cite{zhang2026promptinj} overstate real-world reliability.
+\end{enumerate}
+
+\subsection{Recommended Multi-Axis Evaluation Standard}
+To resolve these flaws and align empirical reporting with Equation~\eqref{eq:unified_obj}, we advocate a four-pillar evaluation protocol for future visual reasoning papers:
+\begin{itemize}[leftmargin=1.5em, itemsep=1.5pt]
+    \item \textbf{Pillar 1 --- Counterfactual Grounding Margin:} Report both standard accuracy and visual-ablation/counterfactual sensitivity ($\Delta_{\mathrm{vis}}$) to verify $I(\hat{y}; I \mid q) > 0$.
+    \item \textbf{Pillar 2 --- Causal Mechanism Ablation:} For latent or tool-augmented methods, report performance under latent-state perturbation or tool-budget caps to certify causal reliance on the proposed mechanism.
+    \item \textbf{Pillar 3 --- Complete Accuracy--Cost Pareto Curves:} Report accuracy against \emph{total} effective tokens (visual input + thinking output), median and P95 wall-clock latency, and peak VRAM (including KV cache) in both batch-1 interactive and batched serving regimes.
+    \item \textbf{Pillar 4 --- Stress-Test Degradation Deltas \& Out-of-Domain Retention:} Explicitly measure worst-case degradation on high-density OCR/charts (\textsc{CharXiv}), hour-long/degraded video (\textsc{Video-MME}, \textsc{GRAPE-Bench}), and adversarial visual perturbations, alongside general-VQA perceptual retention to audit the multimodal reasoning alignment tax (Remark~\ref{rem:alignment_tax}).
+\end{itemize}

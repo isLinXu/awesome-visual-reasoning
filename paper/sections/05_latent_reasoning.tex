@@ -1,0 +1,77 @@
+\section[Latent Visual Reasoning]{Latent Visual Reasoning: Representational Geometry, Collapse, and Faithfulness}
+\label{sec:latent}
+
+Latent Visual Reasoning (71 tracked 2026 papers, 7.2\%) optimizes the internal state geometry $\Zspace$ in Equation~\eqref{eq:unified_obj}. While discrete natural-language reasoning ($\Zspace = \Vocab^*$) provides human interpretability and compatibility with language-only pre-training, projecting continuous visual geometry through a finite vocabulary introduces three structural costs: (i) \emph{quantization loss} on continuous spatial relations, (ii) \emph{non-differentiability} across sampled tokens blocking end-to-end backpropagation, and (iii) \emph{linear autoregressive decode latency} $O(T)$~\cite{hao2024coconut,li2025latentvisual,su2025thinkingwithimages}.
+
+\subsection{Representational Geometry and the Quantization--Collapse Dilemma}
+Formally, contrasting the three candidate state spaces---discrete text $\Vocab^*$, continuous transformer hidden states $\mathbb{R}^d$, and rendered visual feature states $\Feat$---reveals a fundamental trade-off captured by a grounded information bottleneck objective:
+\begin{equation}
+\label{eq:latent_ib}
+    \max_{\theta}\; \Bigl[\, I(z_{1:T};\, y^* \mid q) \;+\; \gamma\, I(z_{1:T};\, o \mid q) \;-\; \beta\, C_{\mathrm{delib}}(z_{1:T}) \,\Bigr], \qquad z_t \in \Zspace.
+\end{equation}
+The structural tension between discrete and continuous latent spaces is made precise by the following proposition:
+
+\begin{proposition}[Quantization--Collapse Dilemma in Visual State Geometry]
+\label{prop:latent_dilemma}
+Consider representing intermediate visual state $u \in [0, 1]^{d_s}$ (e.g., $d_s$-dimensional continuous spatial geometry) over reasoning space $\Zspace$:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt]
+    \item \textbf{Discrete Quantization Floor ($\Zspace = \Vocab^*$):} Any single-token encoder $e: [0,1]^{d_s} \to \Vocab$ incurs worst-case $\ell_\infty$ reconstruction error at least $\frac{1}{2}|\Vocab|^{-1/d_s}$; achieving uniform precision $\delta \in (0, 1/2)$ requires at least $T \ge \frac{d_s \log(1/(2\delta))}{\log |\Vocab|}$ discrete tokens.
+    \item \textbf{Unanchored Continuous Collapse ($\Zspace = \mathbb{R}^d, \gamma = 0$):} Conversely, when $\gamma = 0$ in Equation~\eqref{eq:latent_ib} and the decoder $p_{\theta_{\mathrm{dec}}}(y \mid z_{1:T}, q)$ has universal approximation capacity over $q$, any query-only map $z_t = g(q)$ satisfying $I(z_{1:T};\, o \mid q) = 0$ achieves zero excess cross-entropy loss on any subset where $H(y^* \mid q) = 0$ (and forms a stationary degenerate solution under high linguistic priors).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1), covering the unit hypercube $[0, 1]^{d_s}$ with $|\Vocab|$ $\ell_\infty$-balls of radius $r$ requires total volume $|\Vocab|(2r)^{d_s} \ge 1$, giving $r \ge \frac{1}{2}|\Vocab|^{-1/d_s}$. With $T$ sequential tokens, even under the optimistic upper bound where all $|\Vocab|^T$ token sequences act as valid dense spatial codewords (whereas grammatical natural language restricts capacity to a far smaller effective spatial vocabulary $|\Vocab_{\mathrm{eff}}| \ll |\Vocab|$ with entropy rate $h_{\mathrm{lang}} \ll \log |\Vocab|$), satisfying $2\delta \ge |\Vocab|^{-T/d_s}$ still requires $T \ge d_s \log(1/(2\delta)) / \log |\Vocab|$. For (2), when $H(y^* \mid q) = 0$, the Bayes-optimal predictor depends solely on $q$; because $\gamma = 0$ imposes no penalty on $I(z_{1:T}; o \mid q) = 0$, setting $z_t = g(q)$ attains the global minimum cross-entropy $\E[-\log p(y^* \mid g(q), q)] = 0$ while ignoring visual observation $o$ entirely.
+\end{proof}
+
+Proposition~\ref{prop:latent_dilemma} explains why unanchored continuous training readily suffers \textbf{latent representation collapse} ($H(z_t \mid o, q) \to 0$)~\cite{qiu2026latenttaxonomy,xiao2026rethinkinglatent,luo2026mentalimagery}, and motivates the information-theoretic supervision analysis of \citet{chen2026infotheoretic}, which establishes necessary conditions on intermediate grounding ($\gamma > 0$) to prevent collapse while preserving continuous geometric capacity.
+
+\subsection{Architectural Loci and Six Methodological Lineages}
+Across the 2023--2026 literature, latent visual reasoning architectures partition along three structural loci---learnable latent token slots, recurrent hidden-state feedback, and visual intermediate / rendered spaces---which further organize into six methodological lineages (Table~\ref{tab:latent_taxonomy}):
+
+\paragraph{1. Recurrent and Parallel Hidden-State Reasoning.}
+Pioneered by \textsc{Coconut}~\cite{hao2024coconut}, hidden-state recurrence bypasses the language modeling head by feeding final-layer representations directly back as input embeddings ($x_{t+1} = h_t^{(L)}$), while \textsc{SoftCoT}~\cite{xu2025softcot} generates continuous soft thought tokens via a lightweight assistant projection to avoid catastrophic forgetting in frozen LLM backbones. To overcome the sequential bottleneck and gradient instability of deep recurrence, 2026 architectures introduce parallel latent visual reasoning (\textsc{DeepLatent}~\cite{lu2026deeplatent}), continuous latent thought flows~\cite{zou2026latentflow}, and iterative dense visual refinement (\textsc{loopxDINO}~\cite{an2026loopxdino}).
+
+\paragraph{2. Process-Supervised Latent Tokens and Mixture of Latent Experts.}
+To prevent unconstrained latent slots from collapsing into empty padding, \textsc{LVR}~\cite{li2025latentvisual}, \textsc{CoLT}~\cite{hu2026colt}, \textsc{ProLaViT}~\cite{li2026prolavit}, \textsc{SLVR}~\cite{gao2026slvr}, and \citet{li2026structuralprocess} apply structured stage-wise or process-level supervision aligning distinct latent slots with planning, localization, and evidence aggregation. \textsc{MoLE}~\cite{liu2026mole} extends this paradigm via a mixture of specialized latent experts capturing complementary visual features.
+
+\paragraph{3. Visual Intermediates and Rendered Thought Compression.}
+A third locus preserves inspectability by executing intermediate reasoning in pixel, sketch, or visual-feature space: \textsc{Visual Sketchpad}~\cite{hu2024sketchpad} draws auxiliary lines and markings directly onto images, \textsc{MVoT}~\cite{li2025mvot} and \citet{chern2025generatedimages} natively generate intermediate visual hypotheses during reasoning, and \textsc{MIRAGE}~\cite{yang2025mirage} interleaves continuous machine mental imagery tokens grounded in visual feature space without pixel-rendering latency. Late-2026 methods remove explicit coordinate annotation requirements~\cite{cao2026nocoords}, self-distill latent visual reasoning from unified image-generation backbones (\textsc{Oddin}~\cite{ko2026oddin}), compress rendered thought traces into discrete or anchored latent codes (\textsc{CALR}~\cite{wei2026calr}, \citet{chang2026discretelatent}), and embed recursive latent reasoning inside generative diffusion models~\cite{skiers2026thinkbeforepaint}.
+
+\begin{table}[t]
+\centering
+\caption{Comparative taxonomy of Latent Visual Reasoning across architectural loci, representational spaces, verified corpus works, and open failure modes.}
+\label{tab:latent_taxonomy}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{L{2.55cm} L{1.35cm} L{3.25cm} L{3.40cm} Y}
+\toprule
+\thdr{Lineage} & \thdr{Space $\Zspace$} & \thdr{Core Mechanism} & \thdr{Representative Works} & \thdr{Primary Risk / Trade-Off} \\
+\midrule
+Recurrent / Parallel Hidden CoT & $\mathbb{R}^d$ & Feedback $h_t^{(L)} \to x_{t+1}$; soft assistant or parallel loops & \textsc{Coconut}~\cite{hao2024coconut}, \textsc{SoftCoT}~\cite{xu2025softcot}, \textsc{DeepLatent}~\cite{lu2026deeplatent}, \textsc{LatentFlow}~\cite{zou2026latentflow}, \textsc{loopxDINO}~\cite{an2026loopxdino} & Representation collapse without curriculum or anchor \\
+\addlinespace[2pt]
+Supervised Latent Tokens & $\mathbb{R}^{k\times d}$ & Typed latent slots with staged or process supervision & \textsc{LVR}~\cite{li2025latentvisual}, \textsc{CoLT}~\cite{hu2026colt}, \textsc{ProLaViT}~\cite{li2026prolavit}, \textsc{SLVR}~\cite{gao2026slvr}, \citet{li2026structuralprocess} & High annotation/supervision design overhead \\
+\addlinespace[2pt]
+Mixture of Latent Experts & $\bigoplus_m \mathbb{R}^d$ & Specialized latent projections extracting complementary cues & \textsc{MoLE}~\cite{liu2026mole} & Routing complexity; requires diversity regularization \\
+\addlinespace[2pt]
+Visual Intermediates \& Rendered CoT & $\Feat$ & Sketching, mental imagery, or compressed rendered traces & \textsc{Sketchpad}~\cite{hu2024sketchpad}, \textsc{MVoT}~\cite{li2025mvot}, \citet{chern2025generatedimages}, \textsc{MIRAGE}~\cite{yang2025mirage}, \textsc{Oddin}~\cite{ko2026oddin}, \textsc{CALR}~\cite{wei2026calr} & Generative artifacts propagate into final predictions \\
+\addlinespace[2pt]
+Auditable \& Hybrid Switching & $\mathbb{R}^d \cup \Vocab^*$ & On-demand verbal decoding, reconstruction, dynamic routing & \citet{zhao2026selfexplainlatent}, \citet{yuan2026reconstruction}, \citet{kang2026switchlatent}, \citet{zhou2026thinkaloud} & Calibration of routing boundary; dual-head overhead \\
+\addlinespace[2pt]
+Embodied VLA \& Video Latent & $\mathbb{R}^d \times \Act_{\mathrm{rob}}$ & Real-time physical-action or spatiotemporal latent flows & \textsc{LaST0.5}~\cite{zhang2026last05}, \textsc{Physical Words}~\cite{liu2026physicalwords}, \citet{zhang2026motionlatent}, \textsc{VideoLVR}~\cite{li2026videolvr} & Real-time latency budgets and safety certification \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The Faithfulness Crisis and Four Auditing Mechanisms}
+As accuracy gains from latent models accumulated, late-2026 research confronted a decisive scientific question: \emph{do continuous latent vectors actually execute multi-step visual reasoning, or merely act as extra ungrounded compute capacity?} \citet{qiu2026latenttaxonomy} synthesize this critique into a unifying analytical taxonomy, while \citet{xiao2026rethinkinglatent} demonstrate that without explicit visual-evidence anchoring, latent trajectories frequently ignore image content. Four concrete auditing and stabilization paradigms have emerged:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1.5pt]
+    \item \textbf{On-Demand Self-Explanation:} Training latent models to decode internal trajectories back into natural language when queried for auditability~\cite{zhao2026selfexplainlatent};
+    \item \textbf{Closed-Loop Test-Time Reconstruction:} Requiring latent states to reconstruct task-relevant visual or semantic invariants at inference time~\cite{yuan2026reconstruction};
+    \item \textbf{Mechanistic Intervention and Adversarial Probing:} Directly perturbing or ablating latent pathways to establish causal necessity and measure adversarial vulnerability~\cite{chang2026blackboxlatent,chen2026advlatent};
+    \item \textbf{Adaptive Explicit--Latent Switching and Quantization:} Combining training-free attention-guided switching~\cite{kang2026switchlatent} and learned policies for \emph{when to think aloud}~\cite{zhou2026thinkaloud} with dynamics-aware quantization and distillation for deployment~\cite{li2026quantlatent}.
+\end{enumerate}
+
+\subsection{Embodied Robotics, 3D Spatial Grounding, and Video as Forcing Functions}
+Consistent with our contingency analysis showing a 14.1\% \texttt{cs.RO} concentration (Section~\ref{sec:empirical}), robotic manipulation and physical-world autonomy have become the most compelling forcing functions for latent visual reasoning. While standard multimodal benchmarks operate predominantly on 2D pixel planes (static images, GUI screenshots, and monocular 2D video frames), physical manipulation and navigation demand \textbf{3D spatial and physical grounding}---resolving monocular depth ambiguity, multi-view correspondence across $SE(3)$ camera-pose transformations, occlusion persistence, and contact affordances. Because closed-loop motor control (10--50\,Hz) precludes multi-second textual CoT decoding and discrete natural language suffers severe spatial quantization loss on continuous 3D coordinates (Proposition~\ref{prop:latent_dilemma}), emerging world--action models inject explicit geometric priors (depth maps, dense 3D pointmaps, and camera-ray/3D positional encodings) directly into continuous latent deliberation states: \textsc{LaST0.5}~\cite{zhang2026last05} introduces interaction-centric latent reasoning, \textsc{Physical Words}~\cite{liu2026physicalwords} structures robotic latent trajectories over a physical vocabulary, \citet{zhang2026motionlatent} formulate motion-oriented latent reasoning for generalizable manipulation, and \textsc{loopxDINO}~\cite{an2026loopxdino} iteratively refines dense geometric visual representations. Parallel efforts bring dynamic latent trajectories to video understanding (\textsc{VideoLVR}~\cite{li2026videolvr}, \citet{xia2026perceptionbefore}, \citet{liu2026jointlatentvideo}).

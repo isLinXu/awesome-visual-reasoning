@@ -1,0 +1,156 @@
+\documentclass[10.5pt,a4paper]{article}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% -- Journal-Grade Typography & Page Geometry (100% arXiv / Overleaf compatible) --
+\usepackage[top=1.0in, bottom=1.0in, left=1.0in, right=1.0in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage[cmcal]{newtxmath}
+\DeclareMathAlphabet{\mathcal}{OMS}{cmsy}{m}{n}
+\linespread{1.05}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+% -- Mathematics, Formal Environments & Tables --
+\usepackage{amsmath,mathtools,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{titlesec}
+
+% -- Vector Graphics & Empirical Plots (TikZ & PGFPlots) --
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+
+% -- Citations & Cross-References --
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=AcadNavy,citecolor=AcadBlue,urlcolor=AcadBlue]{hyperref}
+
+% -- Restrained Academic Color Palette (TPAMI / JMLR Aesthetic) --
+\definecolor{AcadNavy}{HTML}{1B365D}
+\definecolor{AcadBlue}{HTML}{2B5B84}
+\definecolor{AcadTeal}{HTML}{2A7B76}
+\definecolor{AcadSlate}{HTML}{4A5568}
+\definecolor{AcadAmber}{HTML}{B7791F}
+\definecolor{AcadPlum}{HTML}{6B4685}
+\definecolor{AcadGray}{HTML}{718096}
+\definecolor{LightRule}{HTML}{CBD5E0}
+\definecolor{SubtleBg}{HTML}{F7FAFC}
+
+% -- Clean Non-Overlapping Running Headers & Footers --
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection.\ #1}{}}
+\fancyhead[L]{\footnotesize\scshape\color{AcadSlate} Visual Reasoning in Foundation Models}
+\fancyhead[R]{\footnotesize\color{AcadSlate}\nouppercase{\leftmark}}
+\fancyfoot[C]{\footnotesize\color{AcadSlate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\headheight}{14pt}
+
+% -- Clean Section Hierarchy --
+\titleformat{\section}{\large\bfseries\color{AcadNavy}}{\thesection}{0.75em}{}[\vspace{-3pt}{\color{LightRule}\rule{\textwidth}{0.4pt}}]
+\titleformat{\subsection}{\normalsize\bfseries\color{AcadNavy}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\small\bfseries\itshape\color{AcadSlate}}{\thesubsubsection}{0.5em}{}
+
+% -- Caption Formatting --
+\captionsetup{font=small, labelfont={bf,color=AcadNavy}, skip=6pt}
+\captionsetup[sub]{font=footnotesize, labelfont={bf,color=AcadSlate}}
+
+% -- Formal Mathematical Environments --
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{corollary}{Corollary}[section]
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+
+% -- Compact Table Column Helpers, Refined Rules & Universal Indicators --
+\setlength{\heavyrulewidth}{0.95pt}
+\setlength{\lightrulewidth}{0.45pt}
+\setlength{\cmidrulewidth}{0.35pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\thdr}[1]{\textbf{\color{AcadNavy}#1}}
+\newcommand{\trackdot}[1]{{\color{#1}\rule[0.08ex]{4.5pt}{4.5pt}}\hspace{4pt}}
+\newcommand{\cmark}{\textbf{\color{AcadTeal}Yes}}
+\newcommand{\xmark}{{\color{AcadGray}No}}
+
+% -- Unified Mathematical Notation Macros (Zero Calligraphic / Symbol Ambiguity) --
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\IG}{\mathrm{IG}}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\Act}{\mathcal{A}}
+\newcommand{\Vocab}{\mathcal{V}}
+\newcommand{\Feat}{\mathcal{F}}
+\newcommand{\Obs}{\mathcal{O}}
+\newcommand{\Env}{\mathcal{E}}
+\newcommand{\Zspace}{\mathcal{Z}}
+\newcommand{\Qspace}{\mathcal{Q}}
+
+\begin{document}
+
+% -- Classic Academic Preprint Title Block --
+\thispagestyle{plain}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\begin{center}
+  {\color{AcadNavy}\rule{\textwidth}{1.2pt}}\\[11pt]
+  {\LARGE\bfseries\color{AcadNavy} Visual Reasoning in Foundation Models:\\[4pt]
+  \large A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap}\\[12pt]
+  {\normalsize Lin Xu\footnotemark[1]}\\[3pt]
+  {\small\textit{Awesome Visual Reasoning Initiative}}\\[4pt]
+  {\footnotesize\color{AcadGray} Technical Survey \& Research Roadmap \quad$\cdot$\quad Corpus Cutoff: November 26, 2026}\\[8pt]
+  {\color{LightRule}\rule{\textwidth}{0.5pt}}
+\end{center}
+\footnotetext[1]{Corresponding author. Companion corpus, taxonomy configuration, stratified audit manifest, and verification scripts are publicly available at \url{https://github.com/isLinXu/awesome-visual-reasoning}.}
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\setcounter{footnote}{0}
+
+\vspace{4pt}
+
+\begin{abstract}
+\noindent The rapid evolution of Multimodal Large Language Models (MLLMs) has shifted machine vision from single-pass perceptual recognition toward multi-step, compute-bounded visual reasoning. However, research across computer vision (\texttt{cs.CV}), artificial intelligence (\texttt{cs.AI}), computational linguistics (\texttt{cs.CL}), machine learning (\texttt{cs.LG}), and robotics (\texttt{cs.RO}) has developed largely in isolation, obscuring shared mathematical bottlenecks beneath heterogeneous terminology. This paper establishes a unified decision-theoretic formulation of visual reasoning as \emph{compute-constrained active perceptual inference} over a partially observable visual environment, governed by a coupled Rate--Distortion--Computation objective. Within this formulation, five principal research fronts---\emph{Multimodal Reasoning Foundations}, \emph{Latent Visual Reasoning}, \emph{Agentic Vision}, \emph{Video Reasoning}, and \emph{Efficient Visual Reasoning}---arise as axis-aligned projections along five coupled design dimensions: reward credit assignment, internal state geometry, external perceptual action spaces, bounded-memory temporal streams, and computational Lagrange multipliers. We prove four foundational propositions characterizing (i) gradient attribution imbalance in outcome-only multimodal reinforcement learning, (ii) the quantization--collapse dilemma in latent visual reasoning, (iii) an information-theoretic lower bound on query-agnostic long-video compression, and (iv) the onset of cognitive overthinking under fixed perceptual observations together with its resolution via active vision. Grounding our analysis in a reproducible audit of 1,039 verified papers (48 foundational milestones spanning 2023--2025 and 991 continuously indexed preprints from May--November 2026) and 127 open-source repositories (352,863 cumulative stars), we document a $19.4\%$ compound monthly growth rate across complete months (June--October 2026), statistically significant disciplinary stratification ($\chi^2 = 254.15$, $p < 10^{-40}$, Cram\'er's $V = 0.253$), and a pronounced research-to-infrastructure imbalance ($\mathrm{HHI}_{\mathrm{stars}} = 0.551$ vs.\ $\mathrm{HHI}_{\mathrm{papers}} = 0.239$). We conclude with a standardized 15-benchmark evaluation protocol, a verified cross-system empirical performance and compute synthesis, empirical cross-paradigm convergence evidence, and a phased 2026--2028+ research roadmap anchored by six falsifiable open problems.
+\end{abstract}
+
+\noindent\textbf{Index Terms:} Visual reasoning, multimodal foundation models, active perceptual inference, reinforcement learning with verifiable rewards, latent chain-of-thought, agentic vision, video understanding, visual token compression.
+
+\vspace{6pt}
+\setcounter{tocdepth}{2}
+{\small\tableofcontents}
+\newpage
+
+% -- Main Manuscript Sections --
+\input{sections/01_introduction}
+\input{sections/02_unified_framework}
+\input{sections/03_empirical_landscape}
+\input{sections/04_multimodal_foundations}
+\input{sections/05_latent_reasoning}
+\input{sections/06_agentic_vision}
+\input{sections/07_video_reasoning}
+\input{sections/08_efficient_reasoning}
+\input{sections/09_benchmarks_evaluation}
+\input{sections/10_roadmap_conclusion}
+
+% -- Bibliography --
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% -- Appendix --
+\newpage
+\appendix
+\input{sections/A_methodology}
+
+\end{document}

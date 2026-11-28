@@ -1,0 +1,44 @@
+\section[Corpus Protocol and Reproducibility]{Corpus Acquisition Protocol and Statistical Reproducibility}
+\label{app:methodology}
+
+All quantitative statistics in Section~\ref{sec:empirical} and all 186 bibliographic entries in this paper are derived directly from the open, daily synchronized \emph{Awesome Visual Reasoning} corpus (\url{https://github.com/isLinXu/awesome-visual-reasoning}), ensuring transparent provenance and exact reproducibility.
+
+\subsection{Automated Ingestion and Three-Stage Quality Gate}
+A deterministic daily workflow queries the arXiv API, HuggingFace Daily Papers, and GitHub REST API under a single declarative configuration (\texttt{config/taxonomy.yml}). Every candidate arXiv preprint $p$ undergoes a three-stage quality gate:
+\begin{enumerate}[leftmargin=1.6em, itemsep=2pt]
+    \item \textbf{Negative Domain Exclusion:} Preprints matching out-of-scope lexical phrases (e.g., medical image segmentation, remote sensing classification, speech recognition, music/dance generation, recommender systems, image super-resolution, pure text-to-image generation) are discarded.
+    \item \textbf{Visual Modality Anchoring:} Titles or abstracts must contain at least one explicit visual or multimodal anchor term (\texttt{image}, \texttt{images}, \texttt{visual}, \texttt{vision}, \texttt{video}, \texttt{multimodal}, \texttt{multi-modal}, \texttt{mllm}, \texttt{vlm}, \texttt{vision-language}, \texttt{screenshot}, or \texttt{gui}), preventing pure-text latent CoT or audio pruning works from entering the visual corpus.
+    \item \textbf{Tiered Weighted Scoring and Strong-Term Gating:} For each candidate track $c$, relevance is scored across three keyword tiers $\ell \in \mathcal{L} = \{\text{strong}, \text{medium}, \text{weak}\}$ with title precedence (each term contributes at most once):
+    \begin{equation}
+    \label{eq:scoring}
+        S(p, c) = \sum_{\ell \in \mathcal{L}} \sum_{k \in K_{c}(\ell)} \Bigl( w_{\ell}^{\mathrm{title}} \cdot \mathbb{I}[k \in T(p)] + w_{\ell}^{\mathrm{abs}} \cdot \mathbb{I}[k \notin T(p) \wedge k \in A(p)] \Bigr),
+    \end{equation}
+    with $(w^{\mathrm{title}}, w^{\mathrm{abs}}) = (6.0, 3.0)$ for \texttt{strong}, $(3.0, 1.5)$ for \texttt{medium}, and $(1.0, 0.5)$ for \texttt{weak}. A paper is assigned to $c^* = \argmax_c S(p, c)$ iff $S(p, c^*) \ge 3.0$ and at least one \texttt{strong} keyword matches.
+\end{enumerate}
+
+\subsection{Foundational Verification and Open-Source Snapshot Protocol}
+The 48 foundational milestones (2023--2025) are curated manually under paradigm-defining criteria---covering both 2023--2024 architectural/benchmark anchors and the 2024~Q4--2025~Q3 RLVR, CUA, streaming video, and visual compression transition wave---and programmatically verified against live arXiv IDs and expected title keywords (\texttt{scripts/seed\_classics.py}) to eliminate link rot or ID drift. Open-source repositories combine curated flagship seeds with keyword-discovered repositories ($\ge 80$ stars, active push within 6 months, non-archived, filtered via a precision \texttt{github\_blocklist}). Daily star snapshots compute empirical 7-day and 30-day velocity ($\Delta_{7\mathrm{d}}, \Delta_{30\mathrm{d}}$), falling back to age-normalized velocity ($\text{stars}/\text{age\_days}\times 7$) only during cold-start windows ($<7$ snapshots).
+
+\subsection{Statistical Definitions and Threshold Sensitivity Audit}
+In Section~\ref{sec:empirical}, track-level concentration is quantified via the Herfindahl--Hirschman Index $\mathrm{HHI} = \sum_{c=1}^{5} s_c^2 \in [0.2, 1.0]$ where $s_c$ is the fractional share of track $c$; repository inequality is measured via the Gini coefficient $\mathrm{Gini} = \frac{1}{n\sum_i x_i}\sum_{i=1}^n (2i - n - 1) x_{(i)}$ over sorted star counts $x_{(1)} \le \dots \le x_{(n)}$; and disciplinary association is evaluated via Pearson's $\chi^2$ test on the $5 \times 6$ Track $\times$ Primary Subject contingency table ($N=991$ unique primary assignments: $\chi^2 = 254.15, \mathrm{df}=20, V = 0.2532$; $N=992$ track assignments: $\chi^2 = 254.91, V = 0.2535$) with Cram\'er's $V = \sqrt{\chi^2 / (N \cdot \min(R-1, C-1))}$.
+
+To test whether our empirical conclusions depend on the default inclusion cutoff ($S(p, c^*) \ge 3.0$), Table~\ref{tab:sensitivity} recomputes all principal statistics on strictly unique primary track assignments across four progressively stricter thresholds $\eta_{\min} \in \{3.0, 4.5, 6.0, 7.5\}$. Across every threshold, disciplinary stratification intensifies monotonically (Cram\'er's $V$: $0.253 \to 0.290$, all $p < 10^{-20}$), track-level publication balance stays virtually constant ($\mathrm{HHI}_{\mathrm{papers}} \in [0.239, 0.249]$), and elevated \texttt{cs.RO} robotics adoption persists in both Latent and Efficient tracks. Independently, our deterministic margin diagnostic across all $N=991$ tracked papers (\texttt{paper/scripts/eval\_audit.py}) confirms a median top-1 vs.\ top-2 track score margin of $6.0$ (IQR $[4.0, 7.5]$), with $906/991$ ($91.4\%$) exceeding a $3.0$-point separation and $685/991$ ($69.1\%$) exceeding $4.5$ points. To facilitate independent dual-annotator agreement auditing without fabricating labels, we release a deterministic, track-stratified 100-paper audit template (\texttt{paper/scripts/audit\_sample\_100.csv}, fixed random seed~42) paired with \texttt{paper/scripts/eval\_audit.py}, which automatically computes automated-vs-human accuracy, Macro-$F_1$, dual-annotator Cohen's $\kappa$ with 95\% confidence intervals, and a publication-ready LaTeX confusion matrix once human ratings are recorded.
+
+\begin{table}[t]
+\centering
+\caption{Threshold sensitivity analysis of the 2026 tracked corpus (strictly unique primary assignments) across four inclusion cutoffs $S(p, c^*) \ge \eta_{\min}$. All Pearson $\chi^2$ tests ($\mathrm{df} = 20$) yield $p < 10^{-20}$.}
+\label{tab:sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{Y r r c c r r}
+\toprule
+\thdr{Cutoff ($\eta_{\min}$)} & \thdr{Retained ($N$)} & \thdr{Pearson $\chi^2$} & \thdr{Cram\'er's $V$} & \thdr{$\mathrm{HHI}_{\mathrm{papers}}$} & \thdr{Latent \texttt{cs.RO}} & \thdr{Efficient \texttt{cs.RO}} \\
+\midrule
+$S(p, c^*) \ge 3.0$~(default) & 991 & 254.15 & 0.253 & 0.239 & 14.1\% & 8.5\% \\
+$S(p, c^*) \ge 4.5$ & 827 & 227.33 & 0.262 & 0.242 & 10.7\% & 7.9\% \\
+$S(p, c^*) \ge 6.0$ & 664 & 210.64 & 0.282 & 0.240 & 12.8\% & 5.7\% \\
+$S(p, c^*) \ge 7.5$ & 435 & 146.04 & 0.290 & 0.249 & 6.9\% & 7.5\% \\
+\bottomrule
+\end{tabularx}
+\end{table}

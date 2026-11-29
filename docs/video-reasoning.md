@@ -68,6 +68,9 @@
 | 2024-08-19 | **LongVILA: Scaling Long-Context Visual Language Models for Long Videos** | Yukang Chen, Fuzhao Xue et al. | 长上下文视频建模的系统性工程：从训练并行到数据配比 | [📄 2408.10188](https://arxiv.org/abs/2408.10188) |
 | 2025-01-23 | **Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline Professional Videos** | Kairui Hu, Penghao Wu et al. | 视频中的知识获取评测，把'看视频学习'单独量化 | [📄 2501.13826](https://arxiv.org/abs/2501.13826) |
 | 2024-03-18 | **VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding** | Yue Fan, Xiaojian Ma et al. | 记忆增强的视频 agent：主动检索关键帧而非全量喂入 | [📄 2403.11481](https://arxiv.org/abs/2403.11481) |
+| 2025-03-01 | **Streaming Video Question-Answering with In-context Video KV-Cache Retrieval** | Shangzhe Di, Zhelun Yu et al. | 面向流式视频问答的上下文 KV-Cache 检索（ReKV），奠定流式长视频记忆检索范式 | [📄 2503.00540](https://arxiv.org/abs/2503.00540) |
+| 2025-03-27 | **Video-R1: Reinforcing Video Reasoning in MLLMs** | Kaituo Feng, Kaixiong Gong et al. | 提出时序感知 T-GRPO，将 R1 式可验证强化学习系统推广至视频推理 | [📄 2503.21776](https://arxiv.org/abs/2503.21776) |
+| 2025-04-09 | **VideoChat-R1: Enhancing Spatio-Temporal Perception via Reinforcement Fine-Tuning** | Xinhao Li, Ziang Yan et al. | 通过多任务强化微调（RFT）显著强化视频时空定位与感知推理能力 | [📄 2504.06958](https://arxiv.org/abs/2504.06958) |
 <!-- table:end classics -->
 
 ## 6. 📄 自动跟踪的最新论文

@@ -64,6 +64,11 @@
 | 2023-12-14 | **CogAgent: A Visual Language Model for GUI Agents** | Wenyi Hong, Weihan Wang et al. | 早期 GUI 视觉 agent 的代表，确立了高分辨率屏幕理解的必要性 | [📄 2312.08914](https://arxiv.org/abs/2312.08914) |
 | 2024-11-26 | **ShowUI: One Vision-Language-Action Model for GUI Visual Agent** | Kevin Qinghong Lin, Linjie Li et al. | 轻量视觉-语言-行动模型，展示 UI 引导的 token 选择策略 | [📄 2411.17465](https://arxiv.org/abs/2411.17465) |
 | 2024-03-19 | **Chain-of-Spot: Interactive Reasoning Improves Large Vision-Language Models** | Zuyan Liu, Yuhao Dong et al. | 按需放大局部区域的交互式视觉推理，'主动看'的最早范式之一 | [📄 2403.12966](https://arxiv.org/abs/2403.12966) |
+| 2025-03-27 | **UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning** | Zhengxi Lu, Yuxiang Chai et al. | 将 R1 式强化学习率先引入 GUI 动作预测，展示小样本 RL 在屏幕交互中的高效率 | [📄 2503.21620](https://arxiv.org/abs/2503.21620) |
+| 2025-04-01 | **Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents** | Saaket Agashe, Kyle Wong et al. | 组合式通专协同 CUA 框架（Mixture-of-Grounding + 层次规划），刷新 OSWorld 标杆 | [📄 2504.00906](https://arxiv.org/abs/2504.00906) |
+| 2025-04-14 | **GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents** | Run Luo, Lu Wang et al. | 跨桌面/网页/移动端的通用 R1 式 GUI-VLA 模型，确立统一动作空间 GRPO 范式 | [📄 2504.10458](https://arxiv.org/abs/2504.10458) |
+| 2025-05-20 | **DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning** | Ziwei Zheng, Michael Yang et al. | 无冷启动 SFT 的端到端 RL 框架，激励模型自主调用裁剪/放大执行'用图思考' | [📄 2505.14362](https://arxiv.org/abs/2505.14362) |
+| 2025-05-21 | **Pixel Reasoner: Incentivizing Pixel-Space Reasoning with Curiosity-Driven Reinforcement Learning** | Haozhe Wang, Alex Su et al. | 好奇心驱动的像素空间 RL（zoom-in / 选帧），系统验证像素级主动推理增益 | [📄 2505.15966](https://arxiv.org/abs/2505.15966) |
 <!-- table:end classics -->
 
 ## 6. 📄 自动跟踪的最新论文

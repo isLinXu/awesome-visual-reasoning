@@ -61,6 +61,12 @@ SFT（图文指令）
 | 2024-04-18 | **BLINK: Multimodal Large Language Models Can See but Not Perceive** | Xingyu Fu, Yushi Hu et al. | 揭示 VLM 视觉感知短板的经典分析：人类一眼就会，模型却错 | [📄 2404.12390](https://arxiv.org/abs/2404.12390) |
 | 2024-06-26 | **CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs** | Zirui Wang, Mengzhou Xia et al. | 真实论文图表理解，专打细粒度科学图表读取 | [📄 2406.18521](https://arxiv.org/abs/2406.18521) |
 | 2024-03-14 | **MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training** | Brandon McKinzie, Zhe Gan et al. | 系统消融多模态预训练的配方，理解'为什么这样训'必读 | [📄 2403.09611](https://arxiv.org/abs/2403.09611) |
+| 2025-02-19 | **Qwen2.5-VL Technical Report** | Shuai Bai, Keqin Chen et al. | 原生动态分辨率与绝对时间编码的代表作，成为 2025–2026 多模态 RLVR 与 Agent 公共底座 | [📄 2502.13923](https://arxiv.org/abs/2502.13923) |
+| 2025-03-03 | **Visual-RFT: Visual Reinforcement Fine-Tuning** | Ziyu Liu, Zeyi Sun et al. | 视觉强化微调（Visual-RFT）：将可验证奖励扩展至检测/分类/细粒度定位等视觉任务 | [📄 2503.01785](https://arxiv.org/abs/2503.01785) |
+| 2025-03-09 | **Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models** | Wenxuan Huang, Bohan Jia et al. | 冷启动 CoT + 渐进式思考抑制训练（PTST），2025 多模态 R1 浪潮早期标志作 | [📄 2503.06749](https://arxiv.org/abs/2503.06749) |
+| 2025-03-10 | **MM-Eureka: Exploring the Frontiers of Multimodal Reasoning with Rule-based Reinforcement Learning** | Fanqing Meng, Lingxiao Du et al. | 大规模规则化强化学习探索多模态'顿悟时刻'，确立开源多模态 RLVR 训练基线 | [📄 2503.07365](https://arxiv.org/abs/2503.07365) |
+| 2025-03-13 | **R1-Onevision: Advancing Generalized Multimodal Reasoning through Cross-Modal Formalization** | Yi Yang, Xiaoxuan He et al. | 通过跨模态形式化表征推进通用多模态深度推理 | [📄 2503.10615](https://arxiv.org/abs/2503.10615) |
+| 2025-04-10 | **VL-Rethinker: Incentivizing Self-Reflection of Vision-Language Models with Reinforcement Learning** | Haozhe Wang, Chao Qu et al. | 选择性样本回放与强制反思机制，将开源模型 MathVista 推升至 80%+ | [📄 2504.08837](https://arxiv.org/abs/2504.08837) |
 <!-- table:end classics -->
 
 ## 5. 📄 自动跟踪的最新论文

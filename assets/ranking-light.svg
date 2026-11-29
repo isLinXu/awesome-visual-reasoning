@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#0F172A">vercel-labs/agent-desktop</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+1,324</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+1,264</text>
 <text x="24" y="109" font-size="12" fill="#0F172A">w01fb0ss/PiBot</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="98" width="418.8" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+688</text>
+<rect x="264" y="98" width="406.8" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+638</text>
 <text x="24" y="139" font-size="12" fill="#0F172A">trycua/cua</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="128" width="277.6" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+456</text>
+<rect x="264" y="128" width="299.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+470</text>
 <text x="24" y="169" font-size="12" fill="#0F172A">reacher-z/Awesome-CUA</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="158" width="197.8" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+325</text>
-<text x="24" y="199" font-size="12" fill="#0F172A">uclanlp/OpenVLHarness</text>
+<rect x="264" y="158" width="194.5" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+305</text>
+<text x="24" y="199" font-size="12" fill="#0F172A">ComputerUseAgent/AutoCua</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="188" width="90.7" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+149</text>
-<text x="24" y="229" font-size="12" fill="#0F172A">Tencent/WeMM-Video</text>
+<rect x="264" y="188" width="102.0" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+160</text>
+<text x="24" y="229" font-size="12" fill="#0F172A">uclanlp/OpenVLHarness</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="218" width="87.1" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+143</text>
-<text x="24" y="259" font-size="12" fill="#0F172A">ComputerUseAgent/AutoCua</text>
+<rect x="264" y="218" width="100.8" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+158</text>
+<text x="24" y="259" font-size="12" fill="#0F172A">Tencent/WeMM-Video</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="248" width="80.4" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+132</text>
-<text x="24" y="289" font-size="12" fill="#0F172A">vllm-project/vllm-omni</text>
+<rect x="264" y="248" width="88.0" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+138</text>
+<text x="24" y="289" font-size="12" fill="#0F172A">dayuwang401/SCR-VL</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="278" width="72.4" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+119</text>
-<text x="24" y="319" font-size="12" fill="#0F172A">HKUDS/VideoAgent</text>
+<rect x="264" y="278" width="86.7" height="16" rx="5" fill="#F59E0B"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+136</text>
+<text x="24" y="319" font-size="12" fill="#0F172A">vllm-project/vllm-omni</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="308" width="68.2" height="16" rx="5" fill="#F59E0B"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+112</text>
-<text x="24" y="349" font-size="12" fill="#0F172A">simular-ai/Agent-S</text>
+<rect x="264" y="308" width="75.2" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+118</text>
+<text x="24" y="349" font-size="12" fill="#0F172A">HKUDS/VideoAgent</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="338" width="35.9" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+59</text>
-<text x="24" y="379" font-size="12" fill="#0F172A">alibaba/page-agent</text>
+<rect x="264" y="338" width="72.7" height="16" rx="5" fill="#F59E0B"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+114</text>
+<text x="24" y="379" font-size="12" fill="#0F172A">simular-ai/Agent-S</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="368" width="28.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+46</text>
-<text x="24" y="409" font-size="12" fill="#0F172A">agent-sh/computer-use-linux</text>
+<rect x="264" y="368" width="37.6" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+59</text>
+<text x="24" y="409" font-size="12" fill="#0F172A">alibaba/page-agent</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="398" width="28.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+46</text>
+<rect x="264" y="398" width="28.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+45</text>
 </g>
 </svg>

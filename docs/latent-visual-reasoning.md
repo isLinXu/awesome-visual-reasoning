@@ -83,6 +83,9 @@
 | 2025-09-29 | **Latent Visual Reasoning** | Bangzheng Li, Ximeng Sun et al. | 把隐推理正式搬到视觉域的代表作，确立了'隐视觉推理'这一提法 | [📄 2509.24251](https://arxiv.org/abs/2509.24251) |
 | 2024-06-13 | **Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models** | Yushi Hu, Weijia Shi et al. | 把草图/标注当视觉思维链，隐视觉派最直观的范式 | [📄 2406.09403](https://arxiv.org/abs/2406.09403) |
 | 2025-01-13 | **Imagine while Reasoning in Space: Multimodal Visualization-of-Thought** | Chengzu Li, Wenshan Wu et al. | 多模态可视化思维链：先在心里'画出'中间图再推理 | [📄 2501.07542](https://arxiv.org/abs/2501.07542) |
+| 2025-02-17 | **SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs** | Yige Xu, Xu Guo et al. | 软思维链（SoftCoT）：用轻量辅助模型生成连续隐思考 token，开启免全量微调隐推理路线 | [📄 2502.12134](https://arxiv.org/abs/2502.12134) |
+| 2025-05-28 | **Thinking with Generated Images** | Ethan Chern, Zhulin Hu et al. | 原生图像生成辅助思考的代表作：验证在多步推理中生成视觉中间态的可行性 | [📄 2505.22525](https://arxiv.org/abs/2505.22525) |
+| 2025-06-20 | **Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens** | Zeyuan Yang, Xueyang Yu et al. | Mirage：用隐式视觉 token 在多模态推理中构建机器心理意象，连接隐状态与视觉表征 | [📄 2506.17218](https://arxiv.org/abs/2506.17218) |
 | 2025-06-30 | **Thinking with Images for Multimodal Reasoning: Foundations, Methods, and Future Frontiers** | Zhaochen Su, Peng Xia et al. | 综述：系统梳理'用图像思考'的谱系、方法与开放问题，入门首选 | [📄 2506.23918](https://arxiv.org/abs/2506.23918) |
 <!-- table:end classics -->
 

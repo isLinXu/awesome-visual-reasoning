@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-28**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-29**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,9 +9,9 @@
 | :-- | --: |
 | 收录论文（全量库） | 992 |
 | 文档内可浏览条目 | 801 |
-| 近 7 天新发布 | 52 |
-| 跟踪仓库 | 127 |
-| 跟踪仓库总 star | 354,047 |
+| 近 7 天新发布 | 46 |
+| 跟踪仓库 | 128 |
+| 跟踪仓库总 star | 354,433 |
 
 ## 🧠 Latent Visual Reasoning · 近 7 天新发布 3 篇
 
@@ -19,7 +19,7 @@
 - [More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation](https://arxiv.org/abs/2611.29339) · `2026-11-22` · score 6.5
 - [loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning](https://arxiv.org/abs/2611.29180) · `2026-11-22` · score 6.0
 
-## 🤖 Agentic Vision · 近 7 天新发布 17 篇
+## 🤖 Agentic Vision · 近 7 天新发布 12 篇
 
 - [EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning](https://arxiv.org/abs/2611.33706) · `2026-11-25` · score 10.0
 - [ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding](https://arxiv.org/abs/2611.34591) · `2026-11-25` · score 7.5
@@ -33,9 +33,8 @@
 - [ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents](https://arxiv.org/abs/2611.31198) · `2026-11-23` · score 4.5
 - [Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection](https://arxiv.org/abs/2611.29268) · `2026-11-22` · score 6.5
 - [Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images](https://arxiv.org/abs/2611.29150) · `2026-11-22` · score 4.5
-- …… 另有 5 篇，见 [docs/agentic-vision.md](agentic-vision.md)
 
-## 🎬 Video Reasoning · 近 7 天新发布 10 篇
+## 🎬 Video Reasoning · 近 7 天新发布 9 篇
 
 - [Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering](https://arxiv.org/abs/2611.34545) · `2026-11-25` · score 12.0
 - [TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding](https://arxiv.org/abs/2611.32410) · `2026-11-24` · score 8.0
@@ -46,7 +45,6 @@
 - [Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution](https://arxiv.org/abs/2611.29901) · `2026-11-23` · score 3.5
 - [Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs](https://arxiv.org/abs/2611.29728) · `2026-11-22` · score 10.5
 - [MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding](https://arxiv.org/abs/2611.29154) · `2026-11-22` · score 10.5
-- [LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding](https://arxiv.org/abs/2611.28635) · `2026-11-21` · score 13.5
 
 ## 🌐 Multimodal Reasoning · 近 7 天新发布 15 篇
 
@@ -78,13 +76,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 27,164 | +1,324 | — | agentic-vision |
-| [**trycua/cua**](https://github.com/trycua/cua) | 33,181 | +456 | +1,944 | agentic-vision |
-| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,387 | +325 | — | agentic-vision |
-| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | 705 | +149 | +396 | agentic-vision |
-| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,354 | +132 | +566 | agentic-vision |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,000 | +119 | +596 | multimodal-reasoning |
-| [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | 2,171 | +112 | +193 | video-reasoning |
-| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,073 | +59 | +267 | agentic-vision |
-| [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | 29,775 | +46 | +181 | agentic-vision |
-| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 958 | +46 | +197 | agentic-vision |
+| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 27,287 | +1,264 | +25,455 | agentic-vision |
+| [**trycua/cua**](https://github.com/trycua/cua) | 33,232 | +470 | +1,910 | agentic-vision |
+| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,413 | +305 | — | agentic-vision |
+| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,402 | +160 | +517 | agentic-vision |
+| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | 720 | +158 | +402 | agentic-vision |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,013 | +118 | +596 | multimodal-reasoning |
+| [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | 2,173 | +114 | +193 | video-reasoning |
+| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,076 | +59 | +252 | agentic-vision |
+| [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | 29,779 | +45 | +175 | agentic-vision |
+| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 963 | +45 | +193 | agentic-vision |

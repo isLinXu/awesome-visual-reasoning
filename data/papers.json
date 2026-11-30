@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:06:06Z",
+  "updated": "2026-11-30T10:16:28Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10913,6 +10913,237 @@
       "score": 3.0,
       "primary_category": "",
       "first_seen": "2026-11-25"
+    },
+    "2611.37814": {
+      "title": "Rectifying Latent Dynamics inside Looped Transformers",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37814",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-27"
+    },
+    "2611.36988": {
+      "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36988",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-27"
+    },
+    "2611.37375": {
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37375",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-11-27"
+    },
+    "2611.36290": {
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36290",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35635": {
+      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35635",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35786": {
+      "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35786",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35727": {
+      "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35727",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-26"
+    },
+    "2611.37299": {
+      "title": "Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37299",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 11.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.37452": {
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37452",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.35368": {
+      "title": "VideoDispatch: Global Planning and Local Searching for Long Video Understanding",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35368",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35375": {
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35375",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.36681": {
+      "title": "Codec-guided Selection Cheaply Removes Redundant Frames for Video LMMs",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36681",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.37223": {
+      "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37223",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-27"
+    },
+    "2611.37368": {
+      "title": "Not All Tokens Should Be Treated Equally: Context Credits Reassignment",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37368",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-27"
+    },
+    "2611.36990": {
+      "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36990",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.36732": {
+      "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36732",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35691": {
+      "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35691",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35508": {
+      "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35508",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.IR",
+      "first_seen": "2026-11-26"
+    },
+    "2611.24578": {
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "",
+      "first_seen": "2026-11-18"
+    },
+    "2611.36219": {
+      "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36219",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-26"
+    },
+    "2611.36226": {
+      "title": "Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36226",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
     }
   }
 }

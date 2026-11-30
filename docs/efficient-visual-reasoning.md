@@ -69,6 +69,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-26 | **Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling** | Jingpeng Yang, Yikun Wang et al. | World Action Models (WAMs) have attracted increasing attention for their ability to jointly mod… | [📄 2611.36219](https://arxiv.org/abs/2611.36219) `cs.RO` |
+| 2026-11-26 | **Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models** | Bairui Li, Xinyu Wei et al. | Vision-language models (VLMs) incur substantial computational costs during prefilling for long-… | [📄 2611.36226](https://arxiv.org/abs/2611.36226) `cs.CV` |
 | 2026-11-25 | **PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment** | Yuyao Sun, Hongli Yuan et al. | Video large language models incur substantial inference costs from long visual token sequences… | [📄 2611.34521](https://arxiv.org/abs/2611.34521) `cs.CV` |
 | 2026-11-24 | **Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models** | Yifeng Lin, Liuxiang Qiu et al. | Vision-language-action (VLA) models must process continuous streams of visual observations… | [📄 2611.31954](https://arxiv.org/abs/2611.31954) `cs.AI` |
 | 2026-11-23 | **Token Pruning Needs a Protected Sink Token: Coherent Spatial Aggregation in Vision Transformers** | Julian Wyatt, James Willoughby et al. | Vision Transformers (ViTs) are a predominant architecture for computer vision… | [📄 2611.31025](https://arxiv.org/abs/2611.31025) `cs.CV` |

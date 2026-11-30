@@ -78,6 +78,11 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-27 | **Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026** | Andreas Goulas, Ioannis Patras et al. | Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniq… | [📄 2611.37299](https://arxiv.org/abs/2611.37299) `cs.CV` |
+| 2026-11-27 | **When Does Temporal Grounding Help Video Reasoning?** | Yan Shu, Thomas De Min et al. | Temporally Grounded Reasoning (TGR) models first predict the video spans that support their ans… | [📄 2611.37452](https://arxiv.org/abs/2611.37452) `cs.CV` |
+| 2026-11-26 | **VideoDispatch: Global Planning and Local Searching for Long Video Understanding** | Chenwei Xu, Rahul Ghosh et al. | VideoDispatch, a multi-agent pipeline for agentic long video understanding… | [📄 2611.35368](https://arxiv.org/abs/2611.35368) `cs.CV` |
+| 2026-11-26 | **VideoCoS: When Do Executable World States Help Video Reasoning and Generation?** | Shoubin Yu, Daeun Lee et al. | Video reasoning and generation often depend on the underlying world state, e.g… | [📄 2611.35375](https://arxiv.org/abs/2611.35375) `cs.CV` [💻](https://github.com/Yui010206/VideoCoS-code) |
+| 2026-11-26 | **Codec-guided Selection Cheaply Removes Redundant Frames for Video LMMs** | Luca Zanella, Muhammad Ferjad Naeem et al. | For temporal reasoning over videos, Large Multimodal Models (LMMs) commonly rely on dense sampl… | [📄 2611.36681](https://arxiv.org/abs/2611.36681) `cs.CV` |
 | 2026-11-25 | **Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering** | Cui Yakun, Tiantian Geng et al. | Vision-language models (VLMs) have achieved remarkable progress in video understanding… | [📄 2611.34545](https://arxiv.org/abs/2611.34545) `cs.CV` |
 | 2026-11-24 | **Searching Ultra-Long Videos with Decision Models** | Ce Zhang, Baiqi Li et al. | Understanding ultra-long videos requires retrieving sparse… | [📄 2611.33368](https://arxiv.org/abs/2611.33368) `cs.CV` |
 | 2026-11-24 | **TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding** | Qi Lu, Shiyan Tong et al. | Temporal localization in long videos is challenging because brief… | [📄 2611.32410](https://arxiv.org/abs/2611.32410) `cs.CV` |
@@ -273,11 +278,6 @@
 | 2026-06-30 | **DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation** | Ziyu Shan, Zhenyu Wu et al. | Video-based embodied world models provide an appealing substrate for robotic manipulation by pr... | [📄 2606.32028](https://arxiv.org/abs/2606.32028) `cs.RO` |
 | 2026-06-28 | **Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction** | Sunqi Fan, Qingle Liu et al. | Video understanding is a fundamental capability for multimodal intelligence... | [📄 2606.29445](https://arxiv.org/abs/2606.29445) `cs.CV` |
 | 2026-06-25 | **Confidence-Aware Tool Orchestration for Robust Video Understanding** | Yangfan He, Yujin Choi et al. | Video reasoning language models implicitly assume that every input frame is equally reliable... | [📄 2606.26904](https://arxiv.org/abs/2606.26904) `cs.CV` |
-| 2026-06-24 | **Graph it first! Enabling Reasoning on Long-form Egocentric Videos through Scene Graphs** | Agnese Taluzzi, Riccardo Santambrogio et al. | Existing multi-modal large language models (MLLMs) face significant challenges in processing lo... | [📄 2606.25842](https://arxiv.org/abs/2606.25842) `cs.CV` |
-| 2026-06-24 | **FeVOS: Foresight Expression Video Object Segmentation** | Kehan Lan, Kaining Ying et al. | Existing Referring Video Object Segmentation tasks focus on referring expressions describing ev... | [📄 2606.25585](https://arxiv.org/abs/2606.25585) `cs.CV` |
-| 2026-06-23 | **SER: Learning to Ground Video Reasoning with Semantic Evidence Rewards** | Sheng Xia, Zhengqin Lai et al. | Video MLLMs often struggle with fine-grained spatio-temporal reasoning... | [📄 2606.24726](https://arxiv.org/abs/2606.24726) `cs.CV` |
-| 2026-06-23 | **EG-VQA: Benchmarking Verifiable Video Question Answering with Grounded Temporal Evidence** | Linpeng Huang, Weixing Chen et al. | Recent advances in Video Large Language Models (Video-LLMs) have yielded promising performance... | [📄 2606.24797](https://arxiv.org/abs/2606.24797) `cs.CV` |
-| 2026-06-23 | **EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding** | Yijia Lei, Jinzhao Li et al. | EgoSAT, the first comprehensive benchmark for egocentric video reasoning in streaming settings... | [📄 2606.24422](https://arxiv.org/abs/2606.24422) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

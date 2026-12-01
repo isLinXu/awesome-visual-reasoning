@@ -96,6 +96,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-29 | **LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning** | Hangui Lin, Yan Shu et al. | Visual latent reasoning uses continuous hidden states as intermediate representations and has s… | [📄 2611.39353](https://arxiv.org/abs/2611.39353) `cs.CV` |
+| 2026-11-23 | **Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Policy Distillation with Verifiable Rewards** | Pengyu Dai, Hongruixuan Chen et al. | Multimodal Large Language Models (MLLMs) struggle with fine-grained visual understanding… | [📄 2611.38015](https://arxiv.org/abs/2611.38015) `cs.CV` |
 | 2026-11-27 | **Rectifying Latent Dynamics inside Looped Transformers** | Jizhihui Liu, Mingyue Guo et al. | Looped transformers iteratively refine token representations in the hidden space… | [📄 2611.37814](https://arxiv.org/abs/2611.37814) `cs.CL` |
 | 2026-11-24 | **GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving** | JiaHui Huang, Songyan Zhang et al. | Vision-language-action (VLA) planners inherit semantic knowledge from pretrained vision-languag… | [📄 2611.32510](https://arxiv.org/abs/2611.32510) `cs.CV` |
 | 2026-11-22 | **More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation** | Xin Zhang, Yushuo Hou et al. | Latent reasoning lets Vision-Language-Action (VLA) models deliberate at a fraction of the cost… | [📄 2611.29339](https://arxiv.org/abs/2611.29339) `cs.RO` |

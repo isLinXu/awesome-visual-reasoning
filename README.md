@@ -42,7 +42,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,013<!--/STATS:papers-->** | **<!--STATS:papers_new-->+57<!--/STATS:papers_new-->** | **<!--STATS:repos-->128<!--/STATS:repos-->** | **<!--STATS:stars-->355,002<!--/STATS:stars-->** | `<!--STATS:updated-->2026-11-30<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,046<!--/STATS:papers-->** | **<!--STATS:papers_new-->+79<!--/STATS:papers_new-->** | **<!--STATS:repos-->129<!--/STATS:repos-->** | **<!--STATS:stars-->362,045<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-01<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning over visual evidence**. Organized around four primary paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub.
@@ -103,11 +103,11 @@ flowchart TB
 
 | Research Track | Core Scientific Question & Representative Mechanisms | Track Survey Document | Foundational | Indexed in Doc |
 | :-- | :-- | :-- | --: | --: |
-| 🧠 **Latent Visual Reasoning** | Bypasses discrete textual decoding by representing intermediate steps as continuous hidden states, latent tokens, or visual sketches | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 | <!--STATS:cat_latent-visual-reasoning-->72<!--/STATS:cat_latent-visual-reasoning--> |
+| 🧠 **Latent Visual Reasoning** | Bypasses discrete textual decoding by representing intermediate steps as continuous hidden states, latent tokens, or visual sketches | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 | <!--STATS:cat_latent-visual-reasoning-->74<!--/STATS:cat_latent-visual-reasoning--> |
 | 🤖 **Agentic Vision** | Embeds visual perception inside multi-turn perception–action loops: GUI/computer-use agents, active zoom, and visual tool use | [agentic-vision.md](docs/agentic-vision.md) | 6 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> |
 | 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 6 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
 | 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 5 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
-| ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 | <!--STATS:cat_efficient-visual-reasoning-->132<!--/STATS:cat_efficient-visual-reasoning--> |
+| ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 | <!--STATS:cat_efficient-visual-reasoning-->134<!--/STATS:cat_efficient-visual-reasoning--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
 

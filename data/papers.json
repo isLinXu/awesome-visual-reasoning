@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:50:46Z",
+  "updated": "2026-12-02T23:05:15Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -11507,6 +11507,127 @@
       "score": 3.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-11-29"
+    },
+    "2612.00870": {
+      "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00870",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01720": {
+      "title": "PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01720",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2610.40799": {
+      "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
+      "published": "2026-10-29",
+      "url": "https://arxiv.org/abs/2610.40799",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-10-29"
+    },
+    "2612.00990": {
+      "title": "Adaptive Token Allocation for Long Video Understanding",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00990",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01202": {
+      "title": "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01202",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01732": {
+      "title": "VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01732",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01875": {
+      "title": "Time-Reversal On-Policy Distillation for Video LLMs",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01875",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01698": {
+      "title": "CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01698",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01461": {
+      "title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01461",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01178": {
+      "title": "Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01178",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.00844": {
+      "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00844",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
     }
   }
 }

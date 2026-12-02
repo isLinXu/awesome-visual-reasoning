@@ -74,6 +74,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation** | Qinxuan Wang, Shuo Tang et al. | Multi-Teacher On-Policy Distillation (MOPD) transfers knowledge through supervision from domain… | [📄 2612.01698](https://arxiv.org/abs/2612.01698) `cs.AI` |
+| 2026-12-01 | **EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants** | Chaeyoung Jung, Juil Koo et al. | Omni-modal LLMs perceive streaming video and audio… | [📄 2612.01461](https://arxiv.org/abs/2612.01461) `cs.CV` |
 | 2026-11-30 | **OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory** | Junhan Shi, Qiyi Wang et al. | Multimodal agents that interact with users over days or months must remember not only what was… | [📄 2611.41580](https://arxiv.org/abs/2611.41580) `cs.AI` |
 | 2026-11-30 | **VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer** | Ziyang Song, Ran Zhang et al. | Instruction-based video motion editing provides an intuitive way to apply precise… | [📄 2611.40463](https://arxiv.org/abs/2611.40463) `cs.CV` |
 | 2026-11-30 | **Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation** | Junxiang Zeng, Haopeng Jin et al. | Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary… | [📄 2611.40810](https://arxiv.org/abs/2611.40810) `cs.CV` |
@@ -272,8 +274,6 @@ SFT（图文指令）
 | 2026-09-03 | **Headroom-Drift Replay: A Primitive for Principled Replay Control in GRPO** | Hyun Bin Park, Du-Seong Chang | RL-based post-training for reasoning models is increasingly bottlenecked by repeated fresh roll... | [📄 2609.03941](https://arxiv.org/abs/2609.03941) `cs.LG` |
 | 2026-09-02 | **Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology** | Mingxin Liu, Chengfei Cai et al. | In computational pathology (CPath), developing omni-modal self-supervised learning (SSL) models... | [📄 2609.02118](https://arxiv.org/abs/2609.02118) `cs.CV` |
 | 2026-09-01 | **A Composable Evaluation System for Reproducible Omni-Modal Foundation Model Evaluation** | Hodong Lee, Sanghee Park et al. | Building an omni-modal foundation model means evaluating it across text, image, video... | [📄 2609.01315](https://arxiv.org/abs/2609.01315) `cs.AI` |
-| 2026-09-01 | **Don't Just Look, Intervene: Perturbation Based Region Labeling for VQA Images** | Marko Jojic, Zhaonan Li et al. | Vision Language Models (VLMs) should rely on visual evidence that directly determines the corre... | [📄 2609.13228](https://arxiv.org/abs/2609.13228) `cs.CV` |
-| 2026-08-31 | **Reactivating Test-Time Scaling for Plane Geometry Problem Solving** | Xiaoqiang Kang, Shengen Wu et al. | Plane geometry problem (PGP) solving has become a critical benchmark for multimodal reasoning b... | [📄 2608.30156](https://arxiv.org/abs/2608.30156) `cs.CL` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

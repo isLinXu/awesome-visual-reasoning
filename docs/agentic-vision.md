@@ -76,6 +76,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation** | Le Zhou, Xichong Zhang et al. | Long-horizon computer-use tasks with hybrid interfaces combine GUI interaction with command-lin… | [📄 2612.00870](https://arxiv.org/abs/2612.00870) `cs.AI` |
+| 2026-12-01 | **PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding** | Avshalom Manevich, Emrick Sinitambirivoutin | GUI-grounding models, which map a natural-language instruction and a screenshot to a click posi… | [📄 2612.01720](https://arxiv.org/abs/2612.01720) `cs.CV` |
+| 2026-10-29 | **CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic** | Yijia Fan, Xilin He et al. | Robot-use agents operate a robot the way computer-use agents operate a computer: they observe c… | [📄 2610.40799](https://arxiv.org/abs/2610.40799) `cs.RO` |
 | 2026-11-30 | **LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds** | Chengxing Xie, Deyao Hong et al. | Large language model (LLM) agents often work in stable workspaces that remain unchanged while t… | [📄 2611.40397](https://arxiv.org/abs/2611.40397) `cs.AI` |
 | 2026-11-30 | **Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory** | Mengzhuo Chen, Zhe Liu et al. | The development of Large Language Models (LLMs) enables LLM-based GUI testing to interact with… | [📄 2611.41444](https://arxiv.org/abs/2611.41444) `cs.SE` |
 | 2026-11-30 | **ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation** | Bin Wang, Zihao Xin et al. | Tool-calling vision-language models (VLMs) enable agentic navigation by acquiring spatial evide… | [📄 2611.41535](https://arxiv.org/abs/2611.41535) `cs.RO` |
@@ -273,9 +276,6 @@
 | 2026-08-28 | **Iron: Intent-Aligned and Retrospective Dual Learning Framework for Enhancing Generalist Virtual Agents** | Jiahe Ying, Wendong Bu et al. | Achieving virtual agents capable of automating tasks across diverse digital environments remain... | [📄 2608.27866](https://arxiv.org/abs/2608.27866) `cs.CV` |
 | 2026-08-28 | **FigMirror: Ground It, Code It, Plot It** | Xiaohan Zhao, Jiacheng Liu et al. | Converting scientific figures into executable code has gained increasing attention... | [📄 2608.28814](https://arxiv.org/abs/2608.28814) `cs.CV` |
 | 2026-08-27 | **UI-Venus-2 Technical Report** | Venus Team, Zhuohan Cai et al. | Multimodal GUI agents have emerged as a promising paradigm for digital task automation... | [📄 2609.00028](https://arxiv.org/abs/2609.00028) `cs.AI` |
-| 2026-08-26 | **Paint What You See: Benchmarking Dexterous Visual Tool Use in Multimodal Agents** | Shudong Liu, Dongyang Chen et al. | Evaluation is shifting from static QA toward agentic settings where models act through external... | [📄 2608.25417](https://arxiv.org/abs/2608.25417) `cs.AI` |
-| 2026-08-25 | **Reflection with Action-Induced Visual Differences for Desktop GUI Agents** | Yijie Ma, Chaoyue Niu et al. | The Planner-Operator-Reflector (POR) framework is widely used in GUI agents to maintain objecti... | [📄 2608.24015](https://arxiv.org/abs/2608.24015) `cs.AI` |
-| 2026-08-25 | **EgoErrorVQA: Assess Egocentric Comprehension Capabilities through Procedural Errors for Ego-Agentic AI** | Junlong Li, Junxi Li et al. | The majority of our everyday activities are procedural and consist of sequences of interdepende... | [📄 2608.24134](https://arxiv.org/abs/2608.24134) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

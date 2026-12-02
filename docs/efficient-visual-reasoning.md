@@ -69,6 +69,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs** | Kahyeon Kim, Byeonggeuk Lim et al. | Multimodal large language models (MLLMs) achieve strong performance across vision--language tas… | [📄 2612.01178](https://arxiv.org/abs/2612.01178) `cs.CV` |
+| 2026-12-01 | **StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning** | Xia Guo, Huilong Pi | Multimodal large language models (MLLMs) spend most of their inference cost on visual tokens… | [📄 2612.00844](https://arxiv.org/abs/2612.00844) `cs.CV` |
 | 2026-11-29 | **CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs** | Nitish Shukla, Nhat-Tan Bui et al. | Multi-view 3D question answering requires vision-language models (VLMs) to process thousands of… | [📄 2611.39210](https://arxiv.org/abs/2611.39210) `cs.CV` |
 | 2026-11-29 | **Can LLMs Recover Visual Evidence Lost to Token Compression?** | Zhiyao Lin, Emily Parker et al. | Visual token compression can remove small details or make surviving evidence difficult for a la… | [📄 2611.40030](https://arxiv.org/abs/2611.40030) `cs.AI` |
 | 2026-11-26 | **Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling** | Jingpeng Yang, Yikun Wang et al. | World Action Models (WAMs) have attracted increasing attention for their ability to jointly mod… | [📄 2611.36219](https://arxiv.org/abs/2611.36219) `cs.RO` |

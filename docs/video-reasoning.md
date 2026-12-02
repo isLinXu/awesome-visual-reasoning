@@ -78,6 +78,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **Adaptive Token Allocation for Long Video Understanding** | Joseph Huang, Yuning Huang et al. | Large vision-language models (VLMs) are increasingly applied to long-video question answering… | [📄 2612.00990](https://arxiv.org/abs/2612.00990) `cs.CV` |
+| 2026-12-01 | **A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics** | Junho Kim, Leena Mathur et al. | Understanding social interactions requires connecting fine-grained perception of non-verbal cue… | [📄 2612.01202](https://arxiv.org/abs/2612.01202) `cs.CV` |
+| 2026-12-01 | **VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding** | Yuelin Zhang, Li Zhao et al. | Long-video question answering often requires locating relevant events and connecting informatio… | [📄 2612.01732](https://arxiv.org/abs/2612.01732) `cs.AI` |
+| 2026-12-01 | **Time-Reversal On-Policy Distillation for Video LLMs** | Samyak Jha, Harshvardhan Saini et al. | Video language models (Video-LLMs) are becoming increasingly important for understanding and re… | [📄 2612.01875](https://arxiv.org/abs/2612.01875) `cs.CV` |
 | 2026-11-30 | **Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video** | Joungbin An, Mi Luo et al. | Recent video reasoning models reason by thinking longer… | [📄 2611.40542](https://arxiv.org/abs/2611.40542) `cs.CV` |
 | 2026-11-30 | **RECAST: Training-Based Recursive Self-Improvement in VideoLLM** | Weijie Zhu, Yuzhe Zhang et al. | Reliable video reasoning requires fine-grained feedback beyond sparse task rewards and local te… | [📄 2611.40290](https://arxiv.org/abs/2611.40290) `cs.CV` |
 | 2026-11-30 | **AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing** | Zhenghan Chen, Zekai Shao et al. | Code-based audio-video editing offers precise control over visual and audio content… | [📄 2611.41298](https://arxiv.org/abs/2611.41298) `cs.CV` |
@@ -274,10 +278,6 @@
 | 2026-07-13 | **TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding** | Thanh-Nhan Vo, Thanh-Khoi Nguyen et al. | Automated understanding of complex soccer scenarios from video remains a significant challenge... | [📄 2607.10990](https://arxiv.org/abs/2607.10990) `cs.CV` |
 | 2026-07-09 | **OpenCoF: Learning to Reason Through Video Generation** | Xinyan Chen, Ziyu Guo et al. | Reasoning has become a core capability for large models... | [📄 2607.08763](https://arxiv.org/abs/2607.08763) `cs.CV` |
 | 2026-07-07 | **Overview of the NLPCC 2026 Shared Task 1: Difficulty-Aware Multilingual and Multimodal Medical Instructional Video Understanding Evaluation** | Shenxi Liu, Kan Li et al. | Following the CMIVQA, MMI-VQA, and M4IVQA challenges in NLPCC 2023--2025... | [📄 2607.06618](https://arxiv.org/abs/2607.06618) `cs.CV` |
-| 2026-07-07 | **From Foundation to Application: Improving VLA Models in Practice** | Wei Wu, Fangjing Wang et al. | Despite recent progress of VLA foundation models... | [📄 2607.06403](https://arxiv.org/abs/2607.06403) `cs.RO` |
-| 2026-07-06 | **EventCoT: Event-centric Video Chain-of-thought for Reasoning Temporal Localization** | Youngkil Song, Yoonjae Baek et al. | Reasoning temporal localization (RTL) requires a model to generate an answer that itself contai... | [📄 2607.04872](https://arxiv.org/abs/2607.04872) `cs.CV` |
-| 2026-07-06 | **TimeThink: Reasoning with Time for Video LLMs** | Handong Li, Longteng Guo et al. | Video reasoning requires models to identify and verify temporally localized evidence within lon... | [📄 2607.05089](https://arxiv.org/abs/2607.05089) `cs.CV` |
-| 2026-07-03 | **STAC: Selective Spatiotemporal Aggregation and Compression for Video Reasoning Segmentation** | Syed Ariff Syed Hesham, Yun Liu et al. | Video reasoning segmentation demands pixel-accurate object tracking across hundreds of frames u... | [📄 2607.02922](https://arxiv.org/abs/2607.02922) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

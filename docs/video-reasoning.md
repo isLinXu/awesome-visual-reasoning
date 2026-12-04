@@ -78,6 +78,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-02 | **Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs** | Xavier Thomas, Shraman Pramanick et al. | Shown two videos with the same content but different temporal structure… | [📄 2612.03034](https://arxiv.org/abs/2612.03034) `cs.CV` |
 | 2026-12-01 | **Adaptive Token Allocation for Long Video Understanding** | Joseph Huang, Yuning Huang et al. | Large vision-language models (VLMs) are increasingly applied to long-video question answering… | [📄 2612.00990](https://arxiv.org/abs/2612.00990) `cs.CV` |
 | 2026-12-01 | **A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics** | Junho Kim, Leena Mathur et al. | Understanding social interactions requires connecting fine-grained perception of non-verbal cue… | [📄 2612.01202](https://arxiv.org/abs/2612.01202) `cs.CV` |
 | 2026-12-01 | **VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding** | Yuelin Zhang, Li Zhao et al. | Long-video question answering often requires locating relevant events and connecting informatio… | [📄 2612.01732](https://arxiv.org/abs/2612.01732) `cs.AI` |
@@ -277,7 +278,6 @@
 | 2026-07-13 | **Evidence-Backed Video Question Answering** | Shijie Wang, Honglu Zhou et al. | Current Video Large Language Models (Video LLMs) excel in question answering (QA) but largely o... | [📄 2607.11862](https://arxiv.org/abs/2607.11862) `cs.CV` |
 | 2026-07-13 | **TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding** | Thanh-Nhan Vo, Thanh-Khoi Nguyen et al. | Automated understanding of complex soccer scenarios from video remains a significant challenge... | [📄 2607.10990](https://arxiv.org/abs/2607.10990) `cs.CV` |
 | 2026-07-09 | **OpenCoF: Learning to Reason Through Video Generation** | Xinyan Chen, Ziyu Guo et al. | Reasoning has become a core capability for large models... | [📄 2607.08763](https://arxiv.org/abs/2607.08763) `cs.CV` |
-| 2026-07-07 | **Overview of the NLPCC 2026 Shared Task 1: Difficulty-Aware Multilingual and Multimodal Medical Instructional Video Understanding Evaluation** | Shenxi Liu, Kan Li et al. | Following the CMIVQA, MMI-VQA, and M4IVQA challenges in NLPCC 2023--2025... | [📄 2607.06618](https://arxiv.org/abs/2607.06618) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

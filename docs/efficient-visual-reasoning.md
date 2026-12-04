@@ -69,6 +69,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-02 | **Time Tells Difference: Temporal Mahalanobis-Guided Token Pruning in Large Video-Language Models** | Zhe Liu, Yuxuan Liang et al. | Video Large Language Models (Video-LLMs) have shown strong capabilities in video understanding… | [📄 2612.03269](https://arxiv.org/abs/2612.03269) `cs.CV` |
+| 2026-12-02 | **Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards** | Xinwei Long, Jiankang Chen et al. | Long-video understanding incurs high inference costs due to visual token redundancy… | [📄 2612.03818](https://arxiv.org/abs/2612.03818) `cs.CV` |
+| 2026-12-02 | **VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon** | Shiwen Wang, Pengxiang Zhao et al. | Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language m… | [📄 2612.03959](https://arxiv.org/abs/2612.03959) `cs.CV` |
 | 2026-12-01 | **Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs** | Kahyeon Kim, Byeonggeuk Lim et al. | Multimodal large language models (MLLMs) achieve strong performance across vision--language tas… | [📄 2612.01178](https://arxiv.org/abs/2612.01178) `cs.CV` |
 | 2026-12-01 | **StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning** | Xia Guo, Huilong Pi | Multimodal large language models (MLLMs) spend most of their inference cost on visual tokens… | [📄 2612.00844](https://arxiv.org/abs/2612.00844) `cs.CV` |
 | 2026-11-29 | **CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs** | Nitish Shukla, Nhat-Tan Bui et al. | Multi-view 3D question answering requires vision-language models (VLMs) to process thousands of… | [📄 2611.39210](https://arxiv.org/abs/2611.39210) `cs.CV` |

@@ -74,6 +74,9 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning** | Bomin Wei, Junwei Yu et al. | Textual chain-of-thought (CoT) helps language models solve complex problems through intermediat… | [📄 2612.04778](https://arxiv.org/abs/2612.04778) `cs.CV` |
+| 2026-12-02 | **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos** | Zihao Chen, Frédéric Li et al. | Medical instructional videos are one of the main ways to learn health-related procedures… | [📄 2612.03656](https://arxiv.org/abs/2612.03656) `cs.CV` |
+| 2026-12-01 | **HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas** | Anirban Samaddar, Semin Joung et al. | Future fusion systems depend on complementary diagnostics… | [📄 2612.02743](https://arxiv.org/abs/2612.02743) `cs.AI` |
 | 2026-12-01 | **CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation** | Qinxuan Wang, Shuo Tang et al. | Multi-Teacher On-Policy Distillation (MOPD) transfers knowledge through supervision from domain… | [📄 2612.01698](https://arxiv.org/abs/2612.01698) `cs.AI` |
 | 2026-12-01 | **EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants** | Chaeyoung Jung, Juil Koo et al. | Omni-modal LLMs perceive streaming video and audio… | [📄 2612.01461](https://arxiv.org/abs/2612.01461) `cs.CV` |
 | 2026-11-30 | **OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory** | Junhan Shi, Qiyi Wang et al. | Multimodal agents that interact with users over days or months must remember not only what was… | [📄 2611.41580](https://arxiv.org/abs/2611.41580) `cs.AI` |
@@ -271,9 +274,6 @@ SFT（图文指令）
 | 2026-09-05 | **GenPuzzle: Benchmarking Visual Reasoning in Image Generation Models** | Changpeng Zhao, Yiren Song et al. | Recent image generation systems increasingly combine multimodal understanding, reasoning... | [📄 2609.05902](https://arxiv.org/abs/2609.05902) `cs.CV` |
 | 2026-09-05 | **Tri-PvP: Exposing Modality Bias in Omni-Modal Large Language Models through Perceptual-Propositional Evidence Conflicts** | Yen-Ting Piao, Shu-Yun Chen et al. | Omni-modal large language models (OLLMs) jointly process vision, audio, and text... | [📄 2609.06011](https://arxiv.org/abs/2609.06011) `cs.CL` |
 | 2026-09-05 | **MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control** | Ting Huang, Yue Huang et al. | Grounding natural-language instructions into reliable and executable actions remains a fundamen... | [📄 2609.06251](https://arxiv.org/abs/2609.06251) `cs.CV` |
-| 2026-09-03 | **Headroom-Drift Replay: A Primitive for Principled Replay Control in GRPO** | Hyun Bin Park, Du-Seong Chang | RL-based post-training for reasoning models is increasingly bottlenecked by repeated fresh roll... | [📄 2609.03941](https://arxiv.org/abs/2609.03941) `cs.LG` |
-| 2026-09-02 | **Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology** | Mingxin Liu, Chengfei Cai et al. | In computational pathology (CPath), developing omni-modal self-supervised learning (SSL) models... | [📄 2609.02118](https://arxiv.org/abs/2609.02118) `cs.CV` |
-| 2026-09-01 | **A Composable Evaluation System for Reproducible Omni-Modal Foundation Model Evaluation** | Hodong Lee, Sanghee Park et al. | Building an omni-modal foundation model means evaluating it across text, image, video... | [📄 2609.01315](https://arxiv.org/abs/2609.01315) `cs.AI` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

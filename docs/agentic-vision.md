@@ -76,6 +76,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-02 | **Grounded Policy Learning for Computer Use Agents** | Hyunseo Yang, Byungwoo Jeon et al. | Multi-modal large language models have given rise to computer use agents (CUAs) that perceive s… | [📄 2612.04357](https://arxiv.org/abs/2612.04357) `cs.AI` |
+| 2026-12-02 | **CUAnything: Turning Programmatic Workflows into Computer-Use Environments** | Yuchen Wang, Xiaoying Xing et al. | Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools… | [📄 2612.02927](https://arxiv.org/abs/2612.02927) `cs.AI` |
+| 2026-12-01 | **SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention** | Qianran Ma, Xiao Liang et al. | Graphical user interface (GUI) agents often need precise visual details from screenshots observ… | [📄 2612.02762](https://arxiv.org/abs/2612.02762) `cs.CV` |
 | 2026-12-01 | **HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation** | Le Zhou, Xichong Zhang et al. | Long-horizon computer-use tasks with hybrid interfaces combine GUI interaction with command-lin… | [📄 2612.00870](https://arxiv.org/abs/2612.00870) `cs.AI` |
 | 2026-12-01 | **PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding** | Avshalom Manevich, Emrick Sinitambirivoutin | GUI-grounding models, which map a natural-language instruction and a screenshot to a click posi… | [📄 2612.01720](https://arxiv.org/abs/2612.01720) `cs.CV` |
 | 2026-10-29 | **CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic** | Yijia Fan, Xilin He et al. | Robot-use agents operate a robot the way computer-use agents operate a computer: they observe c… | [📄 2610.40799](https://arxiv.org/abs/2610.40799) `cs.RO` |
@@ -273,9 +276,6 @@
 | 2026-08-31 | **SoniMet - A tool for sonifying and visualizing the performance of single researchers** | Tim Waterfield, Lutz Bornmann | For centuries, the scientific community has predominantly relied on visual tools to communicate... | [📄 2608.30274](https://arxiv.org/abs/2608.30274) `cs.DL` |
 | 2026-08-29 | **Chat-Edit-3D++: Interactive 3D and 4D Scene Editing via Large Language Models** | Shuangkang Fang, Yufeng Wang et al. | Recent work on image content manipulation based on vision-language pre-training models has been... | [📄 2608.29137](https://arxiv.org/abs/2608.29137) `cs.CV` |
 | 2026-08-28 | **CURA: Certified Runtime Alarms for Computer-Use Agents** | Divake Kumar, Sina Tayebati et al. | Self-report is the cheapest oversight channel a deployer has... | [📄 2608.27808](https://arxiv.org/abs/2608.27808) `cs.AI` |
-| 2026-08-28 | **Iron: Intent-Aligned and Retrospective Dual Learning Framework for Enhancing Generalist Virtual Agents** | Jiahe Ying, Wendong Bu et al. | Achieving virtual agents capable of automating tasks across diverse digital environments remain... | [📄 2608.27866](https://arxiv.org/abs/2608.27866) `cs.CV` |
-| 2026-08-28 | **FigMirror: Ground It, Code It, Plot It** | Xiaohan Zhao, Jiacheng Liu et al. | Converting scientific figures into executable code has gained increasing attention... | [📄 2608.28814](https://arxiv.org/abs/2608.28814) `cs.CV` |
-| 2026-08-27 | **UI-Venus-2 Technical Report** | Venus Team, Zhuohan Cai et al. | Multimodal GUI agents have emerged as a promising paradigm for digital task automation... | [📄 2609.00028](https://arxiv.org/abs/2609.00028) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

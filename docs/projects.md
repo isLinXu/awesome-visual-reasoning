@@ -39,66 +39,66 @@
 <!-- table:start repos -->
 | 排名 | 项目 | 一句话 | ⭐ | 7 日 Δ | 30 日 Δ | 语言 | 赛道 |
 | --: | :-- | :-- | --: | --: | --: | :-- | :-- |
-| 1 | [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | ⭐ 27,966 | +1,190 | +14,450 | Rust | `agentic-vision` |
-| 2 | [**trycua/cua**](https://github.com/trycua/cua) | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes… | ⭐ 34,043 | +1,087 | +2,344 | Rust | `agentic-vision` |
-| 3 | [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) 🆕 | Automate with computer use agent (ComputerUse / CUA) for macOS, Windows… | ⭐ 1,543 | +240 | +337 | Rust | `agentic-vision` |
-| 4 | [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) 🆕 | Open, source-backed catalog of computer-use agents: reviewed papers… | ⭐ 1,500 | +201 | +1,060 | Python | `agentic-vision` |
-| 5 | [**scofield7419/Video-of-Thought**](https://github.com/scofield7419/Video-of-Thought) | Video Chain of Thought, Codes for ICML 2024 paper: "Video-of-Thought: Step-by-… | ⭐ 1,179 | +198 | — | Python | `video-reasoning` |
-| 6 | [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) 🆕 | Tell Pi what you need: a local-first AI agent team works on your own computer… | ⭐ 832 | +194 | — | TypeScript | `agentic-vision` |
-| 7 | [**dayuwang401/SCR-VL**](https://github.com/dayuwang401/SCR-VL) 🆕 | Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x fa… | ⭐ 278 | ≈+177 | — | Python | `video-reasoning` |
-| 8 | [**netease-youdao/LobsterAI**](https://github.com/netease-youdao/LobsterAI) | Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) —… | ⭐ 6,241 | ≈+148 | — | TypeScript | `agentic-vision` |
-| 9 | [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding… | ⭐ 2,206 | +141 | +205 | Python | `video-reasoning` |
-| 10 | [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | A framework for efficient model inference with omni-modality models | ⭐ 8,099 | +125 | +575 | Python | `multimodal-reasoning` |
-| 11 | [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) 🆕 | Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multi… | ⭐ 740 | +100 | +367 | Python | `agentic-vision` |
-| 12 | [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) 🆕 | WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Ten… | ⭐ 292 | +98 | — | Python | `multimodal-reasoning` `video-reasoning` |
-| 13 | [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | Agent S: the state-of-the-art open source computer use agents | ⭐ 13,106 | +53 | +239 | Python | `agentic-vision` |
-| 14 | [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | Native Linux desktop control for AI agents (MCP, Pi… | ⭐ 985 | +37 | +191 | Rust | `agentic-vision` |
-| 15 | [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | Qwen3-VL is the multimodal large language model series developed by Qwen team… | ⭐ 20,296 | +34 | +133 | Jupyter Notebook | `multimodal-reasoning` |
-| 16 | [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | JavaScript in-page GUI agent. Control web interfaces with natural language. | ⭐ 29,794 | +27 | +168 | TypeScript | `agentic-vision` |
-| 17 | [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | See, hear, and interact on your local devices. | ⭐ 27,228 | +24 | +160 | Python | `multimodal-reasoning` |
-| 18 | [**microsoft/OmniParser**](https://github.com/microsoft/OmniParser) | A simple screen parsing tool towards pure vision based GUI agent | ⭐ 25,668 | +20 | +62 | Jupyter Notebook | `agentic-vision` |
-| 19 | [**Hacker-Valley-Media/Interceptor**](https://github.com/Hacker-Valley-Media/Interceptor) | Browser automation and computer use for AI agents… | ⭐ 667 | +18 | +73 | TypeScript | `agentic-vision` |
-| 20 | [**X-PLUG/MobileAgent**](https://github.com/X-PLUG/MobileAgent) | Mobile-Agent: The Powerful GUI Agent Family | ⭐ 9,425 | +17 | +68 | Python | `agentic-vision` |
-| 21 | [**Tongyi-MAI/OpenGCUA**](https://github.com/Tongyi-MAI/OpenGCUA) 🆕 | An open-source stack for generalist computer-use agents… | ⭐ 638 | +16 | +56 | HTML | `agentic-vision` |
-| 22 | [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | The long-horizon computer-use harness. Run AI agents across desktop apps and t… | ⭐ 1,909 | +15 | +69 | Python | `agentic-vision` |
-| 23 | [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | Compile, verify, and self-heal any GUI workflow or AI agent… | ⭐ 1,913 | +11 | +49 | Python | `agentic-vision` |
-| 24 | [**xlang-ai/OSWorld-V2**](https://github.com/xlang-ai/OSWorld-V2) | OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks | ⭐ 446 | +9 | +40 | Python | `agentic-vision` |
+| 1 | [**trycua/cua**](https://github.com/trycua/cua) | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes… | ⭐ 34,266 | +1,085 | +2,493 | Rust | `agentic-vision` |
+| 2 | [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | ⭐ 28,140 | +976 | +12,299 | Rust | `agentic-vision` |
+| 3 | [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) 🆕 | Automate with computer use agent (ComputerUse / CUA) for macOS, Windows… | ⭐ 1,590 | +236 | +339 | Rust | `agentic-vision` |
+| 4 | [**dayuwang401/SCR-VL**](https://github.com/dayuwang401/SCR-VL) 🆕 | Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x fa… | ⭐ 343 | ≈+200 | — | Python | `video-reasoning` |
+| 5 | [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) 🆕 | Tell Pi what you need: a local-first AI agent team works on your own computer… | ⭐ 852 | +164 | — | TypeScript | `agentic-vision` |
+| 6 | [**netease-youdao/LobsterAI**](https://github.com/netease-youdao/LobsterAI) | Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) —… | ⭐ 6,245 | ≈+148 | — | TypeScript | `agentic-vision` |
+| 7 | [**scofield7419/Video-of-Thought**](https://github.com/scofield7419/Video-of-Thought) | Video Chain of Thought, Codes for ICML 2024 paper: "Video-of-Thought: Step-by-… | ⭐ 1,178 | +144 | — | Python | `video-reasoning` |
+| 8 | [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) 🆕 | Open, source-backed catalog of computer-use agents: reviewed papers… | ⭐ 1,522 | +135 | +1,044 | Python | `agentic-vision` |
+| 9 | [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | A framework for efficient model inference with omni-modality models | ⭐ 8,127 | +127 | +578 | Python | `multimodal-reasoning` |
+| 10 | [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) 🆕 | WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Ten… | ⭐ 302 | +77 | — | Python | `multimodal-reasoning` `video-reasoning` |
+| 11 | [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | Agent S: the state-of-the-art open source computer use agents | ⭐ 13,115 | +42 | +236 | Python | `agentic-vision` |
+| 12 | [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding… | ⭐ 2,212 | +41 | +210 | Python | `video-reasoning` |
+| 13 | [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) 🆕 | Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multi… | ⭐ 741 | +36 | +356 | Python | `agentic-vision` |
+| 14 | [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | Native Linux desktop control for AI agents (MCP, Pi… | ⭐ 990 | +32 | +184 | Rust | `agentic-vision` |
+| 15 | [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | Qwen3-VL is the multimodal large language model series developed by Qwen team… | ⭐ 20,302 | +32 | +134 | Jupyter Notebook | `multimodal-reasoning` |
+| 16 | [**Tongyi-MAI/OpenGCUA**](https://github.com/Tongyi-MAI/OpenGCUA) 🆕 | An open-source stack for generalist computer-use agents… | ⭐ 641 | +19 | +56 | HTML | `agentic-vision` |
+| 17 | [**microsoft/OmniParser**](https://github.com/microsoft/OmniParser) | A simple screen parsing tool towards pure vision based GUI agent | ⭐ 25,667 | +17 | +61 | Jupyter Notebook | `agentic-vision` |
+| 18 | [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | The long-horizon computer-use harness. Run AI agents across desktop apps and t… | ⭐ 1,912 | +16 | +62 | Python | `agentic-vision` |
+| 19 | [**Hacker-Valley-Media/Interceptor**](https://github.com/Hacker-Valley-Media/Interceptor) | Browser automation and computer use for AI agents… | ⭐ 668 | +15 | +69 | TypeScript | `agentic-vision` |
+| 20 | [**X-PLUG/MobileAgent**](https://github.com/X-PLUG/MobileAgent) | Mobile-Agent: The Powerful GUI Agent Family | ⭐ 9,427 | +14 | +70 | Python | `agentic-vision` |
+| 21 | [**alibaba/page-agent**](https://github.com/alibaba/page-agent) | JavaScript in-page GUI agent. Control web interfaces with natural language. | ⭐ 29,788 | +13 | +155 | TypeScript | `agentic-vision` |
+| 22 | [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | See, hear, and interact on your local devices. | ⭐ 27,221 | +12 | +149 | Python | `multimodal-reasoning` |
+| 23 | [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | Compile, verify, and self-heal any GUI workflow or AI agent… | ⭐ 1,913 | +10 | +49 | Python | `agentic-vision` |
+| 24 | [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at… | ⭐ 690 | +9 | +21 | Python | `multimodal-reasoning` |
 | 25 | [**PolyU-VCLab/OmniCompass**](https://github.com/PolyU-VCLab/OmniCompass) 🆕 | OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understan… | ⭐ 151 | +9 | +14 | Python | `multimodal-reasoning` |
-| 26 | [**MCG-NJU/VideoJev**](https://github.com/MCG-NJU/VideoJev) 🆕 | VideoJev: System One Model for Video Understanding and Interaction | ⭐ 326 | +8 | +37 | Python | `video-reasoning` |
-| 27 | [**xlang-ai/OSWorld**](https://github.com/xlang-ai/OSWorld) | [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in… | ⭐ 3,285 | +7 | +34 | Python | `agentic-vision` |
-| 28 | [**OpenMOSS/MOSS-VL**](https://github.com/OpenMOSS/MOSS-VL) | An open-weight 11B model series for long-form and real-time video understandin… | ⭐ 847 | +7 | +33 | C++ | `video-reasoning` |
-| 29 | [**e2b-dev/open-computer-use**](https://github.com/e2b-dev/open-computer-use) | AI computer use powered by open source LLMs and E2B Desktop Sandbox | ⭐ 2,423 | +7 | +24 | Python | `agentic-vision` |
-| 30 | [**skalesapp/skales**](https://github.com/skalesapp/skales) | Personal AI agent harness for macOS, Windows, Linux, Android & iOS… | ⭐ 2,246 | +7 | +20 | — | `agentic-vision` |
-| 31 | [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at… | ⭐ 686 | +7 | +18 | Python | `multimodal-reasoning` |
-| 32 | [**heshuting555/Awesome-Visual-Agent**](https://github.com/heshuting555/Awesome-Visual-Agent) 🆕 | Visual Agents in the Era of Self-Evolution: Toward Recursive Self-Improvement | ⭐ 85 | ≈+7 | — | — | `agentic-vision` |
-| 33 | [**sotayang/Awesome-Streaming-Video-Understanding**](https://github.com/sotayang/Awesome-Streaming-Video-Understanding) | 🔥🔥🔥 [Awesome] Latest Papers, Codes & Datasets on Streaming / Online Video Unde… | ⭐ 508 | +5 | +20 | — | `video-reasoning` |
-| 34 | [**Tongyi-MAI/MAI-UI**](https://github.com/Tongyi-MAI/MAI-UI) | Qwen-UI-Agent: Towards Next-Generation Real-World Centric Foundation GUI Agent | ⭐ 2,440 | +5 | +12 | Jupyter Notebook | `agentic-vision` |
-| 35 | [**OpenGVLab/InternVL**](https://github.com/OpenGVLab/InternVL) | [CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-… | ⭐ 10,177 | +5 | +3 | Python | `multimodal-reasoning` |
-| 36 | [**om-ai-lab/VLX-VR**](https://github.com/om-ai-lab/VLX-VR) 🆕 | SDK to use VLX-VR: An Agentic-Aware Video Reasoning Model | ⭐ 87 | +5 | — | Jupyter Notebook | `video-reasoning` |
-| 37 | [**MugheesMehdi07/langvio**](https://github.com/MugheesMehdi07/langvio) | A powerful AI library that bridges Large Language Models (LLMs) with video pro… | ⭐ 411 | +5 | -23 | Python | `video-reasoning` |
-| 38 | [**ctoldigital/axuse**](https://github.com/ctoldigital/axuse) 🆕 | Accessibility-first browser & computer use for AI agents — one MCP server for… | ⭐ 816 | +4 | +42 | JavaScript | `agentic-vision` |
-| 39 | [**deepseek-ai/DeepSeek-VL2**](https://github.com/deepseek-ai/DeepSeek-VL2) | DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimoda… | ⭐ 5,420 | +4 | +25 | Python | `multimodal-reasoning` |
-| 40 | [**teee000/LiLa-WAM**](https://github.com/teee000/LiLa-WAM) | LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipula… | ⭐ 173 | +4 | +12 | Python | `latent-visual-reasoning` |
-| 41 | [**bytedance/Lance**](https://github.com/bytedance/Lance) | A 3B-active-parameter native unified multimodal model for image and video unde… | ⭐ 1,376 | +4 | +11 | Python | `video-reasoning` |
-| 42 | [**Purewhiter/mobilegym**](https://github.com/Purewhiter/mobilegym) | [EMNLP 2026] MobileGym: A Verifiable and Highly Parallel Simulation Platform f… | ⭐ 880 | +3 | +30 | Python | `agentic-vision` |
-| 43 | [**Tencent/UI-Mate**](https://github.com/Tencent/UI-Mate) 🆕 | Advancing Foundation GUI Agents with In-Context Demonstrations | ⭐ 141 | +3 | +26 | JavaScript | `agentic-vision` |
-| 44 | [**Core-Mate/OpenGUI**](https://github.com/Core-Mate/OpenGUI) | OpenGUI is an Android GUI agent framework for phone-use AI that can see… | ⭐ 1,823 | +3 | +16 | HTML | `agentic-vision` |
-| 45 | [**chekusu/yomado**](https://github.com/chekusu/yomado) 🆕 | Native macOS virtual displays for visual agents… | ⭐ 225 | +3 | +12 | Objective-C | `agentic-vision` |
-| 46 | [**IPADS-SAI/MobiAgent**](https://github.com/IPADS-SAI/MobiAgent) | The Intelligent GUI Agent for Mobile Phones | ⭐ 1,941 | +3 | +6 | Python | `agentic-vision` |
-| 47 | [**SeerRay-Lab/Xiaomi-GUI**](https://github.com/SeerRay-Lab/Xiaomi-GUI) | [Technical Report] An End-to-End Multimodal GUI Agent for Real Mobile Environm… | ⭐ 93 | +3 | +4 | Python | `agentic-vision` |
-| 48 | [**microsoft/fara**](https://github.com/microsoft/fara) | Fara1.5 – A family of frontier computer use agent models | ⭐ 6,262 | +2 | +19 | Python | `agentic-vision` |
-| 49 | [**yoloytang/BVB**](https://github.com/yoloytang/BVB) | BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction… | ⭐ 126 | +2 | +6 | Python | `video-reasoning` |
-| 50 | [**kwai/MemGUI-Agent**](https://github.com/kwai/MemGUI-Agent) | Official code for "MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent w… | ⭐ 98 | +2 | +5 | Python | `agentic-vision` |
-| 51 | [**kwai/MobileForge**](https://github.com/kwai/MobileForge) | [AAAI 2027] MobileForge: Annotation-Free Adaptation for Mobile GUI Agents with… | ⭐ 88 | +2 | +5 | Python | `agentic-vision` |
-| 52 | [**gokayfem/ComfyUI_VLM_nodes**](https://github.com/gokayfem/ComfyUI_VLM_nodes) | ComfyUI nodes for vision-language models: Qwen3-VL, Moondream 3, Florence-2… | ⭐ 595 | +2 | +4 | Python | `multimodal-reasoning` |
-| 53 | [**OSU-NLP-Group/UGround**](https://github.com/OSU-NLP-Group/UGround) | [ICLR'25 Oral] UGround: Universal GUI Visual Grounding for GUI Agents | ⭐ 322 | +2 | +1 | Python | `agentic-vision` |
-| 54 | [**MadeAgents/mobile-use**](https://github.com/MadeAgents/mobile-use) | MobileUse: an open-source mobile GUI agent for Android phone automation… | ⭐ 277 | +1 | +23 | Python | `agentic-vision` |
-| 55 | [**zhaochen0110/Awesome_Think_With_Images**](https://github.com/zhaochen0110/Awesome_Think_With_Images) | Resources and paper list for "Thinking with Images for LVLMs"… | ⭐ 1,524 | +1 | +7 | — | `latent-visual-reasoning` |
-| 56 | [**ZJU-REAL/ClawGUI**](https://github.com/ZJU-REAL/ClawGUI) | Build, Evaluate, and Deploy GUI Agents — online RL training… | ⭐ 1,376 | +1 | +7 | Python | `agentic-vision` |
-| 57 | [**BBBBchan/DeltaStreamer**](https://github.com/BBBBchan/DeltaStreamer) 🆕 | DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding | ⭐ 96 | +1 | +7 | Python | `video-reasoning` |
-| 58 | [**mrpulor-gh/nuphus-mcp**](https://github.com/mrpulor-gh/nuphus-mcp) | Desktop automation MCP server — computer use for any AI agent: control screen… | ⭐ 337 | +1 | +6 | Rust | `agentic-vision` |
-| 59 | [**zai-org/GLM-V**](https://github.com/zai-org/GLM-V) | GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scala… | ⭐ 2,410 | +1 | +5 | Python | `multimodal-reasoning` |
-| 60 | [**yuruotong1/autoMate**](https://github.com/yuruotong1/autoMate) | Like Manus, Computer Use Agent(CUA) and Omniparser… | ⭐ 4,010 | +1 | +4 | Python | `agentic-vision` |
+| 26 | [**xlang-ai/OSWorld**](https://github.com/xlang-ai/OSWorld) | [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in… | ⭐ 3,286 | +7 | +34 | Python | `agentic-vision` |
+| 27 | [**e2b-dev/open-computer-use**](https://github.com/e2b-dev/open-computer-use) | AI computer use powered by open source LLMs and E2B Desktop Sandbox | ⭐ 2,424 | +7 | +23 | Python | `agentic-vision` |
+| 28 | [**heshuting555/Awesome-Visual-Agent**](https://github.com/heshuting555/Awesome-Visual-Agent) 🆕 | Visual Agents in the Era of Self-Evolution: Toward Recursive Self-Improvement | ⭐ 87 | ≈+7 | — | — | `agentic-vision` |
+| 29 | [**xlang-ai/OSWorld-V2**](https://github.com/xlang-ai/OSWorld-V2) | OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks | ⭐ 446 | +6 | +37 | Python | `agentic-vision` |
+| 30 | [**MCG-NJU/VideoJev**](https://github.com/MCG-NJU/VideoJev) 🆕 | VideoJev: System One Model for Video Understanding and Interaction | ⭐ 328 | +6 | +37 | Python | `video-reasoning` |
+| 31 | [**OpenGVLab/InternVL**](https://github.com/OpenGVLab/InternVL) | [CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-… | ⭐ 10,177 | +5 | +4 | Python | `multimodal-reasoning` |
+| 32 | [**ctoldigital/axuse**](https://github.com/ctoldigital/axuse) 🆕 | Accessibility-first browser & computer use for AI agents — one MCP server for… | ⭐ 817 | +4 | +25 | JavaScript | `agentic-vision` |
+| 33 | [**sotayang/Awesome-Streaming-Video-Understanding**](https://github.com/sotayang/Awesome-Streaming-Video-Understanding) | 🔥🔥🔥 [Awesome] Latest Papers, Codes & Datasets on Streaming / Online Video Unde… | ⭐ 508 | +4 | +20 | — | `video-reasoning` |
+| 34 | [**Tongyi-MAI/MAI-UI**](https://github.com/Tongyi-MAI/MAI-UI) | Qwen-UI-Agent: Towards Next-Generation Real-World Centric Foundation GUI Agent | ⭐ 2,440 | +4 | +13 | Jupyter Notebook | `agentic-vision` |
+| 35 | [**om-ai-lab/VLX-VR**](https://github.com/om-ai-lab/VLX-VR) 🆕 | SDK to use VLX-VR: An Agentic-Aware Video Reasoning Model | ⭐ 87 | +4 | — | Jupyter Notebook | `video-reasoning` |
+| 36 | [**OpenMOSS/MOSS-VL**](https://github.com/OpenMOSS/MOSS-VL) | An open-weight 11B model series for long-form and real-time video understandin… | ⭐ 846 | +3 | +30 | C++ | `video-reasoning` |
+| 37 | [**Purewhiter/mobilegym**](https://github.com/Purewhiter/mobilegym) | [EMNLP 2026] MobileGym: A Verifiable and Highly Parallel Simulation Platform f… | ⭐ 880 | +3 | +27 | Python | `agentic-vision` |
+| 38 | [**Core-Mate/OpenGUI**](https://github.com/Core-Mate/OpenGUI) | OpenGUI is an Android GUI agent framework for phone-use AI that can see… | ⭐ 1,823 | +3 | +16 | HTML | `agentic-vision` |
+| 39 | [**bytedance/Lance**](https://github.com/bytedance/Lance) | A 3B-active-parameter native unified multimodal model for image and video unde… | ⭐ 1,375 | +3 | +10 | Python | `video-reasoning` |
+| 40 | [**SeerRay-Lab/Xiaomi-GUI**](https://github.com/SeerRay-Lab/Xiaomi-GUI) | [Technical Report] An End-to-End Multimodal GUI Agent for Real Mobile Environm… | ⭐ 93 | +3 | +3 | Python | `agentic-vision` |
+| 41 | [**Tencent/UI-Mate**](https://github.com/Tencent/UI-Mate) 🆕 | Advancing Foundation GUI Agents with In-Context Demonstrations | ⭐ 141 | +2 | +26 | JavaScript | `agentic-vision` |
+| 42 | [**deepseek-ai/DeepSeek-VL2**](https://github.com/deepseek-ai/DeepSeek-VL2) | DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimoda… | ⭐ 5,421 | +2 | +25 | Python | `multimodal-reasoning` |
+| 43 | [**chekusu/yomado**](https://github.com/chekusu/yomado) 🆕 | Native macOS virtual displays for visual agents… | ⭐ 225 | +2 | +12 | Objective-C | `agentic-vision` |
+| 44 | [**teee000/LiLa-WAM**](https://github.com/teee000/LiLa-WAM) | LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipula… | ⭐ 173 | +2 | +12 | Python | `latent-visual-reasoning` |
+| 45 | [**BBBBchan/DeltaStreamer**](https://github.com/BBBBchan/DeltaStreamer) 🆕 | DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding | ⭐ 97 | +2 | +8 | Python | `video-reasoning` |
+| 46 | [**IPADS-SAI/MobiAgent**](https://github.com/IPADS-SAI/MobiAgent) | The Intelligent GUI Agent for Mobile Phones | ⭐ 1,941 | +2 | +7 | Python | `agentic-vision` |
+| 47 | [**yuruotong1/autoMate**](https://github.com/yuruotong1/autoMate) | Like Manus, Computer Use Agent(CUA) and Omniparser… | ⭐ 4,011 | +2 | +5 | Python | `agentic-vision` |
+| 48 | [**gokayfem/ComfyUI_VLM_nodes**](https://github.com/gokayfem/ComfyUI_VLM_nodes) | ComfyUI nodes for vision-language models: Qwen3-VL, Moondream 3, Florence-2… | ⭐ 595 | +2 | +3 | Python | `multimodal-reasoning` |
+| 49 | [**kwai/MobileForge**](https://github.com/kwai/MobileForge) | [AAAI 2027] MobileForge: Annotation-Free Adaptation for Mobile GUI Agents with… | ⭐ 88 | +2 | +3 | Python | `agentic-vision` |
+| 50 | [**OSU-NLP-Group/UGround**](https://github.com/OSU-NLP-Group/UGround) | [ICLR'25 Oral] UGround: Universal GUI Visual Grounding for GUI Agents | ⭐ 322 | +2 | +1 | Python | `agentic-vision` |
+| 51 | [**MugheesMehdi07/langvio**](https://github.com/MugheesMehdi07/langvio) | A powerful AI library that bridges Large Language Models (LLMs) with video pro… | ⭐ 413 | +2 | -22 | Python | `video-reasoning` |
+| 52 | [**MadeAgents/mobile-use**](https://github.com/MadeAgents/mobile-use) | MobileUse: an open-source mobile GUI agent for Android phone automation… | ⭐ 277 | +1 | +20 | Python | `agentic-vision` |
+| 53 | [**skalesapp/skales**](https://github.com/skalesapp/skales) | Personal AI agent harness for macOS, Windows, Linux, Android & iOS… | ⭐ 2,243 | +1 | +16 | — | `agentic-vision` |
+| 54 | [**showlab/ShowUI**](https://github.com/showlab/ShowUI) | [CVPR 2025] Open-source, End-to-end, Vision-Language-Action model for GUI Agen… | ⭐ 1,935 | +1 | +7 | Python | `agentic-vision` |
+| 55 | [**zhaochen0110/Awesome_Think_With_Images**](https://github.com/zhaochen0110/Awesome_Think_With_Images) | Resources and paper list for "Thinking with Images for LVLMs"… | ⭐ 1,524 | +1 | +6 | — | `latent-visual-reasoning` |
+| 56 | [**TeleAI-UAGI/telemem**](https://github.com/TeleAI-UAGI/telemem) | TeleMem is a high-performance drop-in replacement for Mem0… | ⭐ 497 | +1 | +4 | Python | `video-reasoning` |
+| 57 | [**kwai/MemGUI-Agent**](https://github.com/kwai/MemGUI-Agent) | Official code for "MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent w… | ⭐ 98 | +1 | +4 | Python | `agentic-vision` |
+| 58 | [**Omni-Scientist/OmniScientist**](https://github.com/Omni-Scientist/OmniScientist) 🆕 | An Omni-Modal, Omni-Discipline AI Scientist | ⭐ 176 | +1 | +2 | TypeScript | `multimodal-reasoning` |
+| 59 | [**Tsinghua-MARS-Lab/OMG**](https://github.com/Tsinghua-MARS-Lab/OMG) | Official repository for "OMG: Omni-Modal Motion Generation for Generalist Huma… | ⭐ 126 | +1 | +2 | Python | `multimodal-reasoning` |
+| 60 | [**FeiElysia/Tempo**](https://github.com/FeiElysia/Tempo) | Tempo: Small Vision-Language Models are Smart Compressors for Long Video Under… | ⭐ 90 | +1 | +2 | Python | `video-reasoning` |
 <!-- table:end repos -->
 
 ## 怎么读这张榜

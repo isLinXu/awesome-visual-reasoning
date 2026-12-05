@@ -78,6 +78,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning** | Saman Motamed, Minghao Chen et al. | Many visual question answering (VQA) tasks on video depend on how specific objects move… | [📄 2612.06293](https://arxiv.org/abs/2612.06293) `cs.CV` |
+| 2026-12-03 | **FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval** | Chuiyun Wu, Pengfei Chen et al. | Long-video question answering requires locating sparse visual evidence… | [📄 2612.06169](https://arxiv.org/abs/2612.06169) `cs.CV` |
 | 2026-12-02 | **Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs** | Xavier Thomas, Shraman Pramanick et al. | Shown two videos with the same content but different temporal structure… | [📄 2612.03034](https://arxiv.org/abs/2612.03034) `cs.CV` |
 | 2026-12-01 | **Adaptive Token Allocation for Long Video Understanding** | Joseph Huang, Yuning Huang et al. | Large vision-language models (VLMs) are increasingly applied to long-video question answering… | [📄 2612.00990](https://arxiv.org/abs/2612.00990) `cs.CV` |
 | 2026-12-01 | **A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics** | Junho Kim, Leena Mathur et al. | Understanding social interactions requires connecting fine-grained perception of non-verbal cue… | [📄 2612.01202](https://arxiv.org/abs/2612.01202) `cs.CV` |
@@ -276,8 +278,6 @@
 | 2026-07-15 | **EgoProceVQA: A Novel Egocentric Procedural Understanding Task with Self-Skill-Exploration Agent** | Junlong Li, Junxi Li et al. | Most daily activities are inherently procedural. However... | [📄 2607.13792](https://arxiv.org/abs/2607.13792) `cs.CV` |
 | 2026-07-14 | **Accuracy Without Grounding: Diagnosing Visual Dependency Dissociation in Video LLM Benchmarks** | Jae Joong Lee | Benchmark accuracy in video large language models (LLMs) is often treated as evidence of visual... | [📄 2607.13305](https://arxiv.org/abs/2607.13305) `cs.CV` |
 | 2026-07-13 | **Evidence-Backed Video Question Answering** | Shijie Wang, Honglu Zhou et al. | Current Video Large Language Models (Video LLMs) excel in question answering (QA) but largely o... | [📄 2607.11862](https://arxiv.org/abs/2607.11862) `cs.CV` |
-| 2026-07-13 | **TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding** | Thanh-Nhan Vo, Thanh-Khoi Nguyen et al. | Automated understanding of complex soccer scenarios from video remains a significant challenge... | [📄 2607.10990](https://arxiv.org/abs/2607.10990) `cs.CV` |
-| 2026-07-09 | **OpenCoF: Learning to Reason Through Video Generation** | Xinyan Chen, Ziyu Guo et al. | Reasoning has become a core capability for large models... | [📄 2607.08763](https://arxiv.org/abs/2607.08763) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

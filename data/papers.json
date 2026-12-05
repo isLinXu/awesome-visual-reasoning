@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:21:14Z",
+  "updated": "2026-12-05T09:33:45Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -11738,6 +11738,204 @@
       "score": 6.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-02"
+    },
+    "2612.05190": {
+      "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05190",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05094": {
+      "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05094",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05148": {
+      "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05148",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06293": {
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06293",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06169": {
+      "title": "FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06169",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05855": {
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05855",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05939": {
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05939",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05971": {
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05971",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05163": {
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05163",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06090": {
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06090",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-03"
+    },
+    "2612.04657": {
+      "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04657",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "",
+      "first_seen": "2026-12-02"
+    },
+    "2611.40816": {
+      "title": "ZoomLynx: Learning to Zoom In on What Matters",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40816",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "",
+      "first_seen": "2026-11-30"
+    },
+    "2612.05634": {
+      "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05634",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06007": {
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06007",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05108": {
+      "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05108",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06109": {
+      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06109",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05432": {
+      "title": "AnoPrune: Training-Free Normality-Guided Token Pruning for Industrial Anomaly QA",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05432",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05508": {
+      "title": "StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05508",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
     }
   }
 }

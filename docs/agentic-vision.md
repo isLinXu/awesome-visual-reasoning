@@ -76,6 +76,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence** | Zhifang Zhang, Weitong Chen et al. | Graphical user interface (GUI) agents act directly on users' devices… | [📄 2612.05190](https://arxiv.org/abs/2612.05190) `cs.CV` |
+| 2026-12-03 | **FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding** | Zihang Li, Kean Shi et al. | GUI grounding translates natural-language instructions into precise screen coordinates for visu… | [📄 2612.05094](https://arxiv.org/abs/2612.05094) `cs.CV` |
+| 2026-12-03 | **CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning** | Wei Wang, Lei Jia et al. | Agentic vision-language-action (VLA) systems use external planners and execution memories to su… | [📄 2612.05148](https://arxiv.org/abs/2612.05148) `cs.RO` |
 | 2026-12-02 | **Grounded Policy Learning for Computer Use Agents** | Hyunseo Yang, Byungwoo Jeon et al. | Multi-modal large language models have given rise to computer use agents (CUAs) that perceive s… | [📄 2612.04357](https://arxiv.org/abs/2612.04357) `cs.AI` |
 | 2026-12-02 | **CUAnything: Turning Programmatic Workflows into Computer-Use Environments** | Yuchen Wang, Xiaoying Xing et al. | Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools… | [📄 2612.02927](https://arxiv.org/abs/2612.02927) `cs.AI` |
 | 2026-12-01 | **SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention** | Qianran Ma, Xiao Liang et al. | Graphical user interface (GUI) agents often need precise visual details from screenshots observ… | [📄 2612.02762](https://arxiv.org/abs/2612.02762) `cs.CV` |
@@ -273,9 +276,6 @@
 | 2026-09-01 | **Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications** | Satwik Ram Kodandaram, Monalika Padma Reddy et al. | Computer-use agents are emerging as a paradigm for agentic human-AI interaction... | [📄 2609.00524](https://arxiv.org/abs/2609.00524) `cs.HC` |
 | 2026-08-31 | **Framework and Benchmark for Code-Driven Agentic Testing in Web Development** | Bin Hong, Zhenchao Zhang et al. | End-to-end GUI testing is essential for verifying web applications... | [📄 2609.00081](https://arxiv.org/abs/2609.00081) `cs.SE` |
 | 2026-08-31 | **SIR: Self-improving Red-teaming for Compute Use Agents** | Chen Xiong, Zhiyuan He et al. | Computer-use agents (CUAs) are agents powered by vision-language models (VLMs) that perceive a... | [📄 2608.30207](https://arxiv.org/abs/2608.30207) `cs.CR` |
-| 2026-08-31 | **SoniMet - A tool for sonifying and visualizing the performance of single researchers** | Tim Waterfield, Lutz Bornmann | For centuries, the scientific community has predominantly relied on visual tools to communicate... | [📄 2608.30274](https://arxiv.org/abs/2608.30274) `cs.DL` |
-| 2026-08-29 | **Chat-Edit-3D++: Interactive 3D and 4D Scene Editing via Large Language Models** | Shuangkang Fang, Yufeng Wang et al. | Recent work on image content manipulation based on vision-language pre-training models has been... | [📄 2608.29137](https://arxiv.org/abs/2608.29137) `cs.CV` |
-| 2026-08-28 | **CURA: Certified Runtime Alarms for Computer-Use Agents** | Divake Kumar, Sina Tayebati et al. | Self-report is the cheapest oversight channel a deployer has... | [📄 2608.27808](https://arxiv.org/abs/2608.27808) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

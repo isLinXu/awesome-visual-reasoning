@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-05**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-06**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,15 +9,15 @@
 | :-- | --: |
 | 收录论文（全量库） | 1,085 |
 | 文档内可浏览条目 | 819 |
-| 近 7 天新发布 | 65 |
-| 跟踪仓库 | 130 |
-| 跟踪仓库总 star | 363,943 |
+| 近 7 天新发布 | 60 |
+| 跟踪仓库 | 132 |
+| 跟踪仓库总 star | 364,557 |
 
 ## 🧠 Latent Visual Reasoning · 近 7 天新发布 1 篇
 
 - [LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning](https://arxiv.org/abs/2611.39353) · `2026-11-29` · score 7.5
 
-## 🤖 Agentic Vision · 近 7 天新发布 18 篇
+## 🤖 Agentic Vision · 近 7 天新发布 16 篇
 
 - [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://arxiv.org/abs/2612.05190) · `2026-12-03` · score 9.0
 - [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://arxiv.org/abs/2612.05094) · `2026-12-03` · score 6.5
@@ -31,9 +31,9 @@
 - [Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory](https://arxiv.org/abs/2611.41444) · `2026-11-30` · score 8.5
 - [ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2611.41535) · `2026-11-30` · score 7.0
 - [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://arxiv.org/abs/2611.41659) · `2026-11-30` · score 7.0
-- …… 另有 6 篇，见 [docs/agentic-vision.md](agentic-vision.md)
+- …… 另有 4 篇，见 [docs/agentic-vision.md](agentic-vision.md)
 
-## 🎬 Video Reasoning · 近 7 天新发布 16 篇
+## 🎬 Video Reasoning · 近 7 天新发布 13 篇
 
 - [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293) · `2026-12-03` · score 7.5
 - [FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval](https://arxiv.org/abs/2612.06169) · `2026-12-03` · score 7.5
@@ -47,7 +47,7 @@
 - [AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing](https://arxiv.org/abs/2611.41298) · `2026-11-30` · score 5.5
 - [EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?](https://arxiv.org/abs/2611.40737) · `2026-11-30` · score 5.0
 - [BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning](https://arxiv.org/abs/2611.39242) · `2026-11-29` · score 7.5
-- …… 另有 4 篇，见 [docs/video-reasoning.md](video-reasoning.md)
+- …… 另有 1 篇，见 [docs/video-reasoning.md](video-reasoning.md)
 
 ## 🌐 Multimodal Reasoning · 近 7 天新发布 17 篇
 
@@ -85,13 +85,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**trycua/cua**](https://github.com/trycua/cua) | 34,266 | +1,085 | +2,493 | agentic-vision |
-| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 28,140 | +976 | +12,299 | agentic-vision |
-| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,590 | +236 | +339 | agentic-vision |
-| [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) | 852 | +164 | — | agentic-vision |
-| [**scofield7419/Video-of-Thought**](https://github.com/scofield7419/Video-of-Thought) | 1,178 | +144 | — | video-reasoning |
-| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,522 | +135 | +1,044 | agentic-vision |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,127 | +127 | +578 | multimodal-reasoning |
-| [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) | 302 | +77 | — | multimodal-reasoning, video-reasoning |
-| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,115 | +42 | +236 | agentic-vision |
-| [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | 2,212 | +41 | +210 | video-reasoning |
+| [**trycua/cua**](https://github.com/trycua/cua) | 34,440 | +1,208 | +2,594 | agentic-vision |
+| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 28,249 | +962 | +10,824 | agentic-vision |
+| [**dayuwang401/SCR-VL**](https://github.com/dayuwang401/SCR-VL) | 390 | +273 | — | video-reasoning |
+| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,603 | +201 | +480 | agentic-vision |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,158 | +145 | +586 | multimodal-reasoning |
+| [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) | 860 | +131 | — | agentic-vision |
+| [**reacher-z/Awesome-CUA**](https://github.com/reacher-z/Awesome-CUA) | 1,533 | +120 | +1,027 | agentic-vision |
+| [**scofield7419/Video-of-Thought**](https://github.com/scofield7419/Video-of-Thought) | 1,178 | +116 | — | video-reasoning |
+| [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) | 305 | +69 | — | multimodal-reasoning, video-reasoning |
+| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,121 | +45 | +231 | agentic-vision |

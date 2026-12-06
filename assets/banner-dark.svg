@@ -9,9 +9,9 @@
 <rect x="960.0" y="0" width="240.0" height="5" fill="#10B981"/>
 <text x="48" y="62" font-size="25" font-weight="700" fill="#E6EDF3" letter-spacing="-0.4">Visual Reasoning · Literature Observatory</text>
 <text x="49" y="88" font-size="13" fill="#8B949E">Daily arXiv, HuggingFace &amp; GitHub ingestion · Tiered scoring · Automated curation</text>
-<text x="1152" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">364k</text>
+<text x="1152" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">365k</text>
 <text x="1152" y="84" font-size="11" text-anchor="end" fill="#8B949E">Total Stars</text>
-<text x="1040" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">130</text>
+<text x="1040" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">132</text>
 <text x="1040" y="84" font-size="11" text-anchor="end" fill="#8B949E">Repositories</text>
 <text x="928" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">1,085</text>
 <text x="928" y="84" font-size="11" text-anchor="end" fill="#8B949E">Papers</text>

@@ -44,7 +44,7 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,085<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+65<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->130<!--/STATS:repos-->** 个 | **<!--STATS:stars-->363,943<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-05<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,085<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+60<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->132<!--/STATS:repos-->** 个 | **<!--STATS:stars-->364,557<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-06<!--/STATS:updated-->` |
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条主干研究分支与一条横切**视觉推理效率**维度，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统。

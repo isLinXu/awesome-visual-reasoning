@@ -42,7 +42,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,085<!--/STATS:papers-->** | **<!--STATS:papers_new-->+65<!--/STATS:papers_new-->** | **<!--STATS:repos-->130<!--/STATS:repos-->** | **<!--STATS:stars-->363,943<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-05<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,085<!--/STATS:papers-->** | **<!--STATS:papers_new-->+60<!--/STATS:papers_new-->** | **<!--STATS:repos-->132<!--/STATS:repos-->** | **<!--STATS:stars-->364,557<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-06<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning over visual evidence**. Organized around four primary paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub.

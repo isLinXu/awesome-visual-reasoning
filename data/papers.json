@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:13:22Z",
+  "updated": "2026-12-07T10:16:00Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -11934,6 +11934,127 @@
         "efficient-visual-reasoning"
       ],
       "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.07530": {
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07530",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-04"
+    },
+    "2612.07418": {
+      "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07418",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.07780": {
+      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07780",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06392": {
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06392",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06609": {
+      "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06609",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.07173": {
+      "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07173",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06623": {
+      "title": "FAR-1: a robotics-native omni-model",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06623",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06439": {
+      "title": "Flux Learns to Write",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06439",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06846": {
+      "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06846",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.07812": {
+      "title": "Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07812",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06518": {
+      "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06518",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-03"
     }

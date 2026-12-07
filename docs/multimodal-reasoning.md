@@ -74,6 +74,9 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-04 | **Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space** | Tianrun Xu, Qixun Wang et al. | Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning… | [📄 2612.07173](https://arxiv.org/abs/2612.07173) `cs.CV` |
+| 2026-12-03 | **FAR-1: a robotics-native omni-model** | FAR Technical Staff | FAR-1, a state-of-the-art foundation model for robotics and physical intelligence… | [📄 2612.06623](https://arxiv.org/abs/2612.06623) `cs.CV` |
+| 2026-12-03 | **Flux Learns to Write** | Onkar Susladkar, Tushar Prakash et al. | Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens… | [📄 2612.06439](https://arxiv.org/abs/2612.06439) `cs.CV` |
 | 2026-12-03 | **PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs** | Abduljalil Radman, Iram Fatima Aulakh et al. | Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) id… | [📄 2612.05855](https://arxiv.org/abs/2612.05855) `cs.CV` |
 | 2026-12-03 | **ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning** | Ziwei Yan, Yunkai Dang et al. | Cognitive science shows that human visual memory binds observations to their sources for reliab… | [📄 2612.05939](https://arxiv.org/abs/2612.05939) `cs.AI` |
 | 2026-12-03 | **Next-WAM: Any-to-any World Action Model for Robotic Manipulation** | Dongming Wu, Xilin He et al. | Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipula… | [📄 2612.05971](https://arxiv.org/abs/2612.05971) `cs.RO` |
@@ -271,9 +274,6 @@ SFT（图文指令）
 | 2026-09-14 | **Omni-Streaming Thinking** | Enjun Du, Siyi Liu et al. | Streaming omni-modal models must decide what and when to answer from the video chunks and synch... | [📄 2609.15128](https://arxiv.org/abs/2609.15128) `cs.LG` |
 | 2026-09-12 | **GraMRAG: Orchestrating Multi-Agent Multi-Step Reasoning via Graph Memory with Reinforcement Learning** | Zhongyu Wang | Although existing multi-agent Retrieval-Augmented Generation (RAG) systems have demonstrated pr... | [📄 2609.14066](https://arxiv.org/abs/2609.14066) `cs.CL` |
 | 2026-09-12 | **UniCAR-RL: Seeing Better before Thinking Deeper in Visual Mathematics** | Yuzhe Li, Hao Yan et al. | Multimodal Large Language Models (MLLMs) often struggle with complex mathematical visual reason... | [📄 2609.13849](https://arxiv.org/abs/2609.13849) `cs.AI` |
-| 2026-09-11 | **TimeThink: Eliciting Compositional Reasoning in Timeseries Large Language Models** | Sudarshan Regmi, Arvind Pillai et al. | Timeseries multimodal large language models (TS-MLLMs) have recently begun leveraging the reaso... | [📄 2609.13457](https://arxiv.org/abs/2609.13457) `cs.AI` |
-| 2026-09-11 | **Beyond Generation and Accuracy: Diagnosing and Enhancing Visual Chain-of-Thought for Geometry Problem Solving** | Zhitong Dong, Jicai Pan et al. | While multimodal reasoning has advanced rapidly, solving complex geometry problems critically h... | [📄 2609.12606](https://arxiv.org/abs/2609.12606) `cs.AI` |
-| 2026-09-10 | **MMGait: Benchmarking and Unifying Gait Recognition across Heterogeneous Modalities** | Saihui Hou, Chenye Wang et al. | Gait recognition is commonly studied using RGB videos or their derived silhouettes and poses... | [📄 2609.11601](https://arxiv.org/abs/2609.11601) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

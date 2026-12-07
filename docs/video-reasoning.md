@@ -78,6 +78,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **VideoPkg: Bringing Code-as-Action to Small Video Agents** | Chengqi Duan, Zhekai Chen et al. | Code-as-Action enables video agents to gather evidence and perform computations through executa… | [📄 2612.06392](https://arxiv.org/abs/2612.06392) `cs.CV` [💻](https://github.com/HKU-MMLab/VideoPkg) |
+| 2026-12-03 | **SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos** | Tajamul Ashraf, Tomas A. Cort et al. | Surgeons improve by reviewing recorded operations… | [📄 2612.06609](https://arxiv.org/abs/2612.06609) `cs.CV` |
 | 2026-12-03 | **Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning** | Saman Motamed, Minghao Chen et al. | Many visual question answering (VQA) tasks on video depend on how specific objects move… | [📄 2612.06293](https://arxiv.org/abs/2612.06293) `cs.CV` |
 | 2026-12-03 | **FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval** | Chuiyun Wu, Pengfei Chen et al. | Long-video question answering requires locating sparse visual evidence… | [📄 2612.06169](https://arxiv.org/abs/2612.06169) `cs.CV` |
 | 2026-12-02 | **Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs** | Xavier Thomas, Shraman Pramanick et al. | Shown two videos with the same content but different temporal structure… | [📄 2612.03034](https://arxiv.org/abs/2612.03034) `cs.CV` |
@@ -276,8 +278,6 @@
 | 2026-07-17 | **Knowing the Self, Understanding the World: A Dual-Cognition Benchmark for UAV Spatio-temporal Reasoning with MLLMs** | Like Liu, Zhengzheng Xu et al. | Multimodal large language models have achieved strong performance across diverse vision-languag... | [📄 2607.16193](https://arxiv.org/abs/2607.16193) `cs.CV` |
 | 2026-07-15 | **GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs** | Taorui Wang, Wei Xia et al. | Micro-gesture recognition demands the detection of fleeting... | [📄 2607.16322](https://arxiv.org/abs/2607.16322) `cs.CV` |
 | 2026-07-15 | **EgoProceVQA: A Novel Egocentric Procedural Understanding Task with Self-Skill-Exploration Agent** | Junlong Li, Junxi Li et al. | Most daily activities are inherently procedural. However... | [📄 2607.13792](https://arxiv.org/abs/2607.13792) `cs.CV` |
-| 2026-07-14 | **Accuracy Without Grounding: Diagnosing Visual Dependency Dissociation in Video LLM Benchmarks** | Jae Joong Lee | Benchmark accuracy in video large language models (LLMs) is often treated as evidence of visual... | [📄 2607.13305](https://arxiv.org/abs/2607.13305) `cs.CV` |
-| 2026-07-13 | **Evidence-Backed Video Question Answering** | Shijie Wang, Honglu Zhou et al. | Current Video Large Language Models (Video LLMs) excel in question answering (QA) but largely o... | [📄 2607.11862](https://arxiv.org/abs/2607.11862) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

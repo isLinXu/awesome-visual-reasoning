@@ -86,11 +86,11 @@
 <rect x="1007.0" y="150.0" width="46.0" height="14.0" fill="#10B981"/>
 <text x="1030.0" y="142.0" font-size="11" text-anchor="middle" fill="#64748B">75</text>
 <text x="1030.0" y="296" font-size="11" text-anchor="middle" fill="#64748B">11/23</text>
-<rect x="1099.0" y="250.0" width="46.0" height="24.0" fill="#3B82F6"/>
-<rect x="1099.0" y="231.7" width="46.0" height="17.3" fill="#F59E0B"/>
-<rect x="1099.0" y="206.7" width="46.0" height="24.0" fill="#06B6D4"/>
-<rect x="1099.0" y="188.3" width="46.0" height="17.3" fill="#10B981"/>
-<text x="1122.0" y="180.3" font-size="11" text-anchor="middle" fill="#64748B">52</text>
+<rect x="1099.0" y="245.0" width="46.0" height="29.0" fill="#3B82F6"/>
+<rect x="1099.0" y="223.3" width="46.0" height="20.7" fill="#F59E0B"/>
+<rect x="1099.0" y="193.3" width="46.0" height="29.0" fill="#06B6D4"/>
+<rect x="1099.0" y="170.0" width="46.0" height="22.3" fill="#10B981"/>
+<text x="1122.0" y="162.0" font-size="11" text-anchor="middle" fill="#64748B">63</text>
 <text x="1122.0" y="296" font-size="11" text-anchor="middle" fill="#64748B">11/30</text>
 <line x1="64" y1="274" x2="1168" y2="274" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="972.7" y="28" width="9" height="9" rx="2" fill="#10B981"/>

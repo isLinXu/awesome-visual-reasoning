@@ -69,6 +69,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-04 | **SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding** | Yunfeng Fan, Zien Wang et al. | Multimodal large language models (MLLMs) are increasingly employed for 3D spatial understanding… | [📄 2612.06846](https://arxiv.org/abs/2612.06846) `cs.CV` |
+| 2026-12-04 | **Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies** | Xuefeng Jiang, Zibin Geng et al. | Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D ge… | [📄 2612.07812](https://arxiv.org/abs/2612.07812) `cs.CV` |
+| 2026-12-03 | **Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models** | Jintao Cheng, Haozhe Wang et al. | Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence b… | [📄 2612.06518](https://arxiv.org/abs/2612.06518) `cs.CV` |
 | 2026-12-03 | **DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs** | Qianlong Yang, Xiaozhen Qiao et al. | Autonomous-driving MLLMs take long videos from multiple high-resolution cameras as visual input… | [📄 2612.05634](https://arxiv.org/abs/2612.05634) `cs.CV` |
 | 2026-12-03 | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models** | Lin Sha, Qinghai Miao et al. | High-resolution images and multi-view, multi-frame observations impose substantial inference co… | [📄 2612.06007](https://arxiv.org/abs/2612.06007) `cs.CV` |
 | 2026-12-03 | **JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models** | Zhengxin Li, Chongzhen Tian et al. | Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before… | [📄 2612.05108](https://arxiv.org/abs/2612.05108) `cs.CV` |

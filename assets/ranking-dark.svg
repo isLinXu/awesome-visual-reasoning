@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#E6EDF3">trycua/cua</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+1,208</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+1,470</text>
 <text x="24" y="109" font-size="12" fill="#E6EDF3">vercel-labs/agent-desktop</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="98" width="641.9" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+962</text>
+<rect x="264" y="98" width="486.9" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+888</text>
 <text x="24" y="139" font-size="12" fill="#E6EDF3">dayuwang401/SCR-VL</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="128" width="182.2" height="16" rx="5" fill="#F59E0B"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+273</text>
+<rect x="264" y="128" width="154.6" height="16" rx="5" fill="#F59E0B"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+282</text>
 <text x="24" y="169" font-size="12" fill="#E6EDF3">ComputerUseAgent/AutoCua</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="158" width="134.1" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+201</text>
-<text x="24" y="199" font-size="12" fill="#E6EDF3">netease-youdao/LobsterAI</text>
+<rect x="264" y="158" width="98.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+180</text>
+<text x="24" y="199" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="188" width="98.1" height="16" rx="5" fill="#3B82F6"/>
+<rect x="264" y="188" width="80.6" height="16" rx="5" fill="#06B6D4"/>
 <text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+147</text>
-<text x="24" y="229" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
+<text x="24" y="229" font-size="12" fill="#E6EDF3">netease-youdao/LobsterAI</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="218" width="96.7" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+145</text>
-<text x="24" y="259" font-size="12" fill="#E6EDF3">w01fb0ss/PiBot</text>
+<rect x="264" y="218" width="80.6" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+147</text>
+<text x="24" y="259" font-size="12" fill="#E6EDF3">MassLab-SII/Harness2</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="248" width="87.4" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+131</text>
-<text x="24" y="289" font-size="12" fill="#E6EDF3">reacher-z/Awesome-CUA</text>
+<rect x="264" y="248" width="66.9" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+122</text>
+<text x="24" y="289" font-size="12" fill="#E6EDF3">w01fb0ss/PiBot</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="278" width="80.1" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+120</text>
-<text x="24" y="319" font-size="12" fill="#E6EDF3">scofield7419/Video-of-Thought</text>
+<rect x="264" y="278" width="59.8" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+109</text>
+<text x="24" y="319" font-size="12" fill="#E6EDF3">reacher-z/Awesome-CUA</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="308" width="77.4" height="16" rx="5" fill="#F59E0B"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+116</text>
-<text x="24" y="349" font-size="12" fill="#E6EDF3">MassLab-SII/Harness2</text>
+<rect x="264" y="308" width="57.6" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+105</text>
+<text x="24" y="349" font-size="12" fill="#E6EDF3">scofield7419/Video-of-Thought</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="338" width="72.1" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+108</text>
+<rect x="264" y="338" width="40.0" height="16" rx="5" fill="#F59E0B"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+73</text>
 <text x="24" y="379" font-size="12" fill="#E6EDF3">Tencent/WeMM-Video</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="368" width="46.0" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+69</text>
+<rect x="264" y="368" width="28.0" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+51</text>
 <text x="24" y="409" font-size="12" fill="#E6EDF3">simular-ai/Agent-S</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="398" width="30.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+45</text>
+<rect x="264" y="398" width="24.1" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+44</text>
 </g>
 </svg>

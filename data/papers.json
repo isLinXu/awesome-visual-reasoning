@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:16:00Z",
+  "updated": "2026-12-08T12:09:24Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -9815,13 +9815,13 @@
       "first_seen": "2026-11-17"
     },
     "2611.23153": {
-      "title": "VIVID: Beyond Static Multi-Image Reasoning with Localized Visual Differences and Textual Entity Dynamics in Video MLLMs",
+      "title": "VIVID: Beyond Static Multi Image Reasoning with Localized Visual Differences and Textual Entity Dynamics in Video MLLMs",
       "published": "2026-11-17",
       "url": "https://arxiv.org/abs/2611.23153",
       "categories": [
         "video-reasoning"
       ],
-      "score": 4.5,
+      "score": 5.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-17"
     },
@@ -12057,6 +12057,314 @@
       "score": 4.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-03"
+    },
+    "2612.11116": {
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11116",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10223": {
+      "title": "EvoSight: Learning from Self-Verification for Evolving Visual Agents",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10223",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10424": {
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10424",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.08556": {
+      "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08556",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-05"
+    },
+    "2612.08956": {
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08956",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-05"
+    },
+    "2612.08953": {
+      "title": "EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08953",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.08887": {
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08887",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-05"
+    },
+    "2612.08138": {
+      "title": "Why Looking Again Works: A Causal Audit of Training-Free Visual Tool Use",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.08138",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.11552": {
+      "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11552",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.11598": {
+      "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11598",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.11463": {
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11463",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09789": {
+      "title": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09789",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-06"
+    },
+    "2612.10965": {
+      "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10965",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10851": {
+      "title": "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10851",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.11071": {
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11071",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09747": {
+      "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09747",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.IR",
+      "first_seen": "2026-12-06"
+    },
+    "2612.09231": {
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09231",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.09090": {
+      "title": "Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09090",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.10826": {
+      "title": "PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10826",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10406": {
+      "title": "Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10406",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10361": {
+      "title": "How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10361",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10261": {
+      "title": "Every Token Counts: Mass-Preserving Visual Token Compression for Video LLMs",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10261",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10504": {
+      "title": "Revealing Object Localization Mechanisms via Implicit Coordinates and Scale in LVLMs",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10504",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09590": {
+      "title": "UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09590",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-06"
+    },
+    "2612.08889": {
+      "title": "Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08889",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.08148": {
+      "title": "SCOPE: Support-Conditioned Planning for Efficient Image Editing",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.08148",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.08141": {
+      "title": "Deleting a Word's Visual Tokens Does Not Delete the Word: Vision Encoders Copy It into Reader Tokens",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.08141",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.08134": {
+      "title": "Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.08134",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
     }
   }
 }

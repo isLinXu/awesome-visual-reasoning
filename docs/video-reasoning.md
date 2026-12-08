@@ -78,6 +78,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-07 | **TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs** | Keanu Nichols, Dahye Kim et al. | How temporal information is represented and flows through Video-MLLMs to explain their poor fin… | [📄 2612.11552](https://arxiv.org/abs/2612.11552) `cs.CV` |
+| 2026-12-07 | **EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos** | Davide Berasi, Luca Zanella et al. | Video question answering typically assumes that every question can be answered… | [📄 2612.11598](https://arxiv.org/abs/2612.11598) `cs.CV` |
+| 2026-12-07 | **CausalViT: A Native Causal Vision Encoder at Million-Token Scale** | Muxi Diao, Lele Yang et al. | CausalViT, a native causal vision encoder that scales to millions of visual tokens under consta… | [📄 2612.11463](https://arxiv.org/abs/2612.11463) `cs.CV` |
+| 2026-12-06 | **From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs** | Meng Luo, Zikang Zhou et al. | Reasoning across multiple long-form videos requires models to find sparse evidence within each… | [📄 2612.09789](https://arxiv.org/abs/2612.09789) `cs.CV` |
 | 2026-12-03 | **VideoPkg: Bringing Code-as-Action to Small Video Agents** | Chengqi Duan, Zhekai Chen et al. | Code-as-Action enables video agents to gather evidence and perform computations through executa… | [📄 2612.06392](https://arxiv.org/abs/2612.06392) `cs.CV` [💻](https://github.com/HKU-MMLab/VideoPkg) |
 | 2026-12-03 | **SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos** | Tajamul Ashraf, Tomas A. Cort et al. | Surgeons improve by reviewing recorded operations… | [📄 2612.06609](https://arxiv.org/abs/2612.06609) `cs.CV` |
 | 2026-12-03 | **Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning** | Saman Motamed, Minghao Chen et al. | Many visual question answering (VQA) tasks on video depend on how specific objects move… | [📄 2612.06293](https://arxiv.org/abs/2612.06293) `cs.CV` |
@@ -274,10 +278,6 @@
 | 2026-07-21 | **ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning** | Santiram Tiwari, Nishant Sinha et al. | Long-video question answering requires a model to preserve visual evidence over time without re... | [📄 2607.19547](https://arxiv.org/abs/2607.19547) `cs.CV` |
 | 2026-07-21 | **OmniReasoner: Thinking with Long Audio-Video via Native Tool Use** | Yu Chen, Caorui Li et al. | Long audio-video reasoning is difficult for omnimodal LLMs because the decisive evidence is oft... | [📄 2607.19339](https://arxiv.org/abs/2607.19339) `cs.CV` |
 | 2026-07-20 | **ConsiSpace: Learning Geometric Consistency Matters for Video Spatial Reasoning** | Ting Huang, Zhenyu Zhang et al. | Video spatial reasoning is essential for navigation-oriented perception and long-video question... | [📄 2607.17599](https://arxiv.org/abs/2607.17599) `cs.CV` |
-| 2026-07-17 | **Modularized Dynamic-Granularity Video LLM for Multi-Event Long Video Understanding** | Wei Feng, Xin Wang et al. | Video Large Language Models (Video LLMs) have made significant advancements in various video un... | [📄 2607.15778](https://arxiv.org/abs/2607.15778) `cs.CV` |
-| 2026-07-17 | **Knowing the Self, Understanding the World: A Dual-Cognition Benchmark for UAV Spatio-temporal Reasoning with MLLMs** | Like Liu, Zhengzheng Xu et al. | Multimodal large language models have achieved strong performance across diverse vision-languag... | [📄 2607.16193](https://arxiv.org/abs/2607.16193) `cs.CV` |
-| 2026-07-15 | **GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs** | Taorui Wang, Wei Xia et al. | Micro-gesture recognition demands the detection of fleeting... | [📄 2607.16322](https://arxiv.org/abs/2607.16322) `cs.CV` |
-| 2026-07-15 | **EgoProceVQA: A Novel Egocentric Procedural Understanding Task with Self-Skill-Exploration Agent** | Junlong Li, Junxi Li et al. | Most daily activities are inherently procedural. However... | [📄 2607.13792](https://arxiv.org/abs/2607.13792) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

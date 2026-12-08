@@ -74,6 +74,12 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-07 | **Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs** | Weiyang Huang, Xuefeng Bai et al. | Reasoning difficulty varies across tasks and evolves during problem solving… | [📄 2612.10965](https://arxiv.org/abs/2612.10965) `cs.CL` |
+| 2026-12-07 | **AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities** | Guangyuan Li, Hongze Song et al. | Clinical data are rarely complete across modalities… | [📄 2612.10851](https://arxiv.org/abs/2612.10851) `cs.CV` |
+| 2026-12-07 | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction** | Xiaofeng Mao, Peijia Lin et al. | Long-form audiovisual video production requires both narrative planning and fine-grained visual… | [📄 2612.11071](https://arxiv.org/abs/2612.11071) 🤗 |
+| 2026-12-06 | **Omni2Vec: From Omni-Modal Language Models to Unified Embeddings** | Xuan Lu, Haohang Huang et al. | Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportuniti… | [📄 2612.09747](https://arxiv.org/abs/2612.09747) `cs.IR` |
+| 2026-12-05 | **OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling** | Jason Toskov, Oriol Barbany et al. | The physical world is spatially three-dimensional… | [📄 2612.09231](https://arxiv.org/abs/2612.09231) `cs.CV` |
+| 2026-12-05 | **Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation** | Tengjun Huang, Yijie Xu et al. | Multimodal reasoning data often contains information unavailable at test time… | [📄 2612.09090](https://arxiv.org/abs/2612.09090) `cs.CV` |
 | 2026-12-04 | **Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space** | Tianrun Xu, Qixun Wang et al. | Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning… | [📄 2612.07173](https://arxiv.org/abs/2612.07173) `cs.CV` |
 | 2026-12-03 | **FAR-1: a robotics-native omni-model** | FAR Technical Staff | FAR-1, a state-of-the-art foundation model for robotics and physical intelligence… | [📄 2612.06623](https://arxiv.org/abs/2612.06623) `cs.CV` |
 | 2026-12-03 | **Flux Learns to Write** | Onkar Susladkar, Tushar Prakash et al. | Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens… | [📄 2612.06439](https://arxiv.org/abs/2612.06439) `cs.CV` |
@@ -268,12 +274,6 @@ SFT（图文指令）
 | 2026-09-17 | **Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning** | Haoqiang Kang, Yizhe Zhang et al. | Multimodal models increasingly think with different modalities such as images... | [📄 2609.19878](https://arxiv.org/abs/2609.19878) `cs.LG` |
 | 2026-09-16 | **Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning** | Xinxin Song, Siyuan Li et al. | Reinforcement learning with verifiable rewards (RLVR) has significantly improved the reasoning... | [📄 2609.18057](https://arxiv.org/abs/2609.18057) `cs.AI` |
 | 2026-09-16 | **Can MiniMax-H3 Reason About the Physical World? An Evaluation of Omni-Modal Generative Model** | Haoyu Zhao, Zihao Zhao et al. | Recent Omni-Modal Generative Models (Omni-Models) have advanced content generation toward unifi... | [📄 2609.18323](https://arxiv.org/abs/2609.18323) `cs.CV` |
-| 2026-09-15 | **RoleBreak: Benchmarking Long-Horizon Role-Playing Robustness in Spoken Dialogue** | Yuqi Wang, Fengyuan Liu et al. | Speech-to-speech dialogue models increasingly support persona control... | [📄 2609.16614](https://arxiv.org/abs/2609.16614) `cs.CL` |
-| 2026-09-14 | **Circuit-MLLM: Topological Logic-Guided Latent-Space Visual Reasoning for Circuit Schematic Understanding** | Jinyuan Deng, Yuqi Jiang et al. | Through pre-training on extensive text and image datasets... | [📄 2609.15668](https://arxiv.org/abs/2609.15668) `cs.CV` |
-| 2026-09-14 | **PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions** | Nimol Thuon, Jun Du et al. | Historical manuscripts remain largely absent from modern vision-language benchmarks... | [📄 2609.31651](https://arxiv.org/abs/2609.31651) `cs.CV` |
-| 2026-09-14 | **Omni-Streaming Thinking** | Enjun Du, Siyi Liu et al. | Streaming omni-modal models must decide what and when to answer from the video chunks and synch... | [📄 2609.15128](https://arxiv.org/abs/2609.15128) `cs.LG` |
-| 2026-09-12 | **GraMRAG: Orchestrating Multi-Agent Multi-Step Reasoning via Graph Memory with Reinforcement Learning** | Zhongyu Wang | Although existing multi-agent Retrieval-Augmented Generation (RAG) systems have demonstrated pr... | [📄 2609.14066](https://arxiv.org/abs/2609.14066) `cs.CL` |
-| 2026-09-12 | **UniCAR-RL: Seeing Better before Thinking Deeper in Visual Mathematics** | Yuzhe Li, Hao Yan et al. | Multimodal Large Language Models (MLLMs) often struggle with complex mathematical visual reason... | [📄 2609.13849](https://arxiv.org/abs/2609.13849) `cs.AI` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

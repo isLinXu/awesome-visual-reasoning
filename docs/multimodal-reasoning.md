@@ -74,6 +74,9 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-08 | **Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference** | Na Yan, Yansha Deng et al. | Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices t… | [📄 2612.12334](https://arxiv.org/abs/2612.12334) `cs.AI` |
+| 2026-12-07 | **Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning** | Yuji Wang, Jilin Yu et al. | Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReA… | [📄 2612.11154](https://arxiv.org/abs/2612.11154) [💻](https://github.com/VoyageWang/SAGE) 🤗 |
+| 2026-11-22 | **Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models** | Song Jin, Jinmin Li et al. | Visually grounded reasoning writes the coordinates of the image regions it refers to into the r… | [📄 2612.11792](https://arxiv.org/abs/2612.11792) [💻](https://github.com/jinsong8/RVGR) 🤗 |
 | 2026-12-07 | **Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs** | Weiyang Huang, Xuefeng Bai et al. | Reasoning difficulty varies across tasks and evolves during problem solving… | [📄 2612.10965](https://arxiv.org/abs/2612.10965) `cs.CL` |
 | 2026-12-07 | **AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities** | Guangyuan Li, Hongze Song et al. | Clinical data are rarely complete across modalities… | [📄 2612.10851](https://arxiv.org/abs/2612.10851) `cs.CV` |
 | 2026-12-07 | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction** | Xiaofeng Mao, Peijia Lin et al. | Long-form audiovisual video production requires both narrative planning and fine-grained visual… | [📄 2612.11071](https://arxiv.org/abs/2612.11071) 🤗 |
@@ -271,9 +274,6 @@ SFT（图文指令）
 | 2026-09-20 | **OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents** | Ruixun Liu, Yuxuan Wang et al. | Humans can effortlessly localize the direction of a sound source and integrate it with visual c... | [📄 2609.23407](https://arxiv.org/abs/2609.23407) `cs.SD` |
 | 2026-09-20 | **Listen Then Reason: Perception-Grounded Test-Time Reinforcement Learning for Large Audio-Language Models** | Jiaheng Dong, Xiaofeng Yu et al. | Large audio-language models (LALMs) are increasingly used for a broader range of audio reasonin... | [📄 2609.23589](https://arxiv.org/abs/2609.23589) `cs.SD` |
 | 2026-09-18 | **DRT: Dense Reasoning Trace for Efficient and Grounded Multimodal Reasoning** | Wan Xu, Yuanfan Guo et al. | Despite the remarkable progress in Multimodal Large Language Models (MLLMs)... | [📄 2609.21675](https://arxiv.org/abs/2609.21675) `cs.CV` |
-| 2026-09-17 | **Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning** | Haoqiang Kang, Yizhe Zhang et al. | Multimodal models increasingly think with different modalities such as images... | [📄 2609.19878](https://arxiv.org/abs/2609.19878) `cs.LG` |
-| 2026-09-16 | **Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning** | Xinxin Song, Siyuan Li et al. | Reinforcement learning with verifiable rewards (RLVR) has significantly improved the reasoning... | [📄 2609.18057](https://arxiv.org/abs/2609.18057) `cs.AI` |
-| 2026-09-16 | **Can MiniMax-H3 Reason About the Physical World? An Evaluation of Omni-Modal Generative Model** | Haoyu Zhao, Zihao Zhao et al. | Recent Omni-Modal Generative Models (Omni-Models) have advanced content generation toward unifi... | [📄 2609.18323](https://arxiv.org/abs/2609.18323) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

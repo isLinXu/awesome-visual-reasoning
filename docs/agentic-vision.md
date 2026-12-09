@@ -76,6 +76,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-08 | **TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images** | Xiaoyu Liu, Yongdong Luo et al. | Multimodal large language models are evolving from passive visual perceivers into active visual… | [📄 2612.13699](https://arxiv.org/abs/2612.13699) `cs.CV` |
+| 2026-12-07 | **When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents** | Kejing Xia, Zhenbang Du et al. | Computer-use agents (CUAs) often execute one GUI operation per model call… | [📄 2612.12163](https://arxiv.org/abs/2612.12163) `cs.AI` |
 | 2026-12-07 | **ClickWise: From Target Presence to Actionability in GUI Grounding** | Yoonsik Park, Doohyuk Jang et al. | GUI agents complete tasks by grounding each instruction to a click… | [📄 2612.11116](https://arxiv.org/abs/2612.11116) `cs.CV` |
 | 2026-12-07 | **EvoSight: Learning from Self-Verification for Evolving Visual Agents** | Changsong Wen, Kele Shao et al. | Visual agents use tools to inspect images and perform numerical computations… | [📄 2612.10223](https://arxiv.org/abs/2612.10223) `cs.CV` |
 | 2026-12-07 | **ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration** | Keda Tao, Yuxuan Wang et al. | Long-form video understanding requires localizing and integrating sparse evidence within a cons… | [📄 2612.10424](https://arxiv.org/abs/2612.10424) `cs.CV` [💻](https://github.com/KD-TAO/ParaOmniAgent) |
@@ -274,8 +276,6 @@
 | 2026-09-09 | **TRACE: Trajectory-robust Admission with Evidence Ordering for Efficient GUI Agents** | Yuhao Wang, Mu Qiao et al. | GUI agents accumulate high-resolution screenshots as the trajectory unfolds... | [📄 2609.10297](https://arxiv.org/abs/2609.10297) `cs.CV` |
 | 2026-09-09 | **LLaDA-UI: Bringing Block-wise Diffusion to Vision-Language GUI Agents** | Zhangxuan Gu, Haoxing Chen et al. | Diffusion large language models (dLLMs) achieve high decoding efficiency through block-parallel... | [📄 2609.13287](https://arxiv.org/abs/2609.13287) `cs.CV` |
 | 2026-09-09 | **STV Audit Graphs: A Visual Tool to Measure Election Stability** | Edouard Heitzmann | The Single Transferable Vote (STV) is an algorithmic election rule... | [📄 2609.10887](https://arxiv.org/abs/2609.10887) `cs.GT` |
-| 2026-09-08 | **Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation** | Youngrok Park, Sangmin Bae et al. | Weak-to-strong generalization asks whether stronger models can learn from weaker supervisors an... | [📄 2609.08798](https://arxiv.org/abs/2609.08798) `cs.LG` |
-| 2026-09-06 | **AgentHijack: Visual Patch Attacks on Multimodal Computer-Use Agents** | Zhihao Liu, Hongyu Sun et al. | An end-to-end evaluation framework for image-triggered command injection against computer-use a... | [📄 2609.09212](https://arxiv.org/abs/2609.09212) `cs.CR` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

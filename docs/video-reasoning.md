@@ -78,6 +78,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-08 | **V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding** | Jiepeng Zhou, Huanyao Zhang et al. | Multimodal large language models encode videos as visual tokens… | [📄 2612.13126](https://arxiv.org/abs/2612.13126) `cs.CV` |
+| 2026-12-08 | **CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs** | Yuchen Sun, Siyuan Cheng et al. | Recursive self-improvement (RSI) offers a promising paradigm for advancing video large language… | [📄 2612.12962](https://arxiv.org/abs/2612.12962) `cs.CV` |
 | 2026-12-07 | **TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs** | Keanu Nichols, Dahye Kim et al. | How temporal information is represented and flows through Video-MLLMs to explain their poor fin… | [📄 2612.11552](https://arxiv.org/abs/2612.11552) `cs.CV` |
 | 2026-12-07 | **EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos** | Davide Berasi, Luca Zanella et al. | Video question answering typically assumes that every question can be answered… | [📄 2612.11598](https://arxiv.org/abs/2612.11598) `cs.CV` |
 | 2026-12-07 | **CausalViT: A Native Causal Vision Encoder at Million-Token Scale** | Muxi Diao, Lele Yang et al. | CausalViT, a native causal vision encoder that scales to millions of visual tokens under consta… | [📄 2612.11463](https://arxiv.org/abs/2612.11463) `cs.CV` |
@@ -276,8 +278,6 @@
 | 2026-07-25 | **Structure over Depth: A Single-Block Spatio-Temporal Transformer for Multi-Entity Reasoning** | Narthana Sivalingam, Santhirarajah Sivasthigan et al. | Modeling multi-entity temporal data requires capturing dependencies across entities, time... | [📄 2607.23077](https://arxiv.org/abs/2607.23077) `cs.AI` |
 | 2026-07-23 | **ViSTR-Bench: Can MLLMs Reason from Continuous Visual Cues in Dynamic Scenes?** | Han Li, Si Liu et al. | Multimodal Large Language Models (MLLMs) have achieved remarkable success across diverse expert... | [📄 2607.20868](https://arxiv.org/abs/2607.20868) `cs.CV` |
 | 2026-07-21 | **ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning** | Santiram Tiwari, Nishant Sinha et al. | Long-video question answering requires a model to preserve visual evidence over time without re... | [📄 2607.19547](https://arxiv.org/abs/2607.19547) `cs.CV` |
-| 2026-07-21 | **OmniReasoner: Thinking with Long Audio-Video via Native Tool Use** | Yu Chen, Caorui Li et al. | Long audio-video reasoning is difficult for omnimodal LLMs because the decisive evidence is oft... | [📄 2607.19339](https://arxiv.org/abs/2607.19339) `cs.CV` |
-| 2026-07-20 | **ConsiSpace: Learning Geometric Consistency Matters for Video Spatial Reasoning** | Ting Huang, Zhenyu Zhang et al. | Video spatial reasoning is essential for navigation-oriented perception and long-video question... | [📄 2607.17599](https://arxiv.org/abs/2607.17599) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

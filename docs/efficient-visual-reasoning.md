@@ -69,6 +69,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-08 | **Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction** | Jun Ling, Xuzheng Yang et al. | When a vision-language model receives only a small fraction of an image's visual tokens… | [📄 2612.13312](https://arxiv.org/abs/2612.13312) `cs.AI` |
+| 2026-12-08 | **FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning** | Yunqi Zhou, Chengjie Jiang et al. | Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation mod… | [📄 2612.13625](https://arxiv.org/abs/2612.13625) `cs.CV` |
 | 2026-12-07 | **PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition** | Shuai Lyu, Guoxin Zhang et al. | Vision-language models (VLMs) typically encode images into hundreds or thousands of visual toke… | [📄 2612.10826](https://arxiv.org/abs/2612.10826) `cs.CV` |
 | 2026-12-07 | **Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning** | Huawei Ji, Junran Zhang et al. | Visual token pruning is an important approach to accelerating vision--language models (VLMs)… | [📄 2612.10406](https://arxiv.org/abs/2612.10406) `cs.CV` |
 | 2026-12-07 | **How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning** | Jaehoon Lee, Mingi Jung et al. | As Vision-Language Models (VLMs) scale to handle higher resolutions and longer contexts… | [📄 2612.10361](https://arxiv.org/abs/2612.10361) `cs.CV` |

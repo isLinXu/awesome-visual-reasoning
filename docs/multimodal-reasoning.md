@@ -74,6 +74,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-09 | **C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis** | Shenglang Zhang, Xiang Ding et al. | Self-evolution has become an effective post-training scheme for vision-language models (VLMs) d… | [📄 2612.15338](https://arxiv.org/abs/2612.15338) `cs.CV` |
+| 2026-12-06 | **Training at Long Context via an Adaptive-Size Refreshable Memory** | Farid Adilazuarda, Piotr Nawrot et al. | Memory in Transformers is passively retained: key-value pairs grow linearly with context… | [📄 2612.10052](https://arxiv.org/abs/2612.10052) [💻](https://github.com/atom-llm/atom) 🤗 |
 | 2026-12-08 | **Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference** | Na Yan, Yansha Deng et al. | Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices t… | [📄 2612.12334](https://arxiv.org/abs/2612.12334) `cs.AI` |
 | 2026-12-07 | **Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning** | Yuji Wang, Jilin Yu et al. | Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReA… | [📄 2612.11154](https://arxiv.org/abs/2612.11154) [💻](https://github.com/VoyageWang/SAGE) 🤗 |
 | 2026-11-22 | **Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models** | Song Jin, Jinmin Li et al. | Visually grounded reasoning writes the coordinates of the image regions it refers to into the r… | [📄 2612.11792](https://arxiv.org/abs/2612.11792) [💻](https://github.com/jinsong8/RVGR) 🤗 |
@@ -272,8 +274,6 @@ SFT（图文指令）
 | 2026-09-21 | **Ovis-Embedding: Pushing the Frontiers of Universal Omni-Modal Embeddings** | Ovis-Embedding Team | In this report, we introduce \textbf{Ovis-Embedding}... | [📄 2609.25165](https://arxiv.org/abs/2609.25165) `cs.AI` |
 | 2026-09-21 | **OmniFysics-Captioner Technical Report: Grounding Omni-Modal Understanding in the Physical World for Better Captioning** | Kaixiang Qiu, Minghao Han et al. | Building omni-modal models with physical intelligence requires fine-grained supervision that ca... | [📄 2609.31714](https://arxiv.org/abs/2609.31714) `cs.CV` |
 | 2026-09-20 | **OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents** | Ruixun Liu, Yuxuan Wang et al. | Humans can effortlessly localize the direction of a sound source and integrate it with visual c... | [📄 2609.23407](https://arxiv.org/abs/2609.23407) `cs.SD` |
-| 2026-09-20 | **Listen Then Reason: Perception-Grounded Test-Time Reinforcement Learning for Large Audio-Language Models** | Jiaheng Dong, Xiaofeng Yu et al. | Large audio-language models (LALMs) are increasingly used for a broader range of audio reasonin... | [📄 2609.23589](https://arxiv.org/abs/2609.23589) `cs.SD` |
-| 2026-09-18 | **DRT: Dense Reasoning Trace for Efficient and Grounded Multimodal Reasoning** | Wan Xu, Yuanfan Guo et al. | Despite the remarkable progress in Multimodal Large Language Models (MLLMs)... | [📄 2609.21675](https://arxiv.org/abs/2609.21675) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

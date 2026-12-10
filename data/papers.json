@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:17:27Z",
+  "updated": "2026-12-10T15:45:14Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -1510,13 +1510,13 @@
     },
     "2609.27461": {
       "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
-      "published": "2026-09-23",
+      "published": "2026-12-08",
       "url": "https://arxiv.org/abs/2609.27461",
       "categories": [
         "agentic-vision"
       ],
       "score": 10.5,
-      "primary_category": "cs.CV",
+      "primary_category": "",
       "first_seen": "2026-09-23"
     },
     "2609.27273": {
@@ -12475,6 +12475,94 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-08"
+    },
+    "2612.14354": {
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14354",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14957": {
+      "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14957",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.HC",
+      "first_seen": "2026-12-09"
+    },
+    "2612.15112": {
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15112",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14340": {
+      "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14340",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-09"
+    },
+    "2612.15338": {
+      "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15338",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.10052": {
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.10052",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "",
+      "first_seen": "2026-12-06"
+    },
+    "2612.14464": {
+      "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14464",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14545": {
+      "title": "Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14545",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
     }
   }
 }

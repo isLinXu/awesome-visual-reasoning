@@ -69,6 +69,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models** | Minyoung Lee, Ki-Seok Chung | High-resolution vision-language models process numerous visual tokens… | [📄 2612.14464](https://arxiv.org/abs/2612.14464) `cs.CV` |
+| 2026-12-09 | **Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models** | Zhiqian Yang, Bowen Wang et al. | Training-free visual token compression enables efficient video understanding with large languag… | [📄 2612.14545](https://arxiv.org/abs/2612.14545) `cs.CV` |
 | 2026-12-08 | **Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction** | Jun Ling, Xuzheng Yang et al. | When a vision-language model receives only a small fraction of an image's visual tokens… | [📄 2612.13312](https://arxiv.org/abs/2612.13312) `cs.AI` |
 | 2026-12-08 | **FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning** | Yunqi Zhou, Chengjie Jiang et al. | Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation mod… | [📄 2612.13625](https://arxiv.org/abs/2612.13625) `cs.CV` |
 | 2026-12-07 | **PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition** | Shuai Lyu, Guoxin Zhang et al. | Vision-language models (VLMs) typically encode images into hundreds or thousands of visual toke… | [📄 2612.10826](https://arxiv.org/abs/2612.10826) `cs.CV` |

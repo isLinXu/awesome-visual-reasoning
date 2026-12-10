@@ -76,6 +76,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-09 | **DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks** | Aryan Vijay Bhosale, Kaousheik Jayakumar et al. | Personal AI assistants must perceive and understand changes in their surroundings while interac… | [📄 2612.14354](https://arxiv.org/abs/2612.14354) `cs.CV` |
+| 2026-12-09 | **Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents** | Rana Muhammad Ahmed, Yusra Sheikh et al. | How efficient is an agent compared with people? The answer depends on which people… | [📄 2612.14957](https://arxiv.org/abs/2612.14957) `cs.HC` |
+| 2026-12-09 | **What You Type Is What Leaks: Privacy in Federated Training of GUI Agents** | Qijia Chen, Tianjian Hao et al. | Federated learning is proposed for training GUI agents because users' screens and keystrokes st… | [📄 2612.15112](https://arxiv.org/abs/2612.15112) `cs.CR` |
+| 2026-12-09 | **AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?** | Zongheng Cao, Xiatao Sun et al. | Editors, colorists, and sound designers work inside post-production apps… | [📄 2612.14340](https://arxiv.org/abs/2612.14340) `cs.MM` |
 | 2026-12-08 | **TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images** | Xiaoyu Liu, Yongdong Luo et al. | Multimodal large language models are evolving from passive visual perceivers into active visual… | [📄 2612.13699](https://arxiv.org/abs/2612.13699) `cs.CV` |
 | 2026-12-07 | **When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents** | Kejing Xia, Zhenbang Du et al. | Computer-use agents (CUAs) often execute one GUI operation per model call… | [📄 2612.12163](https://arxiv.org/abs/2612.12163) `cs.AI` |
 | 2026-12-07 | **ClickWise: From Target Presence to Actionability in GUI Grounding** | Yoonsik Park, Doohyuk Jang et al. | GUI agents complete tasks by grounding each instruction to a click… | [📄 2612.11116](https://arxiv.org/abs/2612.11116) `cs.CV` |
@@ -272,10 +276,6 @@
 | 2026-09-14 | **HazardAuditor: From Executable Threats to Safer Computer-Use Agents** | Yunhao Feng, Ruixiao Lin et al. | Computer-use agents increasingly interact with browsers, terminals, file systems... | [📄 2609.15134](https://arxiv.org/abs/2609.15134) `cs.AI` |
 | 2026-09-14 | **Learning from Reliable Negatives: Confidence-Anchored Test-Time Adaptation for GUI Grounding** | Yizhou Liu, Fei Tang et al. | Graphical User Interface (GUI) grounding is essential for autonomous agents to map natural lang... | [📄 2609.15307](https://arxiv.org/abs/2609.15307) `cs.CV` |
 | 2026-09-13 | **OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning** | Xu Xu, Jinxiu Liu et al. | Unified multimodal large language models (MLLMs) and multi-agent systems have advanced visual g... | [📄 2609.16057](https://arxiv.org/abs/2609.16057) `cs.LG` |
-| 2026-09-12 | **PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents** | Qihang Cen, Tianshuo Cong et al. | Mobile GUI agents increasingly rely on Vision-Language Models (VLMs) to automate smartphone tas... | [📄 2609.13873](https://arxiv.org/abs/2609.13873) `cs.CR` |
-| 2026-09-09 | **TRACE: Trajectory-robust Admission with Evidence Ordering for Efficient GUI Agents** | Yuhao Wang, Mu Qiao et al. | GUI agents accumulate high-resolution screenshots as the trajectory unfolds... | [📄 2609.10297](https://arxiv.org/abs/2609.10297) `cs.CV` |
-| 2026-09-09 | **LLaDA-UI: Bringing Block-wise Diffusion to Vision-Language GUI Agents** | Zhangxuan Gu, Haoxing Chen et al. | Diffusion large language models (dLLMs) achieve high decoding efficiency through block-parallel... | [📄 2609.13287](https://arxiv.org/abs/2609.13287) `cs.CV` |
-| 2026-09-09 | **STV Audit Graphs: A Visual Tool to Measure Election Stability** | Edouard Heitzmann | The Single Transferable Vote (STV) is an algorithmic election rule... | [📄 2609.10887](https://arxiv.org/abs/2609.10887) `cs.GT` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

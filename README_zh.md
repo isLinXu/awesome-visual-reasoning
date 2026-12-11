@@ -44,7 +44,7 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,142<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+69<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->134<!--/STATS:repos-->** 个 | **<!--STATS:stars-->367,482<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-10<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,151<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+56<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->134<!--/STATS:repos-->** 个 | **<!--STATS:stars-->367,909<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-11<!--/STATS:updated-->` |
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条主干研究分支与一条横切**视觉推理效率**维度，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统。
@@ -105,11 +105,11 @@ flowchart TB
 
 | 研究分支 (Research Track) | 核心科学问题与典型机制 | 专题综述文档 | 奠基文献 | 文档收录 |
 | :-- | :-- | :-- | --: | --: |
-| 🧠 **Latent Visual Reasoning**<br/>潜在视觉推理 | 绕开离散语言解码瓶颈，以连续隐状态、可学习隐 Token 或视觉中间态承载推理过程 | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 篇 | <!--STATS:cat_latent-visual-reasoning-->75<!--/STATS:cat_latent-visual-reasoning--> 篇 |
+| 🧠 **Latent Visual Reasoning**<br/>潜在视觉推理 | 绕开离散语言解码瓶颈，以连续隐状态、可学习隐 Token 或视觉中间态承载推理过程 | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 篇 | <!--STATS:cat_latent-visual-reasoning-->76<!--/STATS:cat_latent-visual-reasoning--> 篇 |
 | 🤖 **Agentic Vision**<br/>智能体视觉 | 将视觉感知嵌入多轮感知–行动闭环，涵盖 GUI/Computer-Use 智能体、主动缩放与视觉工具调用 | [agentic-vision.md](docs/agentic-vision.md) | 6 篇 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> 篇 |
 | 🎬 **Video Reasoning**<br/>视频推理 | 面向长程视频的跨帧因果推理、细粒度时序定位、关键帧主动检索与流式记忆管理 | [video-reasoning.md](docs/video-reasoning.md) | 6 篇 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
 | 🌐 **Multimodal Reasoning**<br/>多模态推理底座 | 视觉–语言推理的共性基础：RLVR/GRPO 训练、过程监督、测试时扩展、学科级评测与全模态建模 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 5 篇 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
-| ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 篇 | <!--STATS:cat_efficient-visual-reasoning-->162<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
+| ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 篇 | <!--STATS:cat_efficient-visual-reasoning-->164<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
 
 > 各专题文档单表默认展示最近 **200** 篇高相关度文献（按提交日期倒序）；历史归档全量数据保留于 [`data/papers.json`](data/papers.json)。
 

@@ -76,6 +76,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-10 | **Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter** | Jiaxuan Luo, Xiangxi Shi et al. | Public graphical user interface (GUI) agent benchmarks almost never test pixel memory… | [📄 2612.16433](https://arxiv.org/abs/2612.16433) `cs.CV` |
 | 2026-12-09 | **DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks** | Aryan Vijay Bhosale, Kaousheik Jayakumar et al. | Personal AI assistants must perceive and understand changes in their surroundings while interac… | [📄 2612.14354](https://arxiv.org/abs/2612.14354) `cs.CV` |
 | 2026-12-09 | **Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents** | Rana Muhammad Ahmed, Yusra Sheikh et al. | How efficient is an agent compared with people? The answer depends on which people… | [📄 2612.14957](https://arxiv.org/abs/2612.14957) `cs.HC` |
 | 2026-12-09 | **What You Type Is What Leaks: Privacy in Federated Training of GUI Agents** | Qijia Chen, Tianjian Hao et al. | Federated learning is proposed for training GUI agents because users' screens and keystrokes st… | [📄 2612.15112](https://arxiv.org/abs/2612.15112) `cs.CR` |
@@ -275,7 +276,6 @@
 | 2026-09-14 | **CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design** | Zihan Dong, Yuanzhe Liu et al. | Computer-use agents are increasingly evaluated in realistic desktop environments... | [📄 2609.16251](https://arxiv.org/abs/2609.16251) `cs.AI` |
 | 2026-09-14 | **HazardAuditor: From Executable Threats to Safer Computer-Use Agents** | Yunhao Feng, Ruixiao Lin et al. | Computer-use agents increasingly interact with browsers, terminals, file systems... | [📄 2609.15134](https://arxiv.org/abs/2609.15134) `cs.AI` |
 | 2026-09-14 | **Learning from Reliable Negatives: Confidence-Anchored Test-Time Adaptation for GUI Grounding** | Yizhou Liu, Fei Tang et al. | Graphical User Interface (GUI) grounding is essential for autonomous agents to map natural lang... | [📄 2609.15307](https://arxiv.org/abs/2609.15307) `cs.CV` |
-| 2026-09-13 | **OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning** | Xu Xu, Jinxiu Liu et al. | Unified multimodal large language models (MLLMs) and multi-agent systems have advanced visual g... | [📄 2609.16057](https://arxiv.org/abs/2609.16057) `cs.LG` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

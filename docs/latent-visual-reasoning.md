@@ -96,6 +96,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-10 | **Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles** | Amirhossein Abaskohi, Yuhang He et al. | Vision-language agents solve long-horizon visual puzzles better when they reason before acting… | [📄 2612.15943](https://arxiv.org/abs/2612.15943) `cs.CL` |
 | 2026-12-08 | **Demystifying Thinking With Images** | Bingyang Wang, Xinyan Velocity Yu et al. | Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view… | [📄 2612.12272](https://arxiv.org/abs/2612.12272) `cs.CV` |
 | 2026-11-29 | **LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning** | Hangui Lin, Yan Shu et al. | Visual latent reasoning uses continuous hidden states as intermediate representations and has s… | [📄 2611.39353](https://arxiv.org/abs/2611.39353) `cs.CV` |
 | 2026-11-23 | **Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Policy Distillation with Verifiable Rewards** | Pengyu Dai, Hongruixuan Chen et al. | Multimodal Large Language Models (MLLMs) struggle with fine-grained visual understanding… | [📄 2611.38015](https://arxiv.org/abs/2611.38015) `cs.CV` |

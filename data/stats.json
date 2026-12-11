@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-10T15:47:54Z",
-  "papers_total": 1142,
-  "papers_in_docs": 837,
-  "papers_new_7d": 69,
-  "papers_last_30d": 281,
+  "generated_at": "2026-12-11T16:57:00Z",
+  "papers_total": 1151,
+  "papers_in_docs": 840,
+  "papers_new_7d": 56,
+  "papers_last_30d": 286,
   "repos_total": 134,
-  "repos_stars_total": 367482,
+  "repos_stars_total": 367909,
   "categories": {
     "latent-visual-reasoning": {
       "name": "Latent Visual Reasoning",
-      "papers": 75,
+      "papers": 76,
       "papers_last_30d": 12,
-      "papers_new_7d": 1,
-      "rows_in_doc": 75
+      "papers_new_7d": 2,
+      "rows_in_doc": 76
     },
     "agentic-vision": {
       "name": "Agentic Vision",
-      "papers": 283,
-      "papers_last_30d": 83,
-      "papers_new_7d": 19,
+      "papers": 284,
+      "papers_last_30d": 84,
+      "papers_new_7d": 17,
       "rows_in_doc": 200
     },
     "video-reasoning": {
       "name": "Video Reasoning",
-      "papers": 262,
+      "papers": 263,
       "papers_last_30d": 60,
-      "papers_new_7d": 10,
+      "papers_new_7d": 7,
       "rows_in_doc": 200
     },
     "multimodal-reasoning": {
       "name": "Multimodal Reasoning",
-      "papers": 361,
-      "papers_last_30d": 74,
-      "papers_new_7d": 19,
+      "papers": 365,
+      "papers_last_30d": 76,
+      "papers_new_7d": 15,
       "rows_in_doc": 200
     },
     "efficient-visual-reasoning": {
       "name": "Efficient Visual Reasoning",
-      "papers": 162,
-      "papers_last_30d": 52,
-      "papers_new_7d": 20,
-      "rows_in_doc": 162
+      "papers": 164,
+      "papers_last_30d": 54,
+      "papers_new_7d": 15,
+      "rows_in_doc": 164
     }
   }
 }

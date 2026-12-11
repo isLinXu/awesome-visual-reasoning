@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:45:14Z",
+  "updated": "2026-12-11T16:54:25Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -12563,6 +12563,105 @@
       "score": 3.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-09"
+    },
+    "2612.15943": {
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15943",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16433": {
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16433",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 11.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.17180": {
+      "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17180",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16930": {
+      "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16930",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16666": {
+      "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16666",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16356": {
+      "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16356",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16466": {
+      "title": "OmniSG: Omni-modal Scene Graph Parser",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16466",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16368": {
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16368",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16444": {
+      "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16444",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
     }
   }
 }

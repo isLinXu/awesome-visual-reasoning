@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:52:08Z",
+  "updated": "2026-12-14T16:06:27Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -12662,6 +12662,105 @@
       "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-10"
+    },
+    "2612.18323": {
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18323",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-11"
+    },
+    "2612.17945": {
+      "title": "Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.17945",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.18284": {
+      "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18284",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-11"
+    },
+    "2612.17965": {
+      "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.17965",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-11"
+    },
+    "2612.18304": {
+      "title": "StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18304",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.18196": {
+      "title": "EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18196",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.17179": {
+      "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17179",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "",
+      "first_seen": "2026-12-10"
+    },
+    "2612.11715": {
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11715",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "",
+      "first_seen": "2026-12-07"
+    },
+    "2612.18674": {
+      "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18674",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
     }
   }
 }

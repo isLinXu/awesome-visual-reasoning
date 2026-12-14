@@ -58,17 +58,6 @@
 <!-- table:start classics -->
 | 日期 | 论文 | 作者 | 为什么必读 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
-| 2024-04-11 | **OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments** | Tianbao Xie, Danyang Zhang et al. | 真实操作系统任务基准，定义了 computer-use agent 的评测范式 | [📄 2404.07972](https://arxiv.org/abs/2404.07972) |
-| 2024-08-01 | **OmniParser for Pure Vision Based GUI Agent** | Yadong Lu, Jianwei Yang et al. | 用视觉解析替代 DOM/无障碍树，GUI 视觉 agent 的关键基础设施 | [📄 2408.00203](https://arxiv.org/abs/2408.00203) |
-| 2025-01-21 | **UI-TARS: Pioneering Automated GUI Interaction with Native Agents** | Yujia Qin, Yining Ye et al. | 端到端 GUI agent 的代表性工作，统一感知- grounding-行动 | [📄 2501.12326](https://arxiv.org/abs/2501.12326) |
-| 2023-12-14 | **CogAgent: A Visual Language Model for GUI Agents** | Wenyi Hong, Weihan Wang et al. | 早期 GUI 视觉 agent 的代表，确立了高分辨率屏幕理解的必要性 | [📄 2312.08914](https://arxiv.org/abs/2312.08914) |
-| 2024-11-26 | **ShowUI: One Vision-Language-Action Model for GUI Visual Agent** | Kevin Qinghong Lin, Linjie Li et al. | 轻量视觉-语言-行动模型，展示 UI 引导的 token 选择策略 | [📄 2411.17465](https://arxiv.org/abs/2411.17465) |
-| 2024-03-19 | **Chain-of-Spot: Interactive Reasoning Improves Large Vision-Language Models** | Zuyan Liu, Yuhao Dong et al. | 按需放大局部区域的交互式视觉推理，'主动看'的最早范式之一 | [📄 2403.12966](https://arxiv.org/abs/2403.12966) |
-| 2025-03-27 | **UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning** | Zhengxi Lu, Yuxiang Chai et al. | 将 R1 式强化学习率先引入 GUI 动作预测，展示小样本 RL 在屏幕交互中的高效率 | [📄 2503.21620](https://arxiv.org/abs/2503.21620) |
-| 2025-04-01 | **Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents** | Saaket Agashe, Kyle Wong et al. | 组合式通专协同 CUA 框架（Mixture-of-Grounding + 层次规划），刷新 OSWorld 标杆 | [📄 2504.00906](https://arxiv.org/abs/2504.00906) |
-| 2025-04-14 | **GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents** | Run Luo, Lu Wang et al. | 跨桌面/网页/移动端的通用 R1 式 GUI-VLA 模型，确立统一动作空间 GRPO 范式 | [📄 2504.10458](https://arxiv.org/abs/2504.10458) |
-| 2025-05-20 | **DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning** | Ziwei Zheng, Michael Yang et al. | 无冷启动 SFT 的端到端 RL 框架，激励模型自主调用裁剪/放大执行'用图思考' | [📄 2505.14362](https://arxiv.org/abs/2505.14362) |
-| 2025-05-21 | **Pixel Reasoner: Incentivizing Pixel-Space Reasoning with Curiosity-Driven Reinforcement Learning** | Haozhe Wang, Alex Su et al. | 好奇心驱动的像素空间 RL（zoom-in / 选帧），系统验证像素级主动推理增益 | [📄 2505.15966](https://arxiv.org/abs/2505.15966) |
 <!-- table:end classics -->
 
 ## 6. 📄 自动跟踪的最新论文
@@ -76,6 +65,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-11 | **ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution** | Teng Wang, Qiqiang Lin et al. | Building reliable mobile GUI agents for real-world deployment requires not only strong model ca… | [📄 2612.18323](https://arxiv.org/abs/2612.18323) `cs.AI` |
+| 2026-12-11 | **Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction** | Wentao Sun, Yiping Chen et al. | Selecting an object in a 3D Gaussian scene requires both a consistent set of primitives and den… | [📄 2612.17945](https://arxiv.org/abs/2612.17945) `cs.CV` |
+| 2026-12-11 | **TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation** | Yuhan Xiao, Kangjie Zhou et al. | Training-free agentic vision-language navigation often requires repeated interactions between t… | [📄 2612.18284](https://arxiv.org/abs/2612.18284) `cs.RO` |
+| 2026-12-11 | **Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation** | Anqi Zou, Yu Wang et al. | Scientific characterization relies heavily on expert operators to interpret intermediate measur… | [📄 2612.17965](https://arxiv.org/abs/2612.17965) `cs.AI` |
 | 2026-12-10 | **Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter** | Jiaxuan Luo, Xiangxi Shi et al. | Public graphical user interface (GUI) agent benchmarks almost never test pixel memory… | [📄 2612.16433](https://arxiv.org/abs/2612.16433) `cs.CV` |
 | 2026-12-09 | **DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks** | Aryan Vijay Bhosale, Kaousheik Jayakumar et al. | Personal AI assistants must perceive and understand changes in their surroundings while interac… | [📄 2612.14354](https://arxiv.org/abs/2612.14354) `cs.CV` |
 | 2026-12-09 | **Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents** | Rana Muhammad Ahmed, Yusra Sheikh et al. | How efficient is an agent compared with people? The answer depends on which people… | [📄 2612.14957](https://arxiv.org/abs/2612.14957) `cs.HC` |
@@ -272,10 +265,6 @@
 | 2026-09-18 | **RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents** | Shuai Bai, Jiayong Deng et al. | Computer-use agents (CUAs) have advanced along two separate lines: graphical interaction and so... | [📄 2609.22000](https://arxiv.org/abs/2609.22000) `cs.CL` |
 | 2026-09-16 | **Affora: A Design System for Agent-Friendly Interfaces** | Jin Gao | Computer-use agents increasingly operate software designed for people... | [📄 2609.19125](https://arxiv.org/abs/2609.19125) `cs.HC` |
 | 2026-09-15 | **EchoPath: Execution-Level Replayable Memory for GUI Agents** | Yao Zhao, Aditya Shanmugham et al. | Computer-use agents increasingly operate browsers, software... | [📄 2609.16635](https://arxiv.org/abs/2609.16635) `cs.AI` |
-| 2026-09-15 | **ERPBench: A State-Grounded Evaluation Paradigm for Computer-Use Agents in Enterprise Software** | Kratika Bhagtani, Kusha Sridhar et al. | Computer-use agents that operate through screenshots and simulated actions are advancing rapidl... | [📄 2609.17885](https://arxiv.org/abs/2609.17885) `cs.AI` |
-| 2026-09-14 | **CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design** | Zihan Dong, Yuanzhe Liu et al. | Computer-use agents are increasingly evaluated in realistic desktop environments... | [📄 2609.16251](https://arxiv.org/abs/2609.16251) `cs.AI` |
-| 2026-09-14 | **HazardAuditor: From Executable Threats to Safer Computer-Use Agents** | Yunhao Feng, Ruixiao Lin et al. | Computer-use agents increasingly interact with browsers, terminals, file systems... | [📄 2609.15134](https://arxiv.org/abs/2609.15134) `cs.AI` |
-| 2026-09-14 | **Learning from Reliable Negatives: Confidence-Anchored Test-Time Adaptation for GUI Grounding** | Yizhou Liu, Fei Tang et al. | Graphical User Interface (GUI) grounding is essential for autonomous agents to map natural lang... | [📄 2609.15307](https://arxiv.org/abs/2609.15307) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

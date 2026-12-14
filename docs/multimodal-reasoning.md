@@ -56,17 +56,6 @@ SFT（图文指令）
 <!-- table:start classics -->
 | 日期 | 论文 | 作者 | 为什么必读 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
-| 2023-11-27 | **MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI** | Xiang Yue, Yuansheng Ni et al. | 学科级多模态推理基准，几乎所有 VLM 都会报的分数 | [📄 2311.16502](https://arxiv.org/abs/2311.16502) |
-| 2023-10-03 | **MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts** | Pan Lu, Hritik Bansal et al. | 视觉数学推理基准，第一次系统性地把'看图算数'单独拎出来测 | [📄 2310.02255](https://arxiv.org/abs/2310.02255) |
-| 2024-04-18 | **BLINK: Multimodal Large Language Models Can See but Not Perceive** | Xingyu Fu, Yushi Hu et al. | 揭示 VLM 视觉感知短板的经典分析：人类一眼就会，模型却错 | [📄 2404.12390](https://arxiv.org/abs/2404.12390) |
-| 2024-06-26 | **CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs** | Zirui Wang, Mengzhou Xia et al. | 真实论文图表理解，专打细粒度科学图表读取 | [📄 2406.18521](https://arxiv.org/abs/2406.18521) |
-| 2024-03-14 | **MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training** | Brandon McKinzie, Zhe Gan et al. | 系统消融多模态预训练的配方，理解'为什么这样训'必读 | [📄 2403.09611](https://arxiv.org/abs/2403.09611) |
-| 2025-02-19 | **Qwen2.5-VL Technical Report** | Shuai Bai, Keqin Chen et al. | 原生动态分辨率与绝对时间编码的代表作，成为 2025–2026 多模态 RLVR 与 Agent 公共底座 | [📄 2502.13923](https://arxiv.org/abs/2502.13923) |
-| 2025-03-03 | **Visual-RFT: Visual Reinforcement Fine-Tuning** | Ziyu Liu, Zeyi Sun et al. | 视觉强化微调（Visual-RFT）：将可验证奖励扩展至检测/分类/细粒度定位等视觉任务 | [📄 2503.01785](https://arxiv.org/abs/2503.01785) |
-| 2025-03-09 | **Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models** | Wenxuan Huang, Bohan Jia et al. | 冷启动 CoT + 渐进式思考抑制训练（PTST），2025 多模态 R1 浪潮早期标志作 | [📄 2503.06749](https://arxiv.org/abs/2503.06749) |
-| 2025-03-10 | **MM-Eureka: Exploring the Frontiers of Multimodal Reasoning with Rule-based Reinforcement Learning** | Fanqing Meng, Lingxiao Du et al. | 大规模规则化强化学习探索多模态'顿悟时刻'，确立开源多模态 RLVR 训练基线 | [📄 2503.07365](https://arxiv.org/abs/2503.07365) |
-| 2025-03-13 | **R1-Onevision: Advancing Generalized Multimodal Reasoning through Cross-Modal Formalization** | Yi Yang, Xiaoxuan He et al. | 通过跨模态形式化表征推进通用多模态深度推理 | [📄 2503.10615](https://arxiv.org/abs/2503.10615) |
-| 2025-04-10 | **VL-Rethinker: Incentivizing Self-Reflection of Vision-Language Models with Reinforcement Learning** | Haozhe Wang, Chao Qu et al. | 选择性样本回放与强制反思机制，将开源模型 MathVista 推升至 80%+ | [📄 2504.08837](https://arxiv.org/abs/2504.08837) |
 <!-- table:end classics -->
 
 ## 5. 📄 自动跟踪的最新论文
@@ -74,6 +63,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-10 | **From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking** | Cristian Gutierrez-Gomez, Arnau Ayguade et al. | Design verification is central to hardware development… | [📄 2612.17179](https://arxiv.org/abs/2612.17179) 🤗 |
+| 2026-12-07 | **LoopViM: Looped Visual Memory Transformer** | Xingyu Chen, Yue Chen et al. | Looped transformers reuse parameters for iterative reasoning… | [📄 2612.11715](https://arxiv.org/abs/2612.11715) [💻](https://github.com/Inception3D/LoopViM) 🤗 |
 | 2026-12-10 | **CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning** | Jingyi Wang, Lele Xie et al. | External tools extend the problem-solving capabilities of multimodal large language models (MLL… | [📄 2612.16930](https://arxiv.org/abs/2612.16930) `cs.CV` |
 | 2026-12-10 | **Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance** | Hongjie Zheng, Jiahao Chao et al. | Outcome-only reinforcement learning can improve final-label accuracy without making discriminat… | [📄 2612.16666](https://arxiv.org/abs/2612.16666) `cs.AI` |
 | 2026-12-10 | **Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent** | Dijia Zhan, Zhuo Li et al. | Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robo… | [📄 2612.16356](https://arxiv.org/abs/2612.16356) `cs.RO` |
@@ -272,8 +263,6 @@ SFT（图文指令）
 | 2026-09-26 | **RLHarness: Co-evolving Procedural Skills with Reinforcement Learning for Long-horizon Multimodal Reasoning** | Ziqiao Shang, Zian Xu et al. | Multimodal reasoning requires models to preserve visual evidence through long decision chains w... | [📄 2609.32326](https://arxiv.org/abs/2609.32326) `cs.AI` |
 | 2026-09-26 | **MM-OPD: Towards One More Bottleneck Between Perception and Reasoning** | Jintao Tong, Yujing Lou et al. | Recent multimodal large language models (MLLMs) advance visual reasoning by strengthening both... | [📄 2609.32690](https://arxiv.org/abs/2609.32690) `cs.CV` |
 | 2026-09-24 | **Mind What Matters for Reasoning: Aligning Cross-Modal Attention via Selective Probability Mass Concentration** | Jiaqi Deng, Zonghan Wu et al. | Multimodal large language models (MLLMs) achieve strong performance on visual reasoning tasks... | [📄 2609.29940](https://arxiv.org/abs/2609.29940) `cs.CV` |
-| 2026-09-23 | **Pistis Technical Report** | Heyun Chen, Xiaohan Lan et al. | The Pistis model family, comprising 27B- and 9B-parameter multimodal large language models buil... | [📄 2609.28554](https://arxiv.org/abs/2609.28554) `cs.AI` |
-| 2026-09-22 | **Qwen3.8-Omni: Towards Native Omni-Modal Agents** | Qwen Team | Qwen3.8-Omni-Flash, a natively multimodal agentic model for real-world multimodal productivity... | [📄 2609.25611](https://arxiv.org/abs/2609.25611) `cs.CL` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

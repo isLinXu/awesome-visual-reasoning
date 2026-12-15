@@ -54,6 +54,14 @@
 <!-- table:start classics -->
 | 日期 | 论文 | 作者 | 为什么必读 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2024-03-11 | **An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models** | Liang Chen, Haozhe Zhao et al. | 视觉 token 剪枝的开创性工作：图像 token 的注意力极稀疏，砍掉大部分几乎不掉点 | [📄 2403.06764](https://arxiv.org/abs/2403.06764) |
+| 2024-03-22 | **LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models** | Yuzhang Shang, Mu Cai et al. | 自适应 token 归并，把'压多少'交给数据决定而非固定比例 | [📄 2403.15388](https://arxiv.org/abs/2403.15388) |
+| 2024-10-06 | **SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference** | Yuan Zhang, Chun-Kai Fan et al. | 文本引导的无训练视觉 token 稀疏化与回收机制，高效 VLM 推理重要基线 | [📄 2410.04417](https://arxiv.org/abs/2410.04417) |
+| 2024-10-22 | **PyramidDrop: Accelerating Your Large Vision-Language Models via Pyramid Visual Redundancy Reduction** | Long Xing, Qidong Huang et al. | 金字塔式逐层冗余削减，系统验证不同 LLM 深度对视觉 token 的差异化需求 | [📄 2410.17247](https://arxiv.org/abs/2410.17247) |
+| 2024-12-05 | **VisionZip: Longer is Better but Not Necessary in Vision Language Models** | Senqiao Yang, Yukang Chen et al. | 视觉编码器侧主导 token 压缩，与文本无关即可大幅降低下游预填充开销 | [📄 2412.04467](https://arxiv.org/abs/2412.04467) |
+| 2024-12-17 | **FastVLM: Efficient Vision Encoding for Vision Language Models** | Pavan Kumar Anasosalu Vasu, Fartash Faghri et al. | 混合高效视觉编码器设计，从视觉侧源头显著降低高分辨率编码延迟 | [📄 2412.13303](https://arxiv.org/abs/2412.13303) |
+| 2025-02-16 | **Learning to Stop Overthinking at Test Time** | Hieu Tran Bao, Nguyen Cong Dat et al. | 测试时学会'停止思考'，多模态过度思考治理的代表 | [📄 2502.10954](https://arxiv.org/abs/2502.10954) |
+| 2025-03-04 | **DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models** | Saeed Ranjbar Alvar, Gursimran Singh et al. | 将视觉 token 剪枝形式化为最大最小多样性问题（MMDP），高压缩率下显著优于纯注意力剪枝 | [📄 2503.02175](https://arxiv.org/abs/2503.02175) |
 <!-- table:end classics -->
 
 ## 6. 📄 自动跟踪的最新论文
@@ -61,6 +69,11 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-14 | **CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models** | Lei Xiong, Zihao Ren et al. | Robotic manipulation with vision-language-action (VLA) models requires efficient inference over… | [📄 2612.22363](https://arxiv.org/abs/2612.22363) `cs.CV` |
+| 2026-12-14 | **Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation** | Wentao Huang, Jie Liu et al. | Vision-language-action (VLA) models have shown great promise for embodied AI… | [📄 2612.22290](https://arxiv.org/abs/2612.22290) `cs.RO` |
+| 2026-12-13 | **One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models** | Jing Li, Hongyu Qu et al. | Action-chunk vision-language-action (VLA) models predict multiple future actions per inference… | [📄 2612.21026](https://arxiv.org/abs/2612.21026) `cs.CV` |
+| 2026-12-13 | **MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs** | Liupeng Li, Zhongbo Cao et al. | Multimodal large language models (MLLMs) encode images into hundreds or thousands of visual tok… | [📄 2612.20431](https://arxiv.org/abs/2612.20431) `cs.CV` |
+| 2026-12-12 | **Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer** | Sunqi Lin, Dacong Wang et al. | Vision Transformers (ViTs) have achieved remarkable success across a wide range of vision tasks… | [📄 2612.19728](https://arxiv.org/abs/2612.19728) `cs.CV` |
 | 2026-12-11 | **SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models** | Wenbo Li, Ji Ma et al. | Multimodal in-context learning (M-ICL) enables large vision-language models (LVLMs) to adapt to… | [📄 2612.18674](https://arxiv.org/abs/2612.18674) `cs.CV` |
 | 2026-12-10 | **ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation** | Jiatong Si, Zhengyang Liang et al. | Visual-token compression speeds up vision-language models… | [📄 2612.16368](https://arxiv.org/abs/2612.16368) `cs.CV` |
 | 2026-12-10 | **FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models** | Shenli Zheng, Yu Zhong et al. | Robotic manipulation requires precise visual detail and broader scene context… | [📄 2612.16444](https://arxiv.org/abs/2612.16444) `cs.CV` |

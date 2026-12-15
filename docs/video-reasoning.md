@@ -62,6 +62,15 @@
 <!-- table:start classics -->
 | 日期 | 论文 | 作者 | 为什么必读 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2024-05-31 | **Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis** | Chaoyou Fu, Yuhan Dai et al. | 长视频理解的标杆评测，确立了按时长分档报告的方法论 | [📄 2405.21075](https://arxiv.org/abs/2405.21075) |
+| 2023-06-08 | **Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models** | Muhammad Maaz, Hanoona Rasheed et al. | 视频对话模型的开山之作，理解'视频 LLM'范式从这里开始 | [📄 2306.05424](https://arxiv.org/abs/2306.05424) |
+| 2023-11-28 | **MVBench: A Comprehensive Multi-modal Video Understanding Benchmark** | Kunchang Li, Yali Wang et al. | 把时序理解拆成 20 类细粒度任务，测出'是否真在看顺序' | [📄 2311.17005](https://arxiv.org/abs/2311.17005) |
+| 2024-08-19 | **LongVILA: Scaling Long-Context Visual Language Models for Long Videos** | Yukang Chen, Fuzhao Xue et al. | 长上下文视频建模的系统性工程：从训练并行到数据配比 | [📄 2408.10188](https://arxiv.org/abs/2408.10188) |
+| 2025-01-23 | **Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline Professional Videos** | Kairui Hu, Penghao Wu et al. | 视频中的知识获取评测，把'看视频学习'单独量化 | [📄 2501.13826](https://arxiv.org/abs/2501.13826) |
+| 2024-03-18 | **VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding** | Yue Fan, Xiaojian Ma et al. | 记忆增强的视频 agent：主动检索关键帧而非全量喂入 | [📄 2403.11481](https://arxiv.org/abs/2403.11481) |
+| 2025-03-01 | **Streaming Video Question-Answering with In-context Video KV-Cache Retrieval** | Shangzhe Di, Zhelun Yu et al. | 面向流式视频问答的上下文 KV-Cache 检索（ReKV），奠定流式长视频记忆检索范式 | [📄 2503.00540](https://arxiv.org/abs/2503.00540) |
+| 2025-03-27 | **Video-R1: Reinforcing Video Reasoning in MLLMs** | Kaituo Feng, Kaixiong Gong et al. | 提出时序感知 T-GRPO，将 R1 式可验证强化学习系统推广至视频推理 | [📄 2503.21776](https://arxiv.org/abs/2503.21776) |
+| 2025-04-09 | **VideoChat-R1: Enhancing Spatio-Temporal Perception via Reinforcement Fine-Tuning** | Xinhao Li, Ziang Yan et al. | 通过多任务强化微调（RFT）显著强化视频时空定位与感知推理能力 | [📄 2504.06958](https://arxiv.org/abs/2504.06958) |
 <!-- table:end classics -->
 
 ## 6. 📄 自动跟踪的最新论文
@@ -69,6 +78,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-12 | **Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs** | Chanwut Kittivorawong, Litao Hu et al. | Video LLMs answer questions about a video by encoding patches from its frames into visual token… | [📄 2612.19674](https://arxiv.org/abs/2612.19674) `cs.CV` |
+| 2026-12-12 | **Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior** | Chen Yang | Computational ethology has converged on a default workflow: annotate keypoints… | [📄 2612.20160](https://arxiv.org/abs/2612.20160) `cs.AI` |
 | 2026-12-11 | **StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning** | Xin Tang, Lei Ji et al. | Streaming video reasoning requires interpreting continuously arriving observations while mainta… | [📄 2612.18304](https://arxiv.org/abs/2612.18304) `cs.CV` |
 | 2026-12-11 | **EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning** | Mingyue Yu, Tianyidan Xie et al. | Long-video reasoning requires locating specific details in extensive video content… | [📄 2612.18196](https://arxiv.org/abs/2612.18196) `cs.CV` |
 | 2026-12-10 | **SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering** | Naixuan Huang, Huihui Fang et al. | Surgical scene understanding is essential for training junior surgeons and supporting decision-… | [📄 2612.17180](https://arxiv.org/abs/2612.17180) `cs.CV` |
@@ -267,8 +278,6 @@
 | 2026-08-05 | **TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition** | Fang Li, Shihao Zou et al. | Understanding complex surgical scenes requires recognizing multiple interdependent entities... | [📄 2608.04606](https://arxiv.org/abs/2608.04606) `cs.CV` |
 | 2026-08-05 | **Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models** | Weiheng Zhao, Haoyi Jiang et al. | World Action Models (WAMs) improve robot manipulation by learning how the environment evolves b... | [📄 2608.04404](https://arxiv.org/abs/2608.04404) `cs.CV` |
 | 2026-08-04 | **Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding** | Lucy Lin, Ayush Jain et al. | Large Multimodal Models (LMMs) have achieved remarkable success on images and short videos... | [📄 2608.02980](https://arxiv.org/abs/2608.02980) `cs.CV` |
-| 2026-08-03 | **AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning** | Jingqi Tian, Haoji Zhang et al. | Chain-of-thought (CoT) reasoning can improve performance on difficult video questions but often... | [📄 2608.01980](https://arxiv.org/abs/2608.01980) `cs.CV` |
-| 2026-07-27 | **CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding** | Jinlong Yang, Wenhao Zhang et al. | Long-video understanding increasingly relies on large vision-language models and tool-augmented... | [📄 2607.24582](https://arxiv.org/abs/2607.24582) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

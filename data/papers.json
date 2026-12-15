@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:06:27Z",
+  "updated": "2026-12-15T20:43:30Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -12761,6 +12761,204 @@
       "score": 5.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-11"
+    },
+    "2612.21471": {
+      "title": "LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21471",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-14"
+    },
+    "2612.21689": {
+      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21689",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.DC",
+      "first_seen": "2026-12-14"
+    },
+    "2612.20859": {
+      "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20859",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-13"
+    },
+    "2612.20531": {
+      "title": "Look Then Write: How Attention Heads Turn Temporal Evidence into Decisions in Vision-Language Models",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20531",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-13"
+    },
+    "2612.19153": {
+      "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.19153",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-08"
+    },
+    "2612.19674": {
+      "title": "Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19674",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-12"
+    },
+    "2612.20160": {
+      "title": "Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20160",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-12"
+    },
+    "2612.21977": {
+      "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21977",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AR",
+      "first_seen": "2026-12-14"
+    },
+    "2612.20632": {
+      "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20632",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-13"
+    },
+    "2612.20789": {
+      "title": "CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20789",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-13"
+    },
+    "2612.20130": {
+      "title": "Probe-Guided Reinforcement Learning for Vision-Language Models",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20130",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-12"
+    },
+    "2612.20089": {
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20089",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-12"
+    },
+    "2612.19130": {
+      "title": "Extreme Omnimodal Video Token Reduction via State-Space Scanning",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.19130",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-06"
+    },
+    "2612.22363": {
+      "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22363",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-14"
+    },
+    "2612.22290": {
+      "title": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22290",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-14"
+    },
+    "2612.21026": {
+      "title": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.21026",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-13"
+    },
+    "2612.20431": {
+      "title": "MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20431",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-13"
+    },
+    "2612.19728": {
+      "title": "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19728",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-12"
     }
   }
 }

@@ -8,7 +8,10 @@
   <img src="../assets/spark-video-reasoning-light.svg" alt="Video Reasoning 近 12 周论文发布趋势">
 </picture>
 
-[← 智能体视觉](agentic-vision.md) · [返回总览](../README.md) · [多模态推理底座 →](multimodal-reasoning.md)
+[← 智能体视觉](agentic-vision.md) · [返回总览](../README.md) · [📄 论文第 7 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [多模态推理底座 →](multimodal-reasoning.md)
+
+> [!TIP]
+> **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 7）**：本分支在论文第 7 节中被形式化为**长程时序记忆轴（$\mathcal{O} = V_{1:L}, H(M_L) \le B_{\mathrm{mem}}$）**，由信息论与未松弛 Fano 不等式证明了查询无关固定容量视频记忆的事后回溯误差下界（*Proposition 7.1*），阐明为何超长视频需耦合轻量 System-1 事件索引与外部归档按需 System-2 高清回读（参见论文图 3(d)）。
 
 ---
 
@@ -302,4 +305,4 @@
 
 ---
 
-[← 智能体视觉](agentic-vision.md) · [返回总览](../README.md) · [多模态推理底座 →](multimodal-reasoning.md)
+[← 智能体视觉](agentic-vision.md) · [返回总览](../README.md) · [📄 论文第 7 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [多模态推理底座 →](multimodal-reasoning.md)

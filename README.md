@@ -2,12 +2,15 @@
 
 # Awesome Visual Reasoning
 
-**A Continuously Updated Academic Taxonomy, Literature Survey & Open-Source Radar for Visual Reasoning**
+**A Continuously Updated Academic Taxonomy, Literature Corpus & Open-Source Radar for Visual Reasoning**
 
 <p>
-  <b>English</b> &nbsp;|&nbsp; <a href="README_zh.md">简体中文</a>
+  <b>English</b> &nbsp;|&nbsp; <a href="README_zh.md">简体中文</a> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2612.20089"><b>📄 Paper (arXiv:2612.20089)</b></a>
 </p>
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.20089-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.20089)
+[![PDF EN](https://img.shields.io/badge/PDF-English%20(49p)-1B365D?style=flat-square)](assets/paper/visual-reasoning-roadmap-en.pdf)
+[![PDF ZH](https://img.shields.io/badge/PDF-%E4%B8%AD%E6%96%87%E7%89%88%20(49p)-2A7B76?style=flat-square)](assets/paper/visual-reasoning-roadmap-zh.pdf)
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Daily Tracking](https://github.com/isLinXu/awesome-visual-reasoning/actions/workflows/track.yml/badge.svg)](https://github.com/isLinXu/awesome-visual-reasoning/actions/workflows/track.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/isLinXu/awesome-visual-reasoning?style=flat-square&color=2563EB&label=last%20sync)](https://github.com/isLinXu/awesome-visual-reasoning/commits)
@@ -18,6 +21,7 @@
 
 <br/>
 
+[Paper & Roadmap](#flagship-paper-and-research-roadmap) ·
 [Motivation](#motivation-and-problem-formulation) ·
 [Taxonomy](#research-taxonomy-and-paradigm-landscape) ·
 [Foundational Works](#curated-foundational-literature) ·
@@ -45,7 +49,27 @@
 | **<!--STATS:papers-->1,178<!--/STATS:papers-->** | **<!--STATS:papers_new-->+48<!--/STATS:papers_new-->** | **<!--STATS:repos-->134<!--/STATS:repos-->** | **<!--STATS:stars-->369,048<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-15<!--/STATS:updated-->` |
 
 > [!NOTE]
-> This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning over visual evidence**. Organized around four primary paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub.
+> This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning over visual evidence**. Organized around four primary paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
+
+---
+
+## Flagship Paper and Research Roadmap
+
+> **Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap**
+> *Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng, Zixu Wang, Zehai Niu, Yanfei Zhang, Ming Ma, Ruilin Yao, Haoran Xu, Zixiang Wang, Chonghan Liu, Yunhang Shen, Xiawu Zheng, Yong Liu*
+> 📄 [**arXiv Abstract (`2612.20089`)**](https://arxiv.org/abs/2612.20089) &nbsp;·&nbsp; 📥 [**arXiv PDF**](https://arxiv.org/pdf/2612.20089) &nbsp;·&nbsp; 📘 [**English PDF (GitHub)**](assets/paper/visual-reasoning-roadmap-en.pdf) &nbsp;·&nbsp; 🇨🇳 [**中文版 PDF (GitHub)**](assets/paper/visual-reasoning-roadmap-zh.pdf) &nbsp;·&nbsp; 📌 [**BibTeX**](#citation)
+
+<div align="center">
+  <a href="https://arxiv.org/abs/2612.20089">
+    <img src="assets/paper/fig1_timeline.png" alt="Visual Reasoning in Foundation Models: Evolution & Condition-Gated Research Roadmap (2023–2028+)" width="100%">
+  </a>
+  <p><sub><i><b>Paper Figure 1 (<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>).</b> Evolution timeline and condition-gated research roadmap of Visual Reasoning in Foundation Models (2023–2028+), connecting 48 foundational milestones, 991 indexed 2026 preprints, 127 open-source repositories, and six falsifiable open problems (<code>OP1–OP6</code>) across five composable fronts.</i></sub></p>
+</div>
+
+- **Unified Decision-Theoretic Framework (Section 2)**: Formulates visual reasoning as *compute-constrained active perceptual inference* governed by a single Rate–Distortion–Computation objective $\mathcal{J}(\theta; \boldsymbol{\lambda})$, treating perceptual credit assignment, state geometry, external interaction, temporal memory, and serving compute budgets as composable design dimensions.
+- **Formal Failure-Mode Characterizations (Sections 4, 5, 7, 8)**: Analyzes gradient attribution imbalance in outcome-only multimodal RLVR (*Proposition 4.1*), feedback-bandwidth vs. collapse trade-offs in continuous latent states (*Proposition 5.1*), query-agnostic bounded-memory error floors in long video (*Proposition 7.1*), and one-step cognitive overthinking with active-vision escape (*Lemma 8.1 & Corollary 8.1*).
+- **Reproducible Corpus & Ecosystem Audit (Section 3 & Appendix A)**: Audits 1,039 curated and indexed papers alongside 127 open-source repositories (`commit 6f16e81`), quantifying arXiv-normalized growth, disciplinary stratification ($\chi^2 = 254.15$, Cramér's $V = 0.253$), star concentration ($\mathrm{HHI}_{\mathrm{stars}} = 0.551$ vs. $\mathrm{HHI}_{\mathrm{papers}} = 0.239$; $\mathrm{Gini} = 0.798$), and 100-paper audited classification precision.
+- **20-Benchmark Multi-Axis Protocol & 2026–2028+ Roadmap (Sections 9–10)**: Separates paired counterfactual visual-change sensitivity ($\Delta_{\mathrm{vis}}$) from aggregate accuracy under matched compute ledgers, closing with a three-horizon condition-gated roadmap anchored by six testable open problems (`OP1–OP6`).
 
 ---
 
@@ -99,15 +123,44 @@ flowchart TB
     style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
+<div align="center">
+  <img src="assets/paper/fig2_architecture.png" alt="Unified Decision-Theoretic Framework for Visual Reasoning (Paper Figure 2)" width="96%">
+  <p><sub><i><b>Paper Figure 2 (<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>, Sec. 2).</b> Active perceptual inference loop and Rate–Distortion–Computation objective $\mathcal{J}(\theta; \boldsymbol{\lambda})$ unifying the five composable visual reasoning design dimensions.</i></sub></p>
+
+  <img src="assets/paper/fig3_computational_graph.png" alt="Aligned Computational Graph Anatomy across Five Visual Reasoning Paradigms (Paper Figure 3)" width="96%">
+  <p><sub><i><b>Paper Figure 3 (<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>, Sec. 2).</b> Side-by-side computational graph anatomy across Grounded RLVR, Latent Visual Reasoning, Agentic Vision, Dual-System Video, and Efficient Visual Reasoning.</i></sub></p>
+</div>
+
+<details>
+<summary><b>🖼️ Expand Additional Paper Diagrams: Front-End Encoding, Data Flywheel, RLVR/Pruning Operators & 2026–2028+ Roadmap (Figures 6–9)</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/paper/fig6_pre_encoder.png" alt="Front-end visual encoding bottlenecks (Paper Figure 6)" width="94%">
+  <p><sub><i><b>Paper Figure 6 (Sec. 4).</b> Pre-encoder perceptual bottlenecks: global caption-aligned pooling vs. dense spatial encoders, and cross-tile AnyRes boundary fragmentation vs. native dynamic-resolution 2D-RoPE ViTs.</i></sub></p>
+
+  <img src="assets/paper/fig7_data_flywheel.png" alt="Programmatic counterfactual synthesis and verifiable data flywheel (Paper Figure 7)" width="94%">
+  <p><sub><i><b>Paper Figure 7 (Sec. 4).</b> Closed-loop programmatic synthesis flywheel generating paired counterfactual negatives ($\tilde{X}$) across programmatic rendering, executable OS/DOM sandboxes, and perception-to-reasoning reverse synthesis.</i></sub></p>
+
+  <img src="assets/paper/fig8_operators.png" alt="Multimodal RLVR advantage operators and visual token pruning operators (Paper Figure 8)" width="94%">
+  <p><sub><i><b>Paper Figure 8 (Secs. 4 & 8).</b> Operator evolution across (A) multimodal RLVR credit assignment (outcome-only GRPO → counterfactual grounding → token & relational PRM credit) and (B) visual token pruning (attention saliency → relevance–diversity → causal output fidelity).</i></sub></p>
+
+  <img src="assets/paper/fig9_roadmap.png" alt="Three-horizon condition-gated research roadmap 2026–2028+ (Paper Figure 9)" width="94%">
+  <p><sub><i><b>Paper Figure 9 (Sec. 10).</b> Three-horizon condition-gated research roadmap (2026–2028+) anchored to six falsifiable open problems (<code>OP1–OP6</code>).</i></sub></p>
+</div>
+
+</details>
+
 ### Track Overview & Indexed Coverage
 
 | Research Track | Core Scientific Question & Representative Mechanisms | Track Survey Document | Foundational | Indexed in Doc |
 | :-- | :-- | :-- | --: | --: |
-| 🧠 **Latent Visual Reasoning** | Bypasses discrete textual decoding by representing intermediate steps as continuous hidden states, latent tokens, or visual sketches | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 | <!--STATS:cat_latent-visual-reasoning-->77<!--/STATS:cat_latent-visual-reasoning--> |
-| 🤖 **Agentic Vision** | Embeds visual perception inside multi-turn perception–action loops: GUI/computer-use agents, active zoom, and visual tool use | [agentic-vision.md](docs/agentic-vision.md) | 6 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> |
-| 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 6 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
-| 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 5 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
-| ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> |
+| 🧠 **Latent Visual Reasoning** | Bypasses discrete textual decoding by representing intermediate steps as continuous hidden states, latent tokens, or visual sketches | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 8 | <!--STATS:cat_latent-visual-reasoning-->77<!--/STATS:cat_latent-visual-reasoning--> |
+| 🤖 **Agentic Vision** | Embeds visual perception inside multi-turn perception–action loops: GUI/computer-use agents, active zoom, and visual tool use | [agentic-vision.md](docs/agentic-vision.md) | 11 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> |
+| 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 9 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
+| 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
+| ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
 
@@ -115,7 +168,7 @@ flowchart TB
 
 ## Curated Foundational Literature
 
-The table below highlights landmark works that defined paradigms or evaluation protocols across the five tracks. All **25** foundational papers are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
+The table below highlights representative landmark works that defined paradigms or evaluation protocols across the five tracks. All **48** foundational milestones (`2023–2025`, archived in [`config/taxonomy.yml`](config/taxonomy.yml) and analyzed in [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)) are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
 
 | Track | Representative Milestone Paper | arXiv | Key Scientific Contribution |
 | :-- | :-- | :-- | :-- |
@@ -131,7 +184,7 @@ The table below highlights landmark works that defined paradigms or evaluation p
 | ⚡ Efficient | **Learning to Stop Overthinking at Test Time** | [2502.10954](https://arxiv.org/abs/2502.10954) | Introduced adaptive test-time early stopping to curb redundant reasoning chains |
 
 <details>
-<summary><b>Expand complete index of all 25 arXiv-verified foundational papers</b></summary>
+<summary><b>Expand curated index of 25 early foundational papers (full 48-paper 2023–2025 set in <code>docs/*.md</code> &amp; <code>config/taxonomy.yml</code>)</b></summary>
 
 - **🧠 Latent Visual Reasoning** (see [track survey](docs/latent-visual-reasoning.md))
   - [2412.06769](https://arxiv.org/abs/2412.06769) — *Training Large Language Models to Reason in a Continuous Latent Space (Coconut)*
@@ -190,6 +243,21 @@ All visualizations below are rendered programmatically as theme-adaptive vector 
 
 </div>
 
+<details>
+<summary><b>📊 Expand Archival Corpus &amp; Ecosystem Audit Figures from <a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a> (Paper Figures 4–5)</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/paper/fig4_bibliometrics.png" alt="Monthly corpus dynamics and 5x6 arXiv disciplinary stratification (Paper Figure 4)" width="95%">
+  <p><sub><i><b>Paper Figure 4 (Sec. 3).</b> (a) Monthly preprint volume across tracks (June–October 2026 complete months: $2.03\times$ raw, $1.55\times$ arXiv-normalized); (b) $5 \times 6$ Track $\times$ Primary arXiv Subject stratification ($\chi^2 = 254.15$, Cramér's $V = 0.253$, highlighting 14.1% <code>cs.RO</code> in Latent and 8.5% in Efficient).</i></sub></p>
+
+  <img src="assets/paper/fig5_ecosystem.png" alt="Open-source star concentration and ingestion-time metadata rates (Paper Figure 5)" width="95%">
+  <p><sub><i><b>Paper Figure 5 (Sec. 3).</b> (a) Track-level publication share ($\mathrm{HHI}_{\mathrm{papers}} = 0.239$) vs. GitHub star share ($\mathrm{HHI}_{\mathrm{stars}} = 0.551$, $\mathrm{Gini} = 0.798$), revealing the infrastructure gap between Agentic Vision (70.2% stars) and Latent + Efficient (0.59% combined); (b) descriptive ingestion-time code-link and HF Daily rates.</i></sub></p>
+</div>
+
+</details>
+
 ### Key Bibliometric Observations
 
 - **Scale Concentration in the Foundational Layer**: *Multimodal Reasoning* accounts for roughly one-third of the corpus, driven by broad cross-track reuse of RLVR/GRPO post-training recipes, diagnostic multi-discipline benchmarks, and unified omni-modal architectures.
@@ -202,6 +270,7 @@ All visualizations below are rendered programmatically as theme-adaptive vector 
 
 | Research Goal | Recommended Entry Point | Description |
 | :-- | :-- | :-- |
+| **Read the Full Roadmap Paper** | [📄 **arXiv:2612.20089**](https://arxiv.org/abs/2612.20089) ([arXiv PDF](https://arxiv.org/pdf/2612.20089) · [EN PDF](assets/paper/visual-reasoning-roadmap-en.pdf) · [中文 PDF](assets/paper/visual-reasoning-roadmap-zh.pdf)) | 49-page decision-theoretic framework, formal failure-mode analysis, 1,039-paper + 127-repo audit, and 2026–2028+ roadmap |
 | **Weekly Frontier Digest** | [📬 Automated Digest (`docs/digest.md`)](docs/digest.md) | Weekly rollup of newly published preprints grouped by track plus top velocity repositories |
 | **Deep-Dive Into a Paradigm** | Track Survey Documents (`docs/*.md`) | Structured problem framing, method taxonomy, key tensions, reading order, and verified classics |
 | **Open-Source Momentum** | [🚀 Project Radar (`docs/projects.md`)](docs/projects.md) | Ranked by 7-day / 30-day GitHub star velocity from daily snapshots, tagged by language and track |
@@ -229,7 +298,7 @@ awesome-visual-reasoning/
 │   ├── efficient-visual-reasoning.md # Track 5: Efficient Visual Reasoning
 │   ├── projects.md                   # Open-source star velocity leaderboard
 │   └── digest.md                     # Automatically generated weekly digest
-├── assets/                           # Auto-rendered light/dark vector SVGs & track sparklines
+├── assets/                           # Auto-rendered light/dark vector SVGs, sparklines, paper figures & compiled EN/ZH PDFs
 ├── scripts/                          # Lightweight automation pipeline (requests + PyYAML only)
 └── .github/workflows/track.yml       # Daily 01:30 UTC ingestion, rendering & validation workflow
 ```
@@ -393,15 +462,30 @@ categories:
 
 ## Citation
 
-If this taxonomy, literature curation, or automated tracking pipeline supports your research, survey writing, or literature review, please consider citing:
+If our decision-theoretic framework, research roadmap, empirical corpus audit, or automated tracking pipeline supports your research, please consider citing our paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)):
+
+```bibtex
+@article{lin2026visualreasoning,
+  title         = {Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap},
+  author        = {Xu Lin and Zhifeng Shen and Weifu Fu and Jinlong Peng and Zixu Wang and Zehai Niu and Yanfei Zhang and Ming Ma and Ruilin Yao and Haoran Xu and Zixiang Wang and Chonghan Liu and Yunhang Shen and Xiawu Zheng and Yong Liu},
+  journal       = {arXiv preprint arXiv:2612.20089},
+  year          = {2026},
+  eprint        = {2612.20089},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.20089}
+}
+```
+
+To reference the continuously updated live GitHub observatory directly:
 
 ```bibtex
 @misc{linxu2026awesomevisualreasoning,
-  author       = {LinXu},
-  title        = {Awesome Visual Reasoning: A Continuously Updated Taxonomy, Literature Survey, and Open-Source Tracker},
+  author       = {Xu Lin and Collaborators},
+  title        = {Awesome Visual Reasoning: A Continuously Updated Taxonomy, Literature Corpus, and Open-Source Radar},
   year         = {2026},
   howpublished = {\url{https://github.com/isLinXu/awesome-visual-reasoning}},
-  note         = {Accessed: 2026}
+  note         = {Companion repository for arXiv:2612.20089}
 }
 ```
 

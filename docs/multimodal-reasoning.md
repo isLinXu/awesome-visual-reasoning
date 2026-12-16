@@ -8,7 +8,25 @@
   <img src="../assets/spark-multimodal-reasoning-light.svg" alt="Multimodal Reasoning 近 12 周论文发布趋势">
 </picture>
 
-[← 视频推理](video-reasoning.md) · [返回总览](../README.md) · [视觉推理效率 →](efficient-visual-reasoning.md)
+[← 视频推理](video-reasoning.md) · [返回总览](../README.md) · [📄 论文第 4 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [视觉推理效率 →](efficient-visual-reasoning.md)
+
+> [!TIP]
+> **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 4）**：本分支在论文第 4 节中被形式化为率–失真–计算目标 $\mathcal{J}(\theta; \boldsymbol{\lambda})$ 的**信用分配轴（$R_{\mathrm{out}}, R_{\mathrm{vis}}$）**，严格证明了纯结果奖励 RLVR 下的视觉–语言梯度归因失衡（*Proposition 4.1*），并系统归纳前端视觉编码瓶颈（图 6）与程序化反事实数据合成飞轮（图 7）。
+
+<details>
+<summary><b>🖼️ 展开查看本赛道论文机理插图：前端编码感知瓶颈（图 6）与反事实合成飞轮（图 7）</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="../assets/paper/fig6_pre_encoder.png" alt="前端视觉编码瓶颈 (Paper Figure 6)" width="94%">
+  <p><sub><i><b>论文图 6（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>，第 4 节）.</b> 前端视觉编码瓶颈：（A）全局图文对比池化丢失空间几何对比密集空间编码器；（B）AnyRes 动态切图跨块断裂对比原生 2D-RoPE 动态分辨率 ViT。</i></sub></p>
+
+  <img src="../assets/paper/fig7_data_flywheel.png" alt="程序化反事实合成与可验证数据飞轮 (Paper Figure 7)" width="94%">
+  <p><sub><i><b>论文图 7（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>，第 4 节）.</b> 闭环程序化反事实数据合成飞轮（驱动 $I(y^*; q) \approx 0$）及三大可验证环境合成内核。</i></sub></p>
+</div>
+
+</details>
 
 ---
 
@@ -296,4 +314,4 @@ SFT（图文指令）
 
 ---
 
-[← 视频推理](video-reasoning.md) · [返回总览](../README.md) · [视觉推理效率 →](efficient-visual-reasoning.md)
+[← 视频推理](video-reasoning.md) · [返回总览](../README.md) · [📄 论文第 4 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [视觉推理效率 →](efficient-visual-reasoning.md)

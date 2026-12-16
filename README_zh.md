@@ -4,12 +4,15 @@
 
 **视觉推理前沿文献与开源生态持续追踪系统**
 
-*A Continuously Updated Academic Taxonomy, Literature Survey & Open-Source Radar for Visual Reasoning*
+*A Continuously Updated Academic Taxonomy, Literature Corpus & Open-Source Radar for Visual Reasoning*
 
 <p>
-  <a href="README.md">English</a> &nbsp;|&nbsp; <b>简体中文</b>
+  <a href="README.md">English</a> &nbsp;|&nbsp; <b>简体中文</b> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2612.20089"><b>📄 论文 (arXiv:2612.20089)</b></a>
 </p>
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.20089-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.20089)
+[![PDF EN](https://img.shields.io/badge/PDF-English%20(49p)-1B365D?style=flat-square)](assets/paper/visual-reasoning-roadmap-en.pdf)
+[![PDF ZH](https://img.shields.io/badge/PDF-%E4%B8%AD%E6%96%87%E7%89%88%20(49p)-2A7B76?style=flat-square)](assets/paper/visual-reasoning-roadmap-zh.pdf)
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Daily Tracking](https://github.com/isLinXu/awesome-visual-reasoning/actions/workflows/track.yml/badge.svg)](https://github.com/isLinXu/awesome-visual-reasoning/actions/workflows/track.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/isLinXu/awesome-visual-reasoning?style=flat-square&color=2563EB&label=last%20sync)](https://github.com/isLinXu/awesome-visual-reasoning/commits)
@@ -20,6 +23,7 @@
 
 <br/>
 
+[旗舰论文](#配套旗舰论文与研究路线图) ·
 [研究背景](#研究背景与问题形式化) ·
 [分类体系](#研究分类体系与范式图谱) ·
 [奠基文献](#核心奠基文献速览) ·
@@ -47,7 +51,27 @@
 | **<!--STATS:papers-->1,178<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+48<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->134<!--/STATS:repos-->** 个 | **<!--STATS:stars-->369,048<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-15<!--/STATS:updated-->` |
 
 > [!NOTE]
-> 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条主干研究分支与一条横切**视觉推理效率**维度，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统。
+> 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条主干研究分支与一条横切**视觉推理效率**维度，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
+
+---
+
+## 配套旗舰论文与研究路线图
+
+> **Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap**
+> *Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng, Zixu Wang, Zehai Niu, Yanfei Zhang, Ming Ma, Ruilin Yao, Haoran Xu, Zixiang Wang, Chonghan Liu, Yunhang Shen, Xiawu Zheng, Yong Liu*
+> 📄 [**arXiv 主页 (`2612.20089`)**](https://arxiv.org/abs/2612.20089) &nbsp;·&nbsp; 📥 [**arXiv PDF**](https://arxiv.org/pdf/2612.20089) &nbsp;·&nbsp; 📘 [**英文版 PDF (GitHub)**](assets/paper/visual-reasoning-roadmap-en.pdf) &nbsp;·&nbsp; 🇨🇳 [**中文版 PDF (GitHub)**](assets/paper/visual-reasoning-roadmap-zh.pdf) &nbsp;·&nbsp; 📌 [**BibTeX 引用**](#学术引用)
+
+<div align="center">
+  <a href="https://arxiv.org/abs/2612.20089">
+    <img src="assets/paper/fig1_timeline.png" alt="基础模型中的视觉推理：2023–2028+ 演进时间轴与条件门控研究路线图 (Paper Figure 1)" width="100%">
+  </a>
+  <p><sub><i><b>论文图 1（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>）.</b> 基础模型中的视觉推理演进时间轴与条件门控研究路线图（2023–2028+），贯通五大可组合前沿下的 48 篇奠基里程碑、991 篇 2026 追踪预印本、127 个开源仓库与六大可证伪开放问题（<code>OP1–OP6</code>）。</i></sub></p>
+</div>
+
+- **统一决策论框架（第 2 节）**：将视觉推理由经验任务分类重构为单一方程率–失真–计算目标 $\mathcal{J}(\theta; \boldsymbol{\lambda})$ 支配下的**算力受限主动感知推断（Compute-Constrained Active Perceptual Inference）**，统一感知信用分配、内部状态几何、外部环境交互、长程时间记忆与服务算力预算五大可组合设计轴。
+- **核心失效机理的形式化刻画（第 4、5、7、8 节）**：系统分析纯结果奖励多模态 RLVR 的梯度归因失衡（*命题 4.1*）、连续潜空间反馈带宽与表征坍缩权衡（*命题 5.1*）、查询无关有界记忆视频压缩的 Fano 误差下界（*命题 7.1*），以及固定感知下的单步认知过度思考与主动视觉破局条件（*引理 8.1 与推论 8.1*）。
+- **可复现文献计量与开源生态双源审计（第 3 节与附录 A）**：基于冻结快照（`commit 6f16e81`）审计 1,039 篇论文与 127 个开源仓库，量化 arXiv 归一化月度增速、$5 \times 6$ 跨学科分层（$\chi^2 = 254.15$，Cramér's $V = 0.253$）、开源 Star 集中度落差（$\mathrm{HHI}_{\mathrm{stars}} = 0.551$ vs. $\mathrm{HHI}_{\mathrm{papers}} = 0.239$；$\mathrm{Gini} = 0.798$）及 100 篇抽样分类审计精度。
+- **20 个基准多轴评测协议与 2026–2028+ 条件门控路线图（第 9–10 节）**：区分静态总准确率与固定问题改图的反事实视觉敏感度（$\Delta_{\mathrm{vis}}$）及同预算算力账本，提出以六大可检验开放难题（`OP1–OP6`）锚定的三阶段研究路线图。
 
 ---
 
@@ -101,15 +125,44 @@ flowchart TB
     style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
+<div align="center">
+  <img src="assets/paper/fig2_architecture.png" alt="视觉推理统一决策论框架 (Paper Figure 2)" width="96%">
+  <p><sub><i><b>论文图 2（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>，第 2 节）.</b> 主动感知推断闭环与率–失真–计算统一目标 $\mathcal{J}(\theta; \boldsymbol{\lambda})$，将五大研究前沿统一为五个可组合的设计维度。</i></sub></p>
+
+  <img src="assets/paper/fig3_computational_graph.png" alt="五大视觉推理范式的对齐计算图解剖 (Paper Figure 3)" width="96%">
+  <p><sub><i><b>论文图 3（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>，第 2 节）.</b> 锚定 RLVR、潜空间推理、智能体视觉、双系统长视频与高效视觉推理五大范式的横向对齐计算图解剖。</i></sub></p>
+</div>
+
+<details>
+<summary><b>🖼️ 展开查看更多论文核心机理与路线图插图：前端编码瓶颈、反事实合成飞轮、RLVR/剪枝算子演进与 2026–2028+ 路线图（图 6–9）</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/paper/fig6_pre_encoder.png" alt="前端视觉编码感知瓶颈 (Paper Figure 6)" width="94%">
+  <p><sub><i><b>论文图 6（第 4 节）.</b> 前端视觉编码瓶颈：全局图文池化对比密集空间编码器，以及 AnyRes 跨块切图接缝断裂对比原生动态分辨率 2D-RoPE ViT。</i></sub></p>
+
+  <img src="assets/paper/fig7_data_flywheel.png" alt="程序化反事实合成与可验证数据飞轮 (Paper Figure 7)" width="94%">
+  <p><sub><i><b>论文图 7（第 4 节）.</b> 程序化合成与反事实数据飞轮（驱动 $I(y^*; q) \approx 0$）及程序化代码渲染、可执行 OS/DOM 沙盒、感知逆向合成三大可验证内核。</i></sub></p>
+
+  <img src="assets/paper/fig8_operators.png" alt="多模态 RLVR 优势算子与视觉词元剪枝算子三代演进 (Paper Figure 8)" width="94%">
+  <p><sub><i><b>论文图 8（第 4、8 节）.</b> （A）多模态 RLVR 优势估计器三代演进（纯结果 GRPO → 反事实锚定 → 词元级与关系 PRM 信用）；（B）视觉词元剪枝算子三代演进（注意力显著性 → 相关性–多样性 → 因果输出保真）。</i></sub></p>
+
+  <img src="assets/paper/fig9_roadmap.png" alt="2026–2028+ 三阶段条件门控研究路线图 (Paper Figure 9)" width="94%">
+  <p><sub><i><b>论文图 9（第 10 节）.</b> 以六大可证伪开放问题（<code>OP1–OP6</code>）锚定的三阶段条件门控研究路线图（2026–2028+）。</i></sub></p>
+</div>
+
+</details>
+
 ### 分支定位与收录概览
 
 | 研究分支 (Research Track) | 核心科学问题与典型机制 | 专题综述文档 | 奠基文献 | 文档收录 |
 | :-- | :-- | :-- | --: | --: |
-| 🧠 **Latent Visual Reasoning**<br/>潜在视觉推理 | 绕开离散语言解码瓶颈，以连续隐状态、可学习隐 Token 或视觉中间态承载推理过程 | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 5 篇 | <!--STATS:cat_latent-visual-reasoning-->77<!--/STATS:cat_latent-visual-reasoning--> 篇 |
-| 🤖 **Agentic Vision**<br/>智能体视觉 | 将视觉感知嵌入多轮感知–行动闭环，涵盖 GUI/Computer-Use 智能体、主动缩放与视觉工具调用 | [agentic-vision.md](docs/agentic-vision.md) | 6 篇 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> 篇 |
-| 🎬 **Video Reasoning**<br/>视频推理 | 面向长程视频的跨帧因果推理、细粒度时序定位、关键帧主动检索与流式记忆管理 | [video-reasoning.md](docs/video-reasoning.md) | 6 篇 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
-| 🌐 **Multimodal Reasoning**<br/>多模态推理底座 | 视觉–语言推理的共性基础：RLVR/GRPO 训练、过程监督、测试时扩展、学科级评测与全模态建模 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 5 篇 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
-| ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 3 篇 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
+| 🧠 **Latent Visual Reasoning**<br/>潜在视觉推理 | 绕开离散语言解码瓶颈，以连续隐状态、可学习隐 Token 或视觉中间态承载推理过程 | [latent-visual-reasoning.md](docs/latent-visual-reasoning.md) | 8 篇 | <!--STATS:cat_latent-visual-reasoning-->77<!--/STATS:cat_latent-visual-reasoning--> 篇 |
+| 🤖 **Agentic Vision**<br/>智能体视觉 | 将视觉感知嵌入多轮感知–行动闭环，涵盖 GUI/Computer-Use 智能体、主动缩放与视觉工具调用 | [agentic-vision.md](docs/agentic-vision.md) | 11 篇 | <!--STATS:cat_agentic-vision-->200<!--/STATS:cat_agentic-vision--> 篇 |
+| 🎬 **Video Reasoning**<br/>视频推理 | 面向长程视频的跨帧因果推理、细粒度时序定位、关键帧主动检索与流式记忆管理 | [video-reasoning.md](docs/video-reasoning.md) | 9 篇 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
+| 🌐 **Multimodal Reasoning**<br/>多模态推理底座 | 视觉–语言推理的共性基础：RLVR/GRPO 训练、过程监督、测试时扩展、学科级评测与全模态建模 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 篇 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
+| ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 篇 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
 
 > 各专题文档单表默认展示最近 **200** 篇高相关度文献（按提交日期倒序）；历史归档全量数据保留于 [`data/papers.json`](data/papers.json)。
 
@@ -117,7 +170,7 @@ flowchart TB
 
 ## 核心奠基文献速览
 
-下表精选各分支中定义研究范式或评测标准的里程碑工作（完整 25 篇奠基清单均由 `scripts/seed_classics.py` 按 arXiv ID 自动校验元数据，杜绝死链与条目漂移）：
+下表精选各分支中定义研究范式或评测标准的里程碑工作（完整 **48 篇** 2023–2025 奠基清单详见 [`config/taxonomy.yml`](config/taxonomy.yml) 与论文 [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)，均由 `scripts/seed_classics.py` 按 arXiv ID 自动校验元数据，杜绝死链与条目漂移）：
 
 | 研究分支 | 代表性里程碑文献 | arXiv | 核心学术贡献 |
 | :-- | :-- | :-- | :-- |
@@ -133,7 +186,7 @@ flowchart TB
 | ⚡ Efficient | **Learning to Stop Overthinking at Test Time** | [2502.10954](https://arxiv.org/abs/2502.10954) | 针对推理模型测试时冗余思考提出自适应早停与预算治理机制 |
 
 <details>
-<summary><b>展开查看全部 25 篇 arXiv 校验奠基文献索引</b></summary>
+<summary><b>展开查看 25 篇早期代表性奠基文献索引（完整 48 篇 2023–2025 奠基集见各 <code>docs/*.md</code> 与 <code>config/taxonomy.yml</code>）</b></summary>
 
 - **🧠 Latent Visual Reasoning**（见 [专题文档](docs/latent-visual-reasoning.md)）
   - [2412.06769](https://arxiv.org/abs/2412.06769) — *Training Large Language Models to Reason in a Continuous Latent Space (Coconut)*
@@ -192,6 +245,21 @@ flowchart TB
 
 </div>
 
+<details>
+<summary><b>📊 展开查看论文冻结快照（<code>commit 6f16e81</code>）文献计量与开源生态审计插图（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a> 图 4–5）</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="assets/paper/fig4_bibliometrics.png" alt="月度文献增速与 5x6 arXiv 跨学科分层结构 (Paper Figure 4)" width="95%">
+  <p><sub><i><b>论文图 4（第 3 节）.</b> （a）2026 年 6–10 月完整自然月发文动态（原始增长 $2.03\times$，arXiv 归一化增长 $1.55\times$）；（b）$5 \times 6$ 赛道 $\times$ 主学科分层检验（$\chi^2 = 254.15$，Cramér's $V = 0.253$，具身机器人 <code>cs.RO</code> 在潜空间占 14.1%、高效推理占 8.5%）。</i></sub></p>
+
+  <img src="assets/paper/fig5_ecosystem.png" alt="开源 Star 集中度与入库代码元数据占比 (Paper Figure 5)" width="95%">
+  <p><sub><i><b>论文图 5（第 3 节）.</b> （a）各赛道论文占比（$\mathrm{HHI}_{\mathrm{papers}} = 0.239$）对比 GitHub Star 占比（$\mathrm{HHI}_{\mathrm{stars}} = 0.551$，$\mathrm{Gini} = 0.798$），揭示智能体视觉（70.2% Star）与潜空间 + 高效推理（合计仅 0.59%）的基础设施断层；（b）入库代码链接与 HF Daily 推荐率描述性分布。</i></sub></p>
+</div>
+
+</details>
+
 ### 关键文献计量观察
 
 - **底座方向呈现显著规模聚集效应**：*Multimodal Reasoning* 约占全库文献的三分之一。RLVR/GRPO 强化学习后训练、多学科基准评测及全模态统一建模具有高度共性与复用价值，构成了当前研究产出最密集的基础层。
@@ -204,6 +272,7 @@ flowchart TB
 
 | 研究场景 | 推荐入口 | 说明 |
 | :-- | :-- | :-- |
+| **系统研读旗舰论文** | [📄 **arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)（[arXiv PDF](https://arxiv.org/pdf/2612.20089) · [英文 PDF](assets/paper/visual-reasoning-roadmap-en.pdf) · [中文 PDF](assets/paper/visual-reasoning-roadmap-zh.pdf)） | 49 页统一决策论框架、形式化失效机理证明、1,039 篇论文 + 127 个开源库审计与 2026–2028+ 路线图 |
 | **每周前沿速览** | [📬 自动周报 (`docs/digest.md`)](docs/digest.md) | 汇总近 7 日新发布预印本（按研究分支分组）与高增速开源项目 |
 | **分支系统入门** | 上方五篇专题文档 (`docs/*.md`) | 每篇均包含问题背景、方法谱系表、核心矛盾分析、阅读路径与 arXiv 校验奠基清单 |
 | **开源生态监测** | [🚀 项目雷达 (`docs/projects.md`)](docs/projects.md) | 基于每日 Star 快照按 7 日/30 日增速排序，标注主要编程语言与分支归属 |
@@ -231,7 +300,7 @@ awesome-visual-reasoning/
 │   ├── efficient-visual-reasoning.md # 专题 5：视觉推理效率
 │   ├── projects.md                   # GitHub 开源项目流速雷达榜
 │   └── digest.md                     # 自动生成的周度前沿简报
-├── assets/                           # 自动生成的浅色/深色双主题矢量 SVG 图表与 Sparkline
+├── assets/                           # 自动生成的浅色/深色矢量 SVG、Sparkline、论文高清插图与中英编译版 PDF
 ├── scripts/                          # 零重依赖自动化管线（仅依赖 requests + PyYAML）
 └── .github/workflows/track.yml       # 每日 01:30 UTC 定时同步与校验工作流
 ```
@@ -395,15 +464,30 @@ categories:
 
 ## 学术引用
 
-如果本项目的分类体系、文献整理或自动化追踪管线对您的研究、综述撰写或文献调研有所帮助，欢迎按如下格式引用：
+如果我们的统一决策论框架、研究路线图、实证语料审计或自动化追踪管线对您的研究有所帮助，欢迎引用我们的论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）：
+
+```bibtex
+@article{lin2026visualreasoning,
+  title         = {Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap},
+  author        = {Xu Lin and Zhifeng Shen and Weifu Fu and Jinlong Peng and Zixu Wang and Zehai Niu and Yanfei Zhang and Ming Ma and Ruilin Yao and Haoran Xu and Zixiang Wang and Chonghan Liu and Yunhang Shen and Xiawu Zheng and Yong Liu},
+  journal       = {arXiv preprint arXiv:2612.20089},
+  year          = {2026},
+  eprint        = {2612.20089},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.20089}
+}
+```
+
+如需单独引用本持续更新的开源文献追踪仓库：
 
 ```bibtex
 @misc{linxu2026awesomevisualreasoning,
-  author       = {LinXu},
-  title        = {Awesome Visual Reasoning: A Continuously Updated Taxonomy, Literature Survey, and Open-Source Tracker},
+  author       = {Xu Lin and Collaborators},
+  title        = {Awesome Visual Reasoning: A Continuously Updated Taxonomy, Literature Corpus, and Open-Source Radar},
   year         = {2026},
   howpublished = {\url{https://github.com/isLinXu/awesome-visual-reasoning}},
-  note         = {Accessed: 2026}
+  note         = {Companion repository for arXiv:2612.20089}
 }
 ```
 

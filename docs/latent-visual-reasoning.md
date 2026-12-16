@@ -8,7 +8,10 @@
   <img src="../assets/spark-latent-visual-reasoning-light.svg" alt="Latent Visual Reasoning 近 12 周论文发布趋势">
 </picture>
 
-[← 返回总览](../README.md) · [智能体视觉 →](agentic-vision.md)
+[← 返回总览](../README.md) · [📄 论文第 5 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [智能体视觉 →](agentic-vision.md)
+
+> [!TIP]
+> **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 5）**：本分支在论文第 5 节中被形式化为内部**状态几何轴（$\mathcal{Z} \in \{\mathcal{V}^*, \mathbb{R}^d, \mathcal{F}\}$）**，建立了离散词元顶层反馈带宽与无锚定连续表征坍缩之间的结构权衡（*Proposition 5.1*），并梳理六大潜推理谱系、四大因果忠实性审计机制与 10–50 Hz 具身 VLA 世界–动作模型（参见论文图 3(b)）。
 
 ---
 
@@ -190,4 +193,4 @@
 
 ---
 
-[← 返回总览](../README.md) · [智能体视觉 →](agentic-vision.md)
+[← 返回总览](../README.md) · [📄 论文第 5 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [智能体视觉 →](agentic-vision.md)

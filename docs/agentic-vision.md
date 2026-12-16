@@ -8,7 +8,10 @@
   <img src="../assets/spark-agentic-vision-light.svg" alt="Agentic Vision 近 12 周论文发布趋势">
 </picture>
 
-[← 潜在视觉推理](latent-visual-reasoning.md) · [返回总览](../README.md) · [视频推理 →](video-reasoning.md)
+[← 潜在视觉推理](latent-visual-reasoning.md) · [返回总览](../README.md) · [📄 论文第 6 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [视频推理 →](video-reasoning.md)
+
+> [!TIP]
+> **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 6）**：本分支在论文第 6 节中被形式化为**外部策略与动作轴（$\pi_{\theta_{\mathrm{pol}}}, \mathcal{A}$）**，基于单步短视信息价值（EVSI）刻画何时应当触发缩放、裁剪、工具或 GUI 交互及“显–隐对偶性”，并系统探讨可验证 GUI RL 沙盒、异步界面漂移与视觉提示注入安全（参见论文图 2 与图 3(c)）。
 
 ---
 
@@ -297,4 +300,4 @@
 
 ---
 
-[← 潜在视觉推理](latent-visual-reasoning.md) · [返回总览](../README.md) · [视频推理 →](video-reasoning.md)
+[← 潜在视觉推理](latent-visual-reasoning.md) · [返回总览](../README.md) · [📄 论文第 6 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [视频推理 →](video-reasoning.md)

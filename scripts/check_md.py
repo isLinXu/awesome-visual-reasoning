@@ -75,7 +75,7 @@ def check_markers(path: Path) -> List[str]:
     return errors
 
 
-IMG_RE = re.compile(r'(?:src|srcset)="([^"]+\.svg)"')
+IMG_RE = re.compile(r'(?:src|srcset)="([^"]+\.(?:svg|png|jpg|jpeg|webp))"')
 PICTURE_RE = re.compile(r"<picture>(.*?)</picture>", re.S)
 
 

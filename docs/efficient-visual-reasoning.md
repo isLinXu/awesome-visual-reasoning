@@ -8,7 +8,22 @@
   <img src="../assets/spark-efficient-visual-reasoning-light.svg" alt="Efficient Visual Reasoning 近 12 周论文发布趋势">
 </picture>
 
-[← 多模态推理底座](multimodal-reasoning.md) · [返回总览](../README.md)
+[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [返回总览](../README.md)
+
+> [!TIP]
+> **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 8）**：本分支在论文第 8 节中被形式化为**率–失真–计算帕累托前沿轴（$\Phi_{\theta_{\mathrm{vis}}}, T^*, \boldsymbol{\lambda}$）**，给出了固定感知下单步认知过度思考与早停阈值（*Lemma 8.1*）、主动感知破局充分条件（*Corollary 8.1*）、三代视觉词元剪枝算子演进（图 8）及耦合三维测试期算力分配模型（$(B_{\mathrm{vis}}^{(k)}, T_k, K)$）。
+
+<details>
+<summary><b>🖼️ 展开查看本赛道论文机理插图：RLVR 优势算子与三代视觉词元剪枝算子演进（图 8）</b></summary>
+
+<br/>
+
+<div align="center">
+  <img src="../assets/paper/fig8_operators.png" alt="多模态 RLVR 优势算子与三代视觉词元剪枝算子对比 (Paper Figure 8)" width="94%">
+  <p><sub><i><b>论文图 8（<a href="https://arxiv.org/abs/2612.20089">arXiv:2612.20089</a>，第 4、8 节）.</b> （A）多模态 RLVR 优势算子三代演进；（B）视觉词元剪枝算子从交叉注意力显著性、相关性–多样性覆盖到因果输出保真的三代演进。</i></sub></p>
+</div>
+
+</details>
 
 ---
 
@@ -249,4 +264,4 @@
 
 ---
 
-[← 多模态推理底座](multimodal-reasoning.md) · [返回总览](../README.md)
+[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [返回总览](../README.md)

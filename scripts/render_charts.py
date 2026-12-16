@@ -32,7 +32,7 @@ from common import DATA, DOCS, ROOT, load_config, log, read_json, write_if_chang
 ASSETS = ROOT / "assets"
 
 # ── 配色 ──────────────────────────────────────────────────────────────────────
-# 五个赛道各一色：紫=抽象隐空间，蓝=行动，橙=时间，青=地基，绿=效率。
+# 六个赛道各一色：紫=抽象隐空间，蓝=行动，橙=时间，青=地基，绿=效率，玫红=System-1快决策。
 # 都取中等明度高饱和，浅色/深色底上都能读。
 TRACK_COLORS = {
     "latent-visual-reasoning": "#8B5CF6",
@@ -40,6 +40,7 @@ TRACK_COLORS = {
     "video-reasoning": "#F59E0B",
     "multimodal-reasoning": "#06B6D4",
     "efficient-visual-reasoning": "#10B981",
+    "vision-jev": "#F43F5E",
 }
 
 THEMES = {
@@ -320,10 +321,11 @@ def render_trend(theme_name: str, theme: Dict[str, str], d: Dict[str, Any]) -> s
 
     # 图例（右上）
     lx = W - right
+    legend_gap = 12 if len(d["order"]) >= 6 else 16
     for tid in reversed(d["order"]):
         label = d["names"].get(tid, tid)
-        w = text_width(label, 11) + 22
-        lx -= w + 16
+        w = text_width(label, 11) + 20
+        lx -= w + legend_gap
         out.append(f'<rect x="{lx:.1f}" y="28" width="9" height="9" rx="2" '
                    f'fill="{TRACK_COLORS.get(tid, theme["muted"])}"/>')
         out.append(f'<text x="{lx + 14:.1f}" y="36" font-size="11" fill="{theme["muted"]}">'

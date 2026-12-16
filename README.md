@@ -46,10 +46,10 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,178<!--/STATS:papers-->** | **<!--STATS:papers_new-->+48<!--/STATS:papers_new-->** | **<!--STATS:repos-->134<!--/STATS:repos-->** | **<!--STATS:stars-->369,048<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-15<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,206<!--/STATS:papers-->** | **<!--STATS:papers_new-->+42<!--/STATS:papers_new-->** | **<!--STATS:repos-->148<!--/STATS:repos-->** | **<!--STATS:stars-->369,943<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
 
 > [!NOTE]
-> This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning over visual evidence**. Organized around four primary paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
+> This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
 
 ---
 
@@ -82,6 +82,7 @@ Multimodal Large Language Models (MLLMs / VLMs) are undergoing a fundamental par
 3. **Long-Horizon Temporal Dependencies & Context Explosion → Video Reasoning**: Moves beyond short-clip video QA toward temporal event grounding, cross-frame causal inference, streaming online memory compression, and long-context video modeling.
 4. **Reasoning Emergence & Cross-Modal Generalization → Multimodal Reasoning Foundations**: Establishes the shared training and evaluation substrate—encompassing RL with Verifiable Rewards (RLVR / GRPO), Process Reward Models (PRMs), test-time compute scaling, multi-discipline benchmarks, and omni-modal unified architectures.
 5. **Compute Complexity & Token Budget Constraints (Cross-Cutting) → Efficient Visual Reasoning**: Mitigates visual token redundancy and test-time overthinking via visual token pruning/merging, dynamic resolution allocation, and adaptive thinking-budget control.
+6. **Autoregressive Decode Overhead in Structured Decisions → Vision-Jev (System-1 Visual Decision Models)**: Bypasses free-form token-by-token decoding ($T_{\mathrm{decode}} = 0$) by reading calibrated candidate probabilities, booleans, scores, or spatial/temporal pointers directly from a shared visual prefix KV-cache, while routing high-uncertainty queries to System-2 deliberation.
 
 By pairing a **declarative research taxonomy** with a **reproducible three-stage scoring pipeline**, this repository maps cross-disciplinary literature onto a unified coordinate system for side-by-side comparison and longitudinal tracking.
 
@@ -93,7 +94,7 @@ By pairing a **declarative research taxonomy** with a **reproducible three-stage
 flowchart TB
     F["🌐 Multimodal Reasoning Foundations<br/>RLVR · GRPO · Process Reward Models (PRM)<br/>Test-Time Scaling · Omni-Modal Architectures"]
 
-    subgraph Core ["Core Visual Reasoning Paradigms"]
+    subgraph Core ["Core System-2 Visual Reasoning Paradigms"]
         direction LR
         L["🧠 Latent Visual Reasoning<br/>Continuous hidden states<br/>Supervised latent tokens<br/>Visual intermediate states"]
         A["🤖 Agentic Vision<br/>Active perception loops<br/>GUI / computer-use agents<br/>Visual tool invocation"]
@@ -103,24 +104,32 @@ flowchart TB
         A <-->|"Active ↔ Temporal"| V
     end
 
-    E["⚡ Efficient Visual Reasoning (Cross-Cutting Axis)<br/>Visual Token Pruning / Merging · Dynamic Resolution<br/>Thinking Budget Control · Adaptive Early Stopping"]
+    subgraph Budget ["Compute-Optimal & System-1 Fast Decision Axes"]
+        direction LR
+        E["⚡ Efficient Visual Reasoning<br/>Visual Token Pruning / Merging · Dynamic Resolution<br/>Thinking Budget Control · Adaptive Early Stopping"]
+        J["🎯 Vision-Jev (System-1 Decision Models)<br/>Shared Visual Prefix · Prefill-Only Typed Heads<br/>Calibrated Probabilities · Spatial/Temporal Pointers"]
+        E <-->|"Budget-gated System-2 ↔ System-1 routing"| J
+    end
 
     F -->|"Shared training paradigms · reward signals · benchmarks"| Core
-    Core -->|"Shared visual token / test-time compute bottleneck"| E
+    Core -->|"Shared visual token & fast–slow compute allocation"| Budget
 
     classDef foundation fill:#ECFEFF,stroke:#06B6D4,stroke-width:2px,color:#0F172A
     classDef latent fill:#F5F3FF,stroke:#8B5CF6,stroke-width:2px,color:#0F172A
     classDef agentic fill:#EFF6FF,stroke:#3B82F6,stroke-width:2px,color:#0F172A
     classDef video fill:#FFFBEB,stroke:#F59E0B,stroke-width:2px,color:#0F172A
     classDef efficient fill:#ECFDF5,stroke:#10B981,stroke-width:2px,color:#0F172A
+    classDef jev fill:#FFF1F2,stroke:#F43F5E,stroke-width:2px,color:#0F172A
 
     class F foundation
     class L latent
     class A agentic
     class V video
     class E efficient
+    class J jev
 
     style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style Budget fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 <div align="center">
@@ -161,6 +170,7 @@ flowchart TB
 | 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 9 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
 | 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
 | ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> |
+| 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video pointer heads | [vision-jev.md](docs/vision-jev.md) | 8 | <!--STATS:cat_vision-jev-->32<!--/STATS:cat_vision-jev--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
 
@@ -168,7 +178,7 @@ flowchart TB
 
 ## Curated Foundational Literature
 
-The table below highlights representative landmark works that defined paradigms or evaluation protocols across the five tracks. All **48** foundational milestones (`2023–2025`, archived in [`config/taxonomy.yml`](config/taxonomy.yml) and analyzed in [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)) are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
+The table below highlights representative landmark works that defined paradigms or evaluation protocols across the tracked fronts. All **48** core foundational milestones (`2023–2025`, analyzed in [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)) together with **8** representative `2026` **Vision-Jev** milestones (archived in [`config/taxonomy.yml`](config/taxonomy.yml)) are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
 
 | Track | Representative Milestone Paper | arXiv | Key Scientific Contribution |
 | :-- | :-- | :-- | :-- |
@@ -182,6 +192,8 @@ The table below highlights representative landmark works that defined paradigms 
 | 🌐 Multimodal | **BLINK**: Multimodal LLMs Can See but Not Perceive | [2404.12390](https://arxiv.org/abs/2404.12390) | Diagnostic analysis revealing core visual perception deficits despite strong linguistic priors |
 | ⚡ Efficient | **FastV**: An Image is Worth 1/2 Tokens After Layer 2 | [2403.06764](https://arxiv.org/abs/2403.06764) | Exposed extreme attention sparsity over visual tokens in deep layers, enabling plug-and-play pruning |
 | ⚡ Efficient | **Learning to Stop Overthinking at Test Time** | [2502.10954](https://arxiv.org/abs/2502.10954) | Introduced adaptive test-time early stopping to curb redundant reasoning chains |
+| 🎯 Vision-Jev | **Visual Jev**: Accurate and Efficient Decisions from Shared Visual Context | [2609.25845](https://arxiv.org/abs/2609.25845) | Pioneered shared visual prefix + parallel masked query suffixes for calibrated prefill-only visual decisions |
+| 🎯 Vision-Jev | **VideoJev**: System One Model for Video Understanding and Interaction | [2610.18615](https://arxiv.org/abs/2610.18615) | Unified autoregressive-free video temporal grounding and multiple-choice QA with cache reuse |
 
 <details>
 <summary><b>Expand curated index of 25 early foundational papers (full 48-paper 2023–2025 set in <code>docs/*.md</code> &amp; <code>config/taxonomy.yml</code>)</b></summary>
@@ -216,6 +228,11 @@ The table below highlights representative landmark works that defined paradigms 
   - [2403.06764](https://arxiv.org/abs/2403.06764) — *An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models*
   - [2403.15388](https://arxiv.org/abs/2403.15388) — *LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models*
   - [2502.10954](https://arxiv.org/abs/2502.10954) — *Learning to Stop Overthinking at Test Time*
+- **🎯 Vision-Jev · System-1 Visual Decision Models** (see [track survey](docs/vision-jev.md))
+  - [2609.25845](https://arxiv.org/abs/2609.25845) — *Visual Jev: Accurate and Efficient Decisions from Shared Visual Context*
+  - [2610.18615](https://arxiv.org/abs/2610.18615) — *VideoJev: System One Model for Video Understanding and Interaction*
+  - [2610.37732](https://arxiv.org/abs/2610.37732) — *ThinkJev: One Thought, Every Budget for Calibrated Typed Decisions*
+  - [2611.35786](https://arxiv.org/abs/2611.35786) — *GUI-JEV: Grounded Action Selection for Fast GUI Automation*
 
 </details>
 
@@ -236,10 +253,10 @@ All visualizations below are rendered programmatically as theme-adaptive vector 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/distribution-dark.svg">
-  <img src="assets/distribution-light.svg" alt="Figure 2: Cumulative corpus volume and share across the five research tracks">
+  <img src="assets/distribution-light.svg" alt="Figure 2: Cumulative corpus volume and share across the tracked research paradigms">
 </picture>
 
-<p><sub><i>Figure 2. Cumulative publication volume and relative distribution across the five tracked paradigms.</i></sub></p>
+<p><sub><i>Figure 2. Cumulative publication volume and relative distribution across the tracked paradigms.</i></sub></p>
 
 </div>
 
@@ -296,6 +313,7 @@ awesome-visual-reasoning/
 │   ├── video-reasoning.md            # Track 3: Video Reasoning
 │   ├── multimodal-reasoning.md       # Track 4: Multimodal Reasoning Foundations
 │   ├── efficient-visual-reasoning.md # Track 5: Efficient Visual Reasoning
+│   ├── vision-jev.md                 # Track 6: Vision-Jev (System-1 Visual Decision Models)
 │   ├── projects.md                   # Open-source star velocity leaderboard
 │   └── digest.md                     # Automatically generated weekly digest
 ├── assets/                           # Auto-rendered light/dark vector SVGs, sparklines, paper figures & compiled EN/ZH PDFs

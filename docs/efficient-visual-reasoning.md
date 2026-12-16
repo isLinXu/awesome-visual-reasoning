@@ -8,7 +8,7 @@
   <img src="../assets/spark-efficient-visual-reasoning-light.svg" alt="Efficient Visual Reasoning 近 12 周论文发布趋势">
 </picture>
 
-[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [返回总览](../README.md)
+[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [Vision-Jev →](vision-jev.md) · [返回总览](../README.md)
 
 > [!TIP]
 > **配套论文深读（[arXiv:2612.20089](https://arxiv.org/abs/2612.20089) · Section 8）**：本分支在论文第 8 节中被形式化为**率–失真–计算帕累托前沿轴（$\Phi_{\theta_{\mathrm{vis}}}, T^*, \boldsymbol{\lambda}$）**，给出了固定感知下单步认知过度思考与早停阈值（*Lemma 8.1*）、主动感知破局充分条件（*Corollary 8.1*）、三代视觉词元剪枝算子演进（图 8）及耦合三维测试期算力分配模型（$(B_{\mathrm{vis}}^{(k)}, T_k, K)$）。
@@ -264,4 +264,4 @@
 
 ---
 
-[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [返回总览](../README.md)
+[← 多模态推理底座](multimodal-reasoning.md) · [📄 论文第 8 节 (arXiv:2612.20089)](https://arxiv.org/abs/2612.20089) · [Vision-Jev →](vision-jev.md) · [返回总览](../README.md)

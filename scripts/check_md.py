@@ -30,10 +30,10 @@ def check_tables(path: Path) -> List[str]:
     def flush() -> None:
         if len(block) < 2:
             return
-        widths = {row.count("|") for row in block}
+        widths = {len(re.findall(r"(?<!\\)\|", row)) for row in block}
         if len(widths) > 1:
             errors.append(
-                f"{path.name}:{start_line} 表格列数不一致（出现 {sorted(widths)} 种竖线数量）"
+                f"{path.name}:{start_line} 表格列数不一致（出现 {sorted(widths)} 种未转义竖线数量）"
             )
 
     for i, line in enumerate(lines, 1):

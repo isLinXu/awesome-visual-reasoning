@@ -48,10 +48,10 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,178<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+48<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->134<!--/STATS:repos-->** 个 | **<!--STATS:stars-->369,048<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-15<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,206<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+42<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->148<!--/STATS:repos-->** 个 | **<!--STATS:stars-->369,943<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
 
 > [!NOTE]
-> 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条主干研究分支与一条横切**视觉推理效率**维度，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
+> 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理与校准快决策**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条 System-2 主干研究分支，以及横切**视觉推理效率**维度与新兴 **Vision-Jev（系统 1 视觉决策模型）** 专题，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
 
 ---
 
@@ -84,6 +84,7 @@
 3. **长程时序依赖与上下文膨胀 → 视频推理（Video Reasoning）**：超越静态或短片段视频问答，聚焦事件时序定位、跨帧因果推演、流式在线记忆压缩与长上下文视频建模。
 4. **推理能力涌现与范式泛化 → 多模态推理底座（Multimodal Reasoning）**：围绕可验证奖励强化学习（RLVR）、过程奖励建模（PRM）、测试时计算扩展（Test-Time Scaling）及全模态（Omni-Modal）统一架构，为上层范式提供共性训练与评测基座。
 5. **计算复杂度与推理预算约束（横切维度） → 视觉推理效率（Efficient Visual Reasoning）**：针对高分辨率与长视频引入的视觉 Token 冗余及测试时过度思考（Overthinking）现象，研究视觉 Token 剪枝/归并、动态分辨率分配与自适应思考预算控制。
+6. **受控判别任务的自回归解码冗余 → Vision-Jev（系统 1 视觉决策模型）**：跳过自由文本逐词自回归解码（$T_{\mathrm{decode}} = 0$），在共享视觉前缀 KV-Cache 上通过校准类型化决策头直接输出运行时候选概率、布尔判定、标量评分或 GUI/视频时空指针，并按误差预算与 System-2 慢思考协同路由。
 
 本项目通过**可配置的分类体系（Taxonomy）与三阶段加权评分管线**，将跨学科分散文献映射至统一坐标系下，便于研究者开展跨范式的横向比较、方法谱系梳理与前沿趋势监测。
 
@@ -95,7 +96,7 @@
 flowchart TB
     F["🌐 多模态推理底座 · Multimodal Reasoning<br/>RLVR / GRPO · 过程奖励模型 (PRM)<br/>测试时计算扩展 · Omni-Modal 统一架构"]
 
-    subgraph Core ["核心视觉推理范式"]
+    subgraph Core ["核心 System-2 视觉推理范式"]
         direction LR
         L["🧠 潜在视觉推理<br/>Latent Visual Reasoning<br/>连续隐状态 · 隐 Token<br/>视觉中间态推理"]
         A["🤖 智能体视觉<br/>Agentic Vision<br/>主动感知闭环 · GUI 交互<br/>视觉工具调用"]
@@ -105,24 +106,32 @@ flowchart TB
         A <-->|"主动检索 ↔ 时序"| V
     end
 
-    E["⚡ 视觉推理效率 · Efficient Visual Reasoning（横切约束）<br/>视觉 Token 剪枝与归并 · 动态分辨率<br/>Thinking Budget 控制 · 自适应早停"]
+    subgraph Budget ["计算最优与 System-1 快决策维度"]
+        direction LR
+        E["⚡ 视觉推理效率 · Efficient Visual Reasoning<br/>视觉 Token 剪枝与归并 · 动态分辨率<br/>Thinking Budget 控制 · 自适应早停"]
+        J["🎯 Vision-Jev · 系统 1 视觉决策模型<br/>共享视觉前缀 · 免解码类型化决策头<br/>校准候选概率 · 空间/时序指针直出"]
+        E <-->|"预算门控 System-2 ↔ System-1 协同路由"| J
+    end
 
     F -->|"提供共性训练范式 · 奖励信号 · 评测基座"| Core
-    Core -->|"共同受限于视觉 Token 与测试时计算预算"| E
+    Core -->|"共享视觉 Token 与快慢系统计算分配"| Budget
 
     classDef foundation fill:#ECFEFF,stroke:#06B6D4,stroke-width:2px,color:#0F172A
     classDef latent fill:#F5F3FF,stroke:#8B5CF6,stroke-width:2px,color:#0F172A
     classDef agentic fill:#EFF6FF,stroke:#3B82F6,stroke-width:2px,color:#0F172A
     classDef video fill:#FFFBEB,stroke:#F59E0B,stroke-width:2px,color:#0F172A
     classDef efficient fill:#ECFDF5,stroke:#10B981,stroke-width:2px,color:#0F172A
+    classDef jev fill:#FFF1F2,stroke:#F43F5E,stroke-width:2px,color:#0F172A
 
     class F foundation
     class L latent
     class A agentic
     class V video
     class E efficient
+    class J jev
 
     style Core fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
+    style Budget fill:transparent,stroke:#94A3B8,stroke-width:1.4px,stroke-dasharray: 5 4
 ```
 
 <div align="center">
@@ -163,6 +172,7 @@ flowchart TB
 | 🎬 **Video Reasoning**<br/>视频推理 | 面向长程视频的跨帧因果推理、细粒度时序定位、关键帧主动检索与流式记忆管理 | [video-reasoning.md](docs/video-reasoning.md) | 9 篇 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
 | 🌐 **Multimodal Reasoning**<br/>多模态推理底座 | 视觉–语言推理的共性基础：RLVR/GRPO 训练、过程监督、测试时扩展、学科级评测与全模态建模 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 篇 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
 | ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 篇 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
+| 🎯 **Vision-Jev**<br/>系统 1 视觉决策模型 | 共享视觉前缀 + 免自回归解码的类型化决策头：运行时候选集校准概率、布尔/打分及 GUI/视频指针直出 | [vision-jev.md](docs/vision-jev.md) | 8 篇 | <!--STATS:cat_vision-jev-->32<!--/STATS:cat_vision-jev--> 篇 |
 
 > 各专题文档单表默认展示最近 **200** 篇高相关度文献（按提交日期倒序）；历史归档全量数据保留于 [`data/papers.json`](data/papers.json)。
 
@@ -170,7 +180,7 @@ flowchart TB
 
 ## 核心奠基文献速览
 
-下表精选各分支中定义研究范式或评测标准的里程碑工作（完整 **48 篇** 2023–2025 奠基清单详见 [`config/taxonomy.yml`](config/taxonomy.yml) 与论文 [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)，均由 `scripts/seed_classics.py` 按 arXiv ID 自动校验元数据，杜绝死链与条目漂移）：
+下表精选各分支中定义研究范式或评测标准的里程碑工作（完整 **48 篇** 2023–2025 核心奠基清单详见论文 [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)，连同 **8 篇** 2026 **Vision-Jev** 代表作一并收录于 [`config/taxonomy.yml`](config/taxonomy.yml)，均由 `scripts/seed_classics.py` 按 arXiv ID 自动校验元数据，杜绝死链与条目漂移）：
 
 | 研究分支 | 代表性里程碑文献 | arXiv | 核心学术贡献 |
 | :-- | :-- | :-- | :-- |
@@ -184,6 +194,8 @@ flowchart TB
 | 🌐 Multimodal | **BLINK**: Multimodal LLMs Can See but Not Perceive | [2404.12390](https://arxiv.org/abs/2404.12390) | 诊断 VLM 底层视觉感知短板的经典实证分析 |
 | ⚡ Efficient | **FastV**: An Image is Worth 1/2 Tokens After Layer 2 | [2403.06764](https://arxiv.org/abs/2403.06764) | 揭示视觉 Token 在深层注意力中的高度稀疏性，开创即插即用剪枝 |
 | ⚡ Efficient | **Learning to Stop Overthinking at Test Time** | [2502.10954](https://arxiv.org/abs/2502.10954) | 针对推理模型测试时冗余思考提出自适应早停与预算治理机制 |
+| 🎯 Vision-Jev | **Visual Jev**: Accurate and Efficient Decisions from Shared Visual Context | [2609.25845](https://arxiv.org/abs/2609.25845) | 开创共享视觉前缀 + 批量掩码问题后缀并行的免解码校准视觉快决策范式 |
+| 🎯 Vision-Jev | **VideoJev**: System One Model for Video Understanding and Interaction | [2610.18615](https://arxiv.org/abs/2610.18615) | 免自回归解码统一视频时序片段定位与多选决策，支持跨轮视觉缓存复用 |
 
 <details>
 <summary><b>展开查看 25 篇早期代表性奠基文献索引（完整 48 篇 2023–2025 奠基集见各 <code>docs/*.md</code> 与 <code>config/taxonomy.yml</code>）</b></summary>
@@ -218,6 +230,11 @@ flowchart TB
   - [2403.06764](https://arxiv.org/abs/2403.06764) — *An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models*
   - [2403.15388](https://arxiv.org/abs/2403.15388) — *LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models*
   - [2502.10954](https://arxiv.org/abs/2502.10954) — *Learning to Stop Overthinking at Test Time*
+- **🎯 Vision-Jev · 系统 1 视觉决策模型**（见 [专题文档](docs/vision-jev.md)）
+  - [2609.25845](https://arxiv.org/abs/2609.25845) — *Visual Jev: Accurate and Efficient Decisions from Shared Visual Context*
+  - [2610.18615](https://arxiv.org/abs/2610.18615) — *VideoJev: System One Model for Video Understanding and Interaction*
+  - [2610.37732](https://arxiv.org/abs/2610.37732) — *ThinkJev: One Thought, Every Budget for Calibrated Typed Decisions*
+  - [2611.35786](https://arxiv.org/abs/2611.35786) — *GUI-JEV: Grounded Action Selection for Fast GUI Automation*
 
 </details>
 
@@ -238,10 +255,10 @@ flowchart TB
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/distribution-dark.svg">
-  <img src="assets/distribution-light.svg" alt="Figure 2: 五大研究分支的文献规模与结构占比分布">
+  <img src="assets/distribution-light.svg" alt="Figure 2: 各研究分支的文献规模与结构占比分布">
 </picture>
 
-<p><sub><i>Figure 2. 文献库内五大研究分支的累计收录数量与相对占比分布。</i></sub></p>
+<p><sub><i>Figure 2. 文献库内各研究分支的累计收录数量与相对占比分布。</i></sub></p>
 
 </div>
 
@@ -274,7 +291,7 @@ flowchart TB
 | :-- | :-- | :-- |
 | **系统研读旗舰论文** | [📄 **arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)（[arXiv PDF](https://arxiv.org/pdf/2612.20089) · [英文 PDF](assets/paper/visual-reasoning-roadmap-en.pdf) · [中文 PDF](assets/paper/visual-reasoning-roadmap-zh.pdf)） | 49 页统一决策论框架、形式化失效机理证明、1,039 篇论文 + 127 个开源库审计与 2026–2028+ 路线图 |
 | **每周前沿速览** | [📬 自动周报 (`docs/digest.md`)](docs/digest.md) | 汇总近 7 日新发布预印本（按研究分支分组）与高增速开源项目 |
-| **分支系统入门** | 上方五篇专题文档 (`docs/*.md`) | 每篇均包含问题背景、方法谱系表、核心矛盾分析、阅读路径与 arXiv 校验奠基清单 |
+| **分支系统入门** | 上方六篇专题文档 (`docs/*.md`) | 每篇均包含问题背景、方法谱系表、核心矛盾分析、阅读路径与 arXiv 校验奠基清单 |
 | **开源生态监测** | [🚀 项目雷达 (`docs/projects.md`)](docs/projects.md) | 基于每日 Star 快照按 7 日/30 日增速排序，标注主要编程语言与分支归属 |
 | **最新文献检索** | 各专题文档「最新论文」表格 | 按 arXiv 提交日期倒序排列，附标题直达链接、学科分区及开源代码/HF 标识 |
 | **迁移至其他领域** | [`config/taxonomy.yml`](config/taxonomy.yml) | 全声明式配置驱动，修改检索式、关键词权重与奠基 ID 即可构建新领域追踪库 |
@@ -298,6 +315,7 @@ awesome-visual-reasoning/
 │   ├── video-reasoning.md            # 专题 3：视频推理
 │   ├── multimodal-reasoning.md       # 专题 4：多模态推理底座
 │   ├── efficient-visual-reasoning.md # 专题 5：视觉推理效率
+│   ├── vision-jev.md                 # 专题 6：Vision-Jev（系统 1 视觉决策模型）
 │   ├── projects.md                   # GitHub 开源项目流速雷达榜
 │   └── digest.md                     # 自动生成的周度前沿简报
 ├── assets/                           # 自动生成的浅色/深色矢量 SVG、Sparkline、论文高清插图与中英编译版 PDF

@@ -178,8 +178,10 @@ def is_relevant(item: Dict[str, Any], category: Dict[str, Any]) -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser(description="跟踪 GitHub 多模态推理仓库")
     parser.add_argument("--top", type=int, default=60, help="写入文档的仓库数量")
+    parser.add_argument("--category", action="append", help="只抓取指定赛道的种子与搜索（可多次指定）")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--skip-search", action="store_true", help="只刷新种子仓库")
+    parser.add_argument("--skip-seeds", action="store_true", help="跳过种子直查，只跑搜索")
     parser.add_argument("--offline", action="store_true", help="不发请求，只用 data/repos.json 重渲染榜单")
     args = parser.parse_args()
 
@@ -217,11 +219,15 @@ def main() -> int:
             found[norm["full_name"]] = norm
         return True
 
+    wanted_cats = {c.lower() for c in args.category} if args.category else None
+
     # 1) 种子仓库（逐个精确校验）
     log("━━ 种子仓库校验 ━━" if not args.offline else "━━ 离线模式：跳过抓取，仅重渲染 ━━")
-    for seed in ([] if args.offline else config.get("github_seed", [])):
+    for seed in ([] if (args.offline or args.skip_seeds) else config.get("github_seed", [])):
         full_name = seed["full_name"]
         category = seed.get("category", "")
+        if wanted_cats is not None and category not in wanted_cats:
+            continue
         data = fetch_repo(full_name)
         if data is None:
             warn(f"种子仓库不可用，跳过: {full_name}")
@@ -235,9 +241,12 @@ def main() -> int:
     dropped = 0
     if not args.offline and not args.skip_search:
         for cat in config["categories"]:
+            if wanted_cats is not None and cat["id"] not in wanted_cats:
+                continue
+            cat_min_stars = int(cat.get("github_min_stars", min_stars))
             for query in cat.get("github_queries", []):
-                log(f"━━ 搜索 [{cat['id']}] {query} ━━")
-                items = search_repos(query, min_stars, per_query, pushed_after)
+                log(f"━━ 搜索 [{cat['id']}] (stars>={cat_min_stars}) {query} ━━")
+                items = search_repos(query, cat_min_stars, per_query, pushed_after)
                 if items is None:
                     warn(f"搜索失败/限流，跳过: {query}")
                     continue
@@ -258,11 +267,12 @@ def main() -> int:
         history = history[-keep_days:]
 
         first_seen = record.get("first_seen") or today_str
+        prev_cats = list(record.get("categories", []))
         record.update(repo)
         record["first_seen"] = first_seen
         record["last_seen"] = today_str
         record["history"] = history
-        record["categories"] = sorted(set(record.get("categories", [])))
+        record["categories"] = sorted(set(prev_cats + record.get("categories", [])))
         known[full_name] = record
 
     # 4) 计算增速并排序

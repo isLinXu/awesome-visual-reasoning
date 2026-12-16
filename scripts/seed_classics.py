@@ -81,6 +81,9 @@ def main() -> int:
     log(f"待校验 arXiv ID: {len(all_ids)} 个")
     meta = fetch_by_ids(all_ids)
     log(f"arXiv 返回有效记录: {len(meta)} 条\n")
+    if not meta:
+        warn("arXiv API 未返回数据，保留现有奠基表格不做覆盖")
+        return 0
 
     total = 0
     for cat in config["categories"]:

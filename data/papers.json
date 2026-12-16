@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:43:30Z",
+  "updated": "2026-12-16T09:09:57Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -1487,11 +1487,12 @@
       "first_seen": "2026-09-25"
     },
     "2609.30186": {
-      "title": "Jev-Mobile: Jev as an Executor for Mobile GUI Agents",
+      "title": "ScopeAct: Scoping Decision Models for Reliable Multi-Step Execution in Mobile GUI Agents",
       "published": "2026-09-24",
       "url": "https://arxiv.org/abs/2609.30186",
       "categories": [
-        "agentic-vision"
+        "agentic-vision",
+        "vision-jev"
       ],
       "score": 7.0,
       "primary_category": "cs.AI",
@@ -2701,9 +2702,10 @@
       "published": "2026-10-13",
       "url": "https://arxiv.org/abs/2610.18615",
       "categories": [
-        "video-reasoning"
+        "video-reasoning",
+        "vision-jev"
       ],
-      "score": 9.5,
+      "score": 12.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-10-13"
     },
@@ -8686,9 +8688,10 @@
       "published": "2026-10-27",
       "url": "https://arxiv.org/abs/2610.37732",
       "categories": [
-        "efficient-visual-reasoning"
+        "efficient-visual-reasoning",
+        "vision-jev"
       ],
-      "score": 3.0,
+      "score": 24.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-10-27"
     },
@@ -10974,9 +10977,10 @@
       "published": "2026-11-26",
       "url": "https://arxiv.org/abs/2611.35786",
       "categories": [
-        "agentic-vision"
+        "agentic-vision",
+        "vision-jev"
       ],
-      "score": 5.5,
+      "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-26"
     },
@@ -12959,6 +12963,314 @@
       "score": 4.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-12"
+    },
+    "2612.16507": {
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 21.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-10"
+    },
+    "2612.14465": {
+      "title": "VisualDecision: Stability of Visual Decision Models",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14465",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.13112": {
+      "title": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13112",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-08"
+    },
+    "2612.11416": {
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11416",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-07"
+    },
+    "2612.11604": {
+      "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11604",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-07"
+    },
+    "2612.07612": {
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07612",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.03252": {
+      "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03252",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-02"
+    },
+    "2612.01416": {
+      "title": "LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01416",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-01"
+    },
+    "2611.41318": {
+      "title": "ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41318",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-30"
+    },
+    "2611.30235": {
+      "title": "PixelOne: From Options to Pixels in a Single Forward for GUI Grounding",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30235",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2611.28924": {
+      "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28924",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 21.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-21"
+    },
+    "2611.37999": {
+      "title": "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.37999",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-21"
+    },
+    "2611.28535": {
+      "title": "Where the Image Sits: Vision-Text Order Bias in Jev",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28535",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-21"
+    },
+    "2611.25435": {
+      "title": "VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models",
+      "published": "2026-11-19",
+      "url": "https://arxiv.org/abs/2611.25435",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 24.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-11-19"
+    },
+    "2611.26557": {
+      "title": "MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models",
+      "published": "2026-11-19",
+      "url": "https://arxiv.org/abs/2611.26557",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-19"
+    },
+    "2611.02654": {
+      "title": "VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement",
+      "published": "2026-11-02",
+      "url": "https://arxiv.org/abs/2611.02654",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-02"
+    },
+    "2611.03360": {
+      "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
+      "published": "2026-11-02",
+      "url": "https://arxiv.org/abs/2611.03360",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-02"
+    },
+    "2610.40327": {
+      "title": "Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support",
+      "published": "2026-10-29",
+      "url": "https://arxiv.org/abs/2610.40327",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-29"
+    },
+    "2610.30963": {
+      "title": "ReDence: A Hybrid Agentic and System One Model Framework for Rapid, Evidence-Grounded Detection of Social Engineering Scams",
+      "published": "2026-10-22",
+      "url": "https://arxiv.org/abs/2610.30963",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-10-22"
+    },
+    "2610.25784": {
+      "title": "UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models",
+      "published": "2026-10-19",
+      "url": "https://arxiv.org/abs/2610.25784",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-19"
+    },
+    "2610.23804": {
+      "title": "Jarvis: Coordination Deserves a Brain of Its Own in Agentic Interactive Models",
+      "published": "2026-10-16",
+      "url": "https://arxiv.org/abs/2610.23804",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-10-16"
+    },
+    "2610.16967": {
+      "title": "Proactive Physical AI through Continuous Observation and Timely Intervention",
+      "published": "2026-10-12",
+      "url": "https://arxiv.org/abs/2610.16967",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-12"
+    },
+    "2612.23041": {
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "published": "2026-10-10",
+      "url": "https://arxiv.org/abs/2612.23041",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-10"
+    },
+    "2610.11316": {
+      "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
+      "published": "2026-10-08",
+      "url": "https://arxiv.org/abs/2610.11316",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-10-08"
+    },
+    "2610.09328": {
+      "title": "Visual Jev Rewards: Reference-Bound Verification for Multi-Subject Image Generation",
+      "published": "2026-10-07",
+      "url": "https://arxiv.org/abs/2610.09328",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-07"
+    },
+    "2610.02076": {
+      "title": "LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them",
+      "published": "2026-10-01",
+      "url": "https://arxiv.org/abs/2610.02076",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-10-01"
+    },
+    "2609.29283": {
+      "title": "From Text Decisions to Pixels: An Study of Jev-Style Visual Choice Model",
+      "published": "2026-09-24",
+      "url": "https://arxiv.org/abs/2609.29283",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 24.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-09-24"
+    },
+    "2609.25845": {
+      "title": "Visual Jev: Accurate and Efficient Decisions from Shared Visual Context",
+      "published": "2026-09-22",
+      "url": "https://arxiv.org/abs/2609.25845",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-22"
     }
   }
 }

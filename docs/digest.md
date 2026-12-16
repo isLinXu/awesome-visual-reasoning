@@ -1,25 +1,24 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-15**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-16**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 1,178 |
-| 文档内可浏览条目 | 847 |
-| 近 7 天新发布 | 48 |
-| 跟踪仓库 | 134 |
-| 跟踪仓库总 star | 369,048 |
+| 收录论文（全量库） | 1,206 |
+| 文档内可浏览条目 | 879 |
+| 近 7 天新发布 | 42 |
+| 跟踪仓库 | 148 |
+| 跟踪仓库总 star | 369,943 |
 
-## 🧠 Latent Visual Reasoning · 近 7 天新发布 3 篇
+## 🧠 Latent Visual Reasoning · 近 7 天新发布 2 篇
 
 - [LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving](https://arxiv.org/abs/2612.21471) · `2026-12-14` · score 6.0
 - [Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](https://arxiv.org/abs/2612.15943) · `2026-12-10` · score 7.5
-- [Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272) · `2026-12-08` · score 6.0
 
-## 🤖 Agentic Vision · 近 7 天新发布 14 篇
+## 🤖 Agentic Vision · 近 7 天新发布 12 篇
 
 - [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](https://arxiv.org/abs/2612.21689) · `2026-12-14` · score 5.5
 - [CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent](https://arxiv.org/abs/2612.20859) · `2026-12-13` · score 4.5
@@ -33,19 +32,16 @@
 - [Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents](https://arxiv.org/abs/2612.14957) · `2026-12-09` · score 7.5
 - [What You Type Is What Leaks: Privacy in Federated Training of GUI Agents](https://arxiv.org/abs/2612.15112) · `2026-12-09` · score 7.0
 - [AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?](https://arxiv.org/abs/2612.14340) · `2026-12-09` · score 4.5
-- …… 另有 2 篇，见 [docs/agentic-vision.md](agentic-vision.md)
 
-## 🎬 Video Reasoning · 近 7 天新发布 7 篇
+## 🎬 Video Reasoning · 近 7 天新发布 5 篇
 
 - [Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs](https://arxiv.org/abs/2612.19674) · `2026-12-12` · score 7.5
 - [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](https://arxiv.org/abs/2612.20160) · `2026-12-12` · score 4.0
 - [StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning](https://arxiv.org/abs/2612.18304) · `2026-12-11` · score 10.5
 - [EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning](https://arxiv.org/abs/2612.18196) · `2026-12-11` · score 8.5
 - [SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering](https://arxiv.org/abs/2612.17180) · `2026-12-10` · score 7.5
-- [V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding](https://arxiv.org/abs/2612.13126) · `2026-12-08` · score 15.0
-- [CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs](https://arxiv.org/abs/2612.12962) · `2026-12-08` · score 7.5
 
-## 🌐 Multimodal Reasoning · 近 7 天新发布 12 篇
+## 🌐 Multimodal Reasoning · 近 7 天新发布 11 篇
 
 - [Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones](https://arxiv.org/abs/2612.21977) · `2026-12-14` · score 6.0
 - [VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration](https://arxiv.org/abs/2612.20632) · `2026-12-13` · score 7.5
@@ -58,9 +54,8 @@
 - [OmniSG: Omni-modal Scene Graph Parser](https://arxiv.org/abs/2612.16466) · `2026-12-10` · score 6.5
 - [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179) · `2026-12-10` · score 5.5
 - [C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis](https://arxiv.org/abs/2612.15338) · `2026-12-09` · score 6.0
-- [Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference](https://arxiv.org/abs/2612.12334) · `2026-12-08` · score 3.5
 
-## ⚡ Efficient Visual Reasoning · 近 7 天新发布 12 篇
+## ⚡ Efficient Visual Reasoning · 近 7 天新发布 10 篇
 
 - [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363) · `2026-12-14` · score 8.5
 - [Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2612.22290) · `2026-12-14` · score 7.0
@@ -72,20 +67,23 @@
 - [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](https://arxiv.org/abs/2612.16444) · `2026-12-10` · score 6.0
 - [REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models](https://arxiv.org/abs/2612.14464) · `2026-12-09` · score 5.5
 - [Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models](https://arxiv.org/abs/2612.14545) · `2026-12-09` · score 3.5
-- [Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction](https://arxiv.org/abs/2612.13312) · `2026-12-08` · score 6.0
-- [FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning](https://arxiv.org/abs/2612.13625) · `2026-12-08` · score 3.0
+
+## 🎯 Vision-Jev · 近 7 天新发布 2 篇
+
+- [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) · `2026-12-10` · score 21.0
+- [VisualDecision: Stability of Visual Decision Models](https://arxiv.org/abs/2612.14465) · `2026-12-09` · score 18.0
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**trycua/cua**](https://github.com/trycua/cua) | 35,902 | +845 | +3,542 | agentic-vision |
-| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 29,077 | +603 | +5,167 | agentic-vision |
-| [**netease-youdao/LobsterAI**](https://github.com/netease-youdao/LobsterAI) | 6,739 | +482 | — | agentic-vision |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,390 | +180 | +626 | multimodal-reasoning |
-| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,765 | +128 | +541 | agentic-vision |
-| [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) | 985 | +99 | — | agentic-vision |
-| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,204 | +65 | +231 | agentic-vision |
-| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 1,065 | +61 | +180 | agentic-vision |
-| [**MassLab-SII/Harness2**](https://github.com/MassLab-SII/Harness2) | 202 | +53 | — | agentic-vision |
-| [**dayuwang401/SCR-VL**](https://github.com/dayuwang401/SCR-VL) | 485 | +37 | — | video-reasoning |
+| [**trycua/cua**](https://github.com/trycua/cua) | 35,902 | +682 | +3,485 | agentic-vision |
+| [**netease-youdao/LobsterAI**](https://github.com/netease-youdao/LobsterAI) | 6,739 | +479 | — | agentic-vision |
+| [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | 29,077 | +467 | +4,704 | agentic-vision |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,390 | +155 | +606 | multimodal-reasoning |
+| [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) | 1,765 | +120 | +516 | agentic-vision |
+| [**simular-ai/Agent-S**](https://github.com/simular-ai/Agent-S) | 13,204 | +60 | +223 | agentic-vision |
+| [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) | 985 | +60 | — | agentic-vision |
+| [**agent-sh/computer-use-linux**](https://github.com/agent-sh/computer-use-linux) | 1,065 | +55 | +174 | agentic-vision |
+| [**QwenLM/open-computer-use**](https://github.com/QwenLM/open-computer-use) | 376 | +33 | — | agentic-vision |
+| [**dayuwang401/SCR-VL**](https://github.com/dayuwang401/SCR-VL) | 485 | +29 | — | video-reasoning |

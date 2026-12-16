@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:46:10Z",
+  "updated": "2026-12-16T09:23:51Z",
   "repos": {
     "bytedance/UI-TARS": {
       "full_name": "bytedance/UI-TARS",
@@ -84,7 +84,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": false,
-      "velocity": 16.82
+      "velocity": 16.8
     },
     "bytedance/UI-TARS-desktop": {
       "full_name": "bytedance/UI-TARS-desktop",
@@ -182,7 +182,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": false,
-      "velocity": 56.96
+      "velocity": 56.88
     },
     "microsoft/OmniParser": {
       "full_name": "microsoft/OmniParser",
@@ -398,10 +398,10 @@
           "stars": 25684
         }
       ],
-      "delta_7d": 8,
-      "delta_30d": 61,
+      "delta_7d": 5,
+      "delta_30d": 58,
       "is_new": false,
-      "velocity": 31.48
+      "velocity": 31.44
     },
     "OpenGVLab/InternVL": {
       "full_name": "OpenGVLab/InternVL",
@@ -630,10 +630,10 @@
           "stars": 10178
         }
       ],
-      "delta_7d": -6,
-      "delta_30d": 10,
+      "delta_7d": -5,
+      "delta_30d": 8,
       "is_new": false,
-      "velocity": 9.1
+      "velocity": 9.09
     },
     "QwenLM/Qwen3-VL": {
       "full_name": "QwenLM/Qwen3-VL",
@@ -849,10 +849,10 @@
           "stars": 20338
         }
       ],
-      "delta_7d": 30,
-      "delta_30d": 127,
+      "delta_7d": 26,
+      "delta_30d": 122,
       "is_new": false,
-      "velocity": 24.27
+      "velocity": 24.24
     },
     "OpenBMB/MiniCPM-V": {
       "full_name": "OpenBMB/MiniCPM-V",
@@ -1073,10 +1073,10 @@
           "stars": 27257
         }
       ],
-      "delta_7d": 24,
-      "delta_30d": 106,
+      "delta_7d": 17,
+      "delta_30d": 102,
       "is_new": false,
-      "velocity": 25.93
+      "velocity": 25.91
     },
     "deepseek-ai/DeepSeek-VL2": {
       "full_name": "deepseek-ai/DeepSeek-VL2",
@@ -1292,10 +1292,10 @@
           "stars": 5421
         }
       ],
-      "delta_7d": -1,
-      "delta_30d": 16,
+      "delta_7d": 0,
+      "delta_30d": 15,
       "is_new": false,
-      "velocity": 7.41
+      "velocity": 7.4
     },
     "xlang-ai/OSWorld": {
       "full_name": "xlang-ai/OSWorld",
@@ -1526,8 +1526,8 @@
           "stars": 3307
         }
       ],
-      "delta_7d": 13,
-      "delta_30d": 47,
+      "delta_7d": 12,
+      "delta_30d": 45,
       "is_new": false,
       "velocity": 2.86
     },
@@ -1984,7 +1984,7 @@
           "stars": 3356
         }
       ],
-      "delta_7d": -4,
+      "delta_7d": -3,
       "delta_30d": -6,
       "is_new": false,
       "velocity": 2.51
@@ -2215,8 +2215,8 @@
           "stars": 1517
         }
       ],
-      "delta_7d": 1,
-      "delta_30d": 0,
+      "delta_7d": 0,
+      "delta_30d": -1,
       "is_new": false,
       "velocity": 1.16
     },
@@ -2675,7 +2675,7 @@
         }
       ],
       "delta_7d": 14,
-      "delta_30d": 50,
+      "delta_30d": 48,
       "is_new": false,
       "velocity": 1.44
     },
@@ -2901,7 +2901,7 @@
       "delta_7d": 2,
       "delta_30d": 6,
       "is_new": false,
-      "velocity": 2.71
+      "velocity": 2.7
     },
     "teee000/LiLa-WAM": {
       "full_name": "teee000/LiLa-WAM",
@@ -3117,10 +3117,10 @@
           "stars": 177
         }
       ],
-      "delta_7d": 3,
+      "delta_7d": 2,
       "delta_30d": 11,
       "is_new": false,
-      "velocity": 1.33
+      "velocity": 1.32
     },
     "LoveJu1y/LaRA-VLA": {
       "full_name": "LoveJu1y/LaRA-VLA",
@@ -3438,7 +3438,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": true,
-      "velocity": 1.33
+      "velocity": 1.32
     },
     "alibaba/page-agent": {
       "full_name": "alibaba/page-agent",
@@ -3663,10 +3663,10 @@
           "stars": 29792
         }
       ],
-      "delta_7d": -5,
-      "delta_30d": 102,
+      "delta_7d": -11,
+      "delta_30d": 98,
       "is_new": false,
-      "velocity": 66.5
+      "velocity": 66.35
     },
     "X-PLUG/MobileAgent": {
       "full_name": "X-PLUG/MobileAgent",
@@ -3895,10 +3895,10 @@
           "stars": 9444
         }
       ],
-      "delta_7d": 9,
-      "delta_30d": 65,
+      "delta_7d": 5,
+      "delta_30d": 62,
       "is_new": false,
-      "velocity": 8.96
+      "velocity": 8.95
     },
     "Tongyi-MAI/MAI-UI": {
       "full_name": "Tongyi-MAI/MAI-UI",
@@ -4123,10 +4123,10 @@
           "stars": 2446
         }
       ],
-      "delta_7d": 4,
+      "delta_7d": 2,
       "delta_30d": 17,
       "is_new": false,
-      "velocity": 6.7
+      "velocity": 6.68
     },
     "stepfun-ai/gelab-zero": {
       "full_name": "stepfun-ai/gelab-zero",
@@ -4202,7 +4202,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": false,
-      "velocity": 6.01
+      "velocity": 5.99
     },
     "IPADS-SAI/MobiAgent": {
       "full_name": "IPADS-SAI/MobiAgent",
@@ -4421,7 +4421,7 @@
       "delta_7d": 3,
       "delta_30d": 10,
       "is_new": false,
-      "velocity": 4.11
+      "velocity": 4.1
     },
     "Core-Mate/OpenGUI": {
       "full_name": "Core-Mate/OpenGUI",
@@ -4661,7 +4661,7 @@
       "delta_7d": -22,
       "delta_30d": -8,
       "is_new": false,
-      "velocity": 7.48
+      "velocity": 7.45
     },
     "ZJU-REAL/ClawGUI": {
       "full_name": "ZJU-REAL/ClawGUI",
@@ -4827,7 +4827,7 @@
       "delta_7d": 0,
       "delta_30d": 2,
       "is_new": false,
-      "velocity": 5.46
+      "velocity": 5.44
     },
     "zai-org/CogAgent": {
       "full_name": "zai-org/CogAgent",
@@ -5280,9 +5280,9 @@
         }
       ],
       "delta_7d": 2,
-      "delta_30d": 5,
+      "delta_30d": 4,
       "is_new": false,
-      "velocity": 2.23
+      "velocity": 2.22
     },
     "OSU-NLP-Group/GUI-Agents-Paper-List": {
       "full_name": "OSU-NLP-Group/GUI-Agents-Paper-List",
@@ -5498,8 +5498,8 @@
           "stars": 941
         }
       ],
-      "delta_7d": 5,
-      "delta_30d": 12,
+      "delta_7d": 4,
+      "delta_30d": 9,
       "is_new": false,
       "velocity": 1.21
     },
@@ -5740,7 +5740,7 @@
       "delta_7d": 6,
       "delta_30d": 20,
       "is_new": false,
-      "velocity": 4.12
+      "velocity": 4.1
     },
     "ZJU-REAL/Awesome-GUI-Agents": {
       "full_name": "ZJU-REAL/Awesome-GUI-Agents",
@@ -6417,8 +6417,8 @@
           "stars": 282
         }
       ],
-      "delta_7d": 2,
-      "delta_30d": 15,
+      "delta_7d": 1,
+      "delta_30d": 14,
       "is_new": false,
       "velocity": 0.43
     },
@@ -7297,9 +7297,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 5,
+      "delta_30d": 4,
       "is_new": false,
-      "velocity": 1.15
+      "velocity": 1.14
     },
     "UniPat-AI/SaaS-Bench": {
       "full_name": "UniPat-AI/SaaS-Bench",
@@ -7516,7 +7516,7 @@
         }
       ],
       "delta_7d": -1,
-      "delta_30d": 2,
+      "delta_30d": 1,
       "is_new": false,
       "velocity": 0.5
     },
@@ -7741,7 +7741,7 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 3,
+      "delta_30d": 2,
       "is_new": false,
       "velocity": 0.56
     },
@@ -8194,7 +8194,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": true,
-      "velocity": 0.91
+      "velocity": 0.9
     },
     "kwai/MobileForge": {
       "full_name": "kwai/MobileForge",
@@ -8656,10 +8656,10 @@
           "stars": 35902
         }
       ],
-      "delta_7d": 845,
-      "delta_30d": 3542,
+      "delta_7d": 682,
+      "delta_30d": 3485,
       "is_new": false,
-      "velocity": 52.57
+      "velocity": 52.49
     },
     "simular-ai/Agent-S": {
       "full_name": "simular-ai/Agent-S",
@@ -8889,10 +8889,10 @@
           "stars": 13204
         }
       ],
-      "delta_7d": 65,
-      "delta_30d": 231,
+      "delta_7d": 60,
+      "delta_30d": 223,
       "is_new": false,
-      "velocity": 16.57
+      "velocity": 16.55
     },
     "microsoft/fara": {
       "full_name": "microsoft/fara",
@@ -9115,9 +9115,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 7,
+      "delta_30d": 6,
       "is_new": false,
-      "velocity": 15.2
+      "velocity": 15.16
     },
     "yuruotong1/autoMate": {
       "full_name": "yuruotong1/autoMate",
@@ -9345,7 +9345,7 @@
           "stars": 4011
         }
       ],
-      "delta_7d": -2,
+      "delta_7d": -3,
       "delta_30d": 2,
       "is_new": false,
       "velocity": 3.78
@@ -9576,10 +9576,10 @@
           "stars": 3177
         }
       ],
-      "delta_7d": -2,
+      "delta_7d": 0,
       "delta_30d": -1,
       "is_new": false,
-      "velocity": 6.38
+      "velocity": 6.37
     },
     "e2b-dev/open-computer-use": {
       "full_name": "e2b-dev/open-computer-use",
@@ -9803,9 +9803,9 @@
         }
       ],
       "delta_7d": 4,
-      "delta_30d": 20,
+      "delta_30d": 19,
       "is_new": false,
-      "velocity": 3.14
+      "velocity": 3.13
     },
     "lahfir/agent-desktop": {
       "full_name": "lahfir/agent-desktop",
@@ -9857,7 +9857,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": false,
-      "velocity": 6.12
+      "velocity": 6.1
     },
     "AMAP-ML/LongHorizon-Harness": {
       "full_name": "AMAP-ML/LongHorizon-Harness",
@@ -10091,10 +10091,10 @@
           "stars": 1929
         }
       ],
-      "delta_7d": 10,
-      "delta_30d": 56,
+      "delta_7d": 9,
+      "delta_30d": 55,
       "is_new": false,
-      "velocity": 14.5
+      "velocity": 14.4
     },
     "xlang-ai/OpenCUA": {
       "full_name": "xlang-ai/OpenCUA",
@@ -10465,10 +10465,10 @@
           "stars": 1065
         }
       ],
-      "delta_7d": 61,
-      "delta_30d": 180,
+      "delta_7d": 55,
+      "delta_30d": 174,
       "is_new": false,
-      "velocity": 4.93
+      "velocity": 4.91
     },
     "ComputerUseAgent/AutoCua": {
       "full_name": "ComputerUseAgent/AutoCua",
@@ -10701,10 +10701,10 @@
           "stars": 1765
         }
       ],
-      "delta_7d": 128,
-      "delta_30d": 541,
+      "delta_7d": 120,
+      "delta_30d": 516,
       "is_new": true,
-      "velocity": 25.96
+      "velocity": 25.58
     },
     "Hacker-Valley-Media/Interceptor": {
       "full_name": "Hacker-Valley-Media/Interceptor",
@@ -10937,7 +10937,7 @@
           "stars": 703
         }
       ],
-      "delta_7d": 24,
+      "delta_7d": 21,
       "delta_30d": 76,
       "is_new": false,
       "velocity": 2.58
@@ -11157,9 +11157,9 @@
         }
       ],
       "delta_7d": 3,
-      "delta_30d": 44,
+      "delta_30d": 40,
       "is_new": true,
-      "velocity": 10.59
+      "velocity": 10.42
     },
     "ctoldigital/axuse": {
       "full_name": "ctoldigital/axuse",
@@ -11391,7 +11391,7 @@
       "delta_7d": 3,
       "delta_30d": 18,
       "is_new": true,
-      "velocity": 13.26
+      "velocity": 13.05
     },
     "testdriverai/testdriverai": {
       "full_name": "testdriverai/testdriverai",
@@ -11599,7 +11599,7 @@
         }
       ],
       "delta_7d": -1,
-      "delta_30d": -16,
+      "delta_30d": -17,
       "is_new": false,
       "velocity": 0.4
     },
@@ -11834,7 +11834,7 @@
       "delta_7d": 18,
       "delta_30d": 48,
       "is_new": false,
-      "velocity": 1.09
+      "velocity": 1.08
     },
     "mrpulor-gh/nuphus-mcp": {
       "full_name": "mrpulor-gh/nuphus-mcp",
@@ -11913,7 +11913,7 @@
       "delta_7d": 0,
       "delta_30d": 6,
       "is_new": false,
-      "velocity": 2.48
+      "velocity": 2.46
     },
     "MoonshotAI/Kimi-K2.5": {
       "full_name": "MoonshotAI/Kimi-K2.5",
@@ -12129,10 +12129,10 @@
           "stars": 2322
         }
       ],
-      "delta_7d": 5,
-      "delta_30d": 1,
+      "delta_7d": 4,
+      "delta_30d": -1,
       "is_new": false,
-      "velocity": 7.28
+      "velocity": 7.26
     },
     "digiteinfotech/kairon": {
       "full_name": "digiteinfotech/kairon",
@@ -12609,10 +12609,10 @@
           "stars": 721
         }
       ],
-      "delta_7d": -24,
-      "delta_30d": 214,
+      "delta_7d": -27,
+      "delta_30d": 201,
       "is_new": true,
-      "velocity": 11.82
+      "velocity": 11.63
     },
     "chekusu/yomado": {
       "full_name": "chekusu/yomado",
@@ -12843,7 +12843,7 @@
       "delta_7d": 2,
       "delta_30d": 11,
       "is_new": true,
-      "velocity": 3.45
+      "velocity": 3.4
     },
     "AngusKit/AngusAI": {
       "full_name": "AngusKit/AngusAI",
@@ -13523,9 +13523,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 6,
+      "delta_30d": 5,
       "is_new": false,
-      "velocity": 1.33
+      "velocity": 1.32
     },
     "LJungang/Awesome-Video-Reasoning-Landscape": {
       "full_name": "LJungang/Awesome-Video-Reasoning-Landscape",
@@ -13761,7 +13761,7 @@
       "delta_7d": 0,
       "delta_30d": 1,
       "is_new": false,
-      "velocity": 0.25
+      "velocity": 0.24
     },
     "egolife-ai/Ego-R1": {
       "full_name": "egolife-ai/Ego-R1",
@@ -14825,9 +14825,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 1,
+      "delta_30d": 0,
       "is_new": false,
-      "velocity": 0.26
+      "velocity": 0.25
     },
     "facebookresearch/pytorchvideo": {
       "full_name": "facebookresearch/pytorchvideo",
@@ -15271,7 +15271,7 @@
           "stars": 2236
         }
       ],
-      "delta_7d": 15,
+      "delta_7d": 11,
       "delta_30d": 187,
       "is_new": false,
       "velocity": 4.32
@@ -15500,7 +15500,7 @@
       "delta_7d": 3,
       "delta_30d": 10,
       "is_new": false,
-      "velocity": 6.44
+      "velocity": 6.41
     },
     "OpenMOSS/MOSS-VL": {
       "full_name": "OpenMOSS/MOSS-VL",
@@ -15732,10 +15732,10 @@
           "stars": 852
         }
       ],
-      "delta_7d": 4,
+      "delta_7d": 3,
       "delta_30d": 19,
       "is_new": false,
-      "velocity": 3.39
+      "velocity": 3.38
     },
     "bytedance/vidi": {
       "full_name": "bytedance/vidi",
@@ -16620,7 +16620,7 @@
       "delta_7d": 0,
       "delta_30d": 3,
       "is_new": false,
-      "velocity": 0.72
+      "velocity": 0.71
     },
     "MME-Benchmarks/Video-MME-v2": {
       "full_name": "MME-Benchmarks/Video-MME-v2",
@@ -16842,7 +16842,7 @@
           "stars": 369
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": 1,
       "is_new": false,
       "velocity": 1.44
@@ -17062,9 +17062,9 @@
         }
       ],
       "delta_7d": -15,
-      "delta_30d": -14,
+      "delta_30d": -15,
       "is_new": true,
-      "velocity": 3.97
+      "velocity": 3.93
     },
     "mbzuai-oryx/VideoGPT-plus": {
       "full_name": "mbzuai-oryx/VideoGPT-plus",
@@ -17306,7 +17306,7 @@
       "full_name": "MCG-NJU/VideoJev",
       "url": "https://github.com/MCG-NJU/VideoJev",
       "description": "VideoJev: System One Model for Video Understanding and Interaction",
-      "stars": 330,
+      "stars": 331,
       "forks": 13,
       "language": "Python",
       "topics": [],
@@ -17314,10 +17314,11 @@
       "created_at": "2026-10-08",
       "archived": false,
       "categories": [
-        "video-reasoning"
+        "video-reasoning",
+        "vision-jev"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-10-26",
@@ -17514,12 +17515,16 @@
         {
           "date": "2026-12-15",
           "stars": 330
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 331
         }
       ],
       "delta_7d": 1,
-      "delta_30d": 20,
+      "delta_30d": 21,
       "is_new": true,
-      "velocity": 4.85
+      "velocity": 4.8
     },
     "PolyX-Research/Response-G1": {
       "full_name": "PolyX-Research/Response-G1",
@@ -17650,7 +17655,7 @@
       "delta_7d": 0,
       "delta_30d": 0,
       "is_new": false,
-      "velocity": 1.0
+      "velocity": 0.99
     },
     "OpenMOSS/MOSS-Video-Preview": {
       "full_name": "OpenMOSS/MOSS-Video-Preview",
@@ -19404,7 +19409,7 @@
       "delta_7d": 2,
       "delta_30d": 10,
       "is_new": true,
-      "velocity": 1.48
+      "velocity": 1.46
     },
     "chakravarthi589/Video-Question-Answering_Resources": {
       "full_name": "chakravarthi589/Video-Question-Answering_Resources",
@@ -19833,9 +19838,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 6,
+      "delta_30d": 5,
       "is_new": false,
-      "velocity": 4.51
+      "velocity": 4.5
     },
     "HITsz-TMG/Awesome-Large-Multimodal-Reasoning-Models": {
       "full_name": "HITsz-TMG/Awesome-Large-Multimodal-Reasoning-Models",
@@ -20755,7 +20760,7 @@
       "delta_7d": 0,
       "delta_30d": 4,
       "is_new": false,
-      "velocity": 0.57
+      "velocity": 0.56
     },
     "vllm-project/vllm-omni": {
       "full_name": "vllm-project/vllm-omni",
@@ -20982,10 +20987,10 @@
           "stars": 8390
         }
       ],
-      "delta_7d": 180,
-      "delta_30d": 626,
+      "delta_7d": 155,
+      "delta_30d": 606,
       "is_new": false,
-      "velocity": 18.24
+      "velocity": 18.2
     },
     "NVlabs/OmniVinci": {
       "full_name": "NVlabs/OmniVinci",
@@ -21439,7 +21444,7 @@
       "delta_7d": 3,
       "delta_30d": 21,
       "is_new": false,
-      "velocity": 2.83
+      "velocity": 2.82
     },
     "opendilab/LightRFT": {
       "full_name": "opendilab/LightRFT",
@@ -22009,7 +22014,7 @@
       "delta_7d": -15,
       "delta_30d": -14,
       "is_new": false,
-      "velocity": 2.67
+      "velocity": 2.65
     },
     "Omni-Scientist/OmniScientist": {
       "full_name": "Omni-Scientist/OmniScientist",
@@ -22232,9 +22237,9 @@
         }
       ],
       "delta_7d": 0,
-      "delta_30d": 4,
+      "delta_30d": 3,
       "is_new": false,
-      "velocity": 1.45
+      "velocity": 1.44
     },
     "Tsinghua-MARS-Lab/OMG": {
       "full_name": "Tsinghua-MARS-Lab/OMG",
@@ -22458,7 +22463,7 @@
           "stars": 128
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": 3,
       "is_new": false,
       "velocity": 0.67
@@ -22686,7 +22691,7 @@
       "delta_7d": -3,
       "delta_30d": -3,
       "is_new": true,
-      "velocity": 2.11
+      "velocity": 2.08
     },
     "THU-BPM/Omni-SafetyBench": {
       "full_name": "THU-BPM/Omni-SafetyBench",
@@ -23136,7 +23141,7 @@
       "delta_7d": -4,
       "delta_30d": -4,
       "is_new": true,
-      "velocity": 1.03
+      "velocity": 1.02
     },
     "HarryHsing/OmniAgent": {
       "full_name": "HarryHsing/OmniAgent",
@@ -23368,7 +23373,7 @@
           "stars": 92
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 1,
       "delta_30d": 2,
       "is_new": false,
       "velocity": 0.49
@@ -23941,7 +23946,7 @@
       ],
       "delta_7d": 3,
       "delta_30d": 6,
-      "velocity": 0.48,
+      "velocity": 0.47,
       "is_new": false
     },
     "fyzhang1/FocusGUI": {
@@ -24373,8 +24378,8 @@
         }
       ],
       "delta_7d": 6,
-      "delta_30d": 11,
-      "velocity": 7.98,
+      "delta_30d": 9,
+      "velocity": 7.95,
       "is_new": false
     },
     "vercel-labs/agent-desktop": {
@@ -24588,9 +24593,9 @@
           "stars": 29077
         }
       ],
-      "delta_7d": 603,
-      "delta_30d": 5167,
-      "velocity": 97.25,
+      "delta_7d": 467,
+      "delta_30d": 4704,
+      "velocity": 96.92,
       "is_new": false
     },
     "Computer-use-agents/dart-gui": {
@@ -25007,9 +25012,9 @@
           "stars": 1563
         }
       ],
-      "delta_7d": 6,
-      "delta_30d": 652,
-      "velocity": 26.05,
+      "delta_7d": -2,
+      "delta_30d": 602,
+      "velocity": 25.62,
       "is_new": true
     },
     "microsoft/GUI-Actor": {
@@ -25360,8 +25365,8 @@
         }
       ],
       "delta_7d": 2,
-      "delta_30d": 9,
-      "velocity": 3.53,
+      "delta_30d": 8,
+      "velocity": 3.5,
       "is_new": true
     },
     "oss-invisible/playwright_mcp": {
@@ -25525,7 +25530,7 @@
       ],
       "delta_7d": -80,
       "delta_30d": -250,
-      "velocity": 7.99,
+      "velocity": 7.88,
       "is_new": true
     },
     "zhang9302002/ThinkingWithVideos": {
@@ -25782,9 +25787,9 @@
           "stars": 985
         }
       ],
-      "delta_7d": 99,
+      "delta_7d": 60,
       "delta_30d": null,
-      "velocity": 41.04,
+      "velocity": 39.4,
       "is_new": true
     },
     "Tencent/WeMM-Video": {
@@ -25899,9 +25904,9 @@
           "stars": 323
         }
       ],
-      "delta_7d": 14,
+      "delta_7d": 13,
       "delta_30d": null,
-      "velocity": 11.54,
+      "velocity": 11.14,
       "is_new": true
     },
     "scofield7419/Video-of-Thought": {
@@ -26012,7 +26017,7 @@
       ],
       "delta_7d": -2,
       "delta_30d": null,
-      "velocity": 1.24,
+      "velocity": 1.23,
       "is_new": false
     },
     "om-ai-lab/VLX-VR": {
@@ -26111,7 +26116,7 @@
       ],
       "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 1.05,
+      "velocity": 1.03,
       "is_new": true
     },
     "dayuwang401/SCR-VL": {
@@ -26204,9 +26209,9 @@
           "stars": 485
         }
       ],
-      "delta_7d": 37,
+      "delta_7d": 29,
       "delta_30d": null,
-      "velocity": 22.05,
+      "velocity": 21.09,
       "is_new": true
     },
     "netease-youdao/LobsterAI": {
@@ -26298,9 +26303,9 @@
           "stars": 6739
         }
       ],
-      "delta_7d": 482,
+      "delta_7d": 479,
       "delta_30d": null,
-      "velocity": 22.02,
+      "velocity": 21.95,
       "is_new": false
     },
     "heshuting555/Awesome-Visual-Agent": {
@@ -26374,7 +26379,7 @@
       ],
       "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 0.89,
+      "velocity": 0.88,
       "is_new": true
     },
     "MassLab-SII/Harness2": {
@@ -26444,9 +26449,9 @@
           "stars": 202
         }
       ],
-      "delta_7d": 53,
+      "delta_7d": 20,
       "delta_30d": null,
-      "velocity": 13.47,
+      "velocity": 12.62,
       "is_new": true
     },
     "aiming-lab/WebHarbor": {
@@ -26562,9 +26567,9 @@
           "stars": 376
         }
       ],
-      "delta_7d": 34,
+      "delta_7d": 33,
       "delta_30d": null,
-      "velocity": 1.91,
+      "velocity": 1.9,
       "is_new": false
     },
     "jyrao/UniSoccer": {
@@ -26617,6 +26622,433 @@
       "delta_30d": null,
       "velocity": 0.32,
       "is_new": false
+    },
+    "hr98w/jev-visual": {
+      "full_name": "hr98w/jev-visual",
+      "url": "https://github.com/hr98w/jev-visual",
+      "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos.",
+      "stars": 339,
+      "forks": 31,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-21",
+      "created_at": "2026-09-17",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 339
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 3.77,
+      "is_new": true
+    },
+    "guanxuyu-sv/Visual-Jev": {
+      "full_name": "guanxuyu-sv/Visual-Jev",
+      "url": "https://github.com/guanxuyu-sv/Visual-Jev",
+      "description": "",
+      "stars": 63,
+      "forks": 6,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-29",
+      "created_at": "2026-09-21",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 63
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.73,
+      "is_new": true
+    },
+    "IamBusy/OpenJev-Vision": {
+      "full_name": "IamBusy/OpenJev-Vision",
+      "url": "https://github.com/IamBusy/OpenJev-Vision",
+      "description": "Open visual probability research: encode an image once, answer multiple structured questions. Public data, trained weights, reproducible baselines and failure cases.",
+      "stars": 43,
+      "forks": 4,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-28",
+      "created_at": "2026-09-19",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 43
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.49,
+      "is_new": true
+    },
+    "CharlesFeng0314/JEV_sees": {
+      "full_name": "CharlesFeng0314/JEV_sees",
+      "url": "https://github.com/CharlesFeng0314/JEV_sees",
+      "description": "Eyes are All JEV Needs - real time visual devisions from RGB, video and RGB-D cameras.",
+      "stars": 14,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "computer-vision",
+        "jev",
+        "multimodal-ai",
+        "object-detection",
+        "object-tracking",
+        "python",
+        "real-time-ai",
+        "rgbd",
+        "robotics",
+        "typesafe-ai",
+        "visual-reasoning",
+        "yolo"
+      ],
+      "pushed_at": "2026-10-12",
+      "created_at": "2026-09-30",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 14
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.18,
+      "is_new": true
+    },
+    "jiangxiluning/Visual-Jev": {
+      "full_name": "jiangxiluning/Visual-Jev",
+      "url": "https://github.com/jiangxiluning/Visual-Jev",
+      "description": "",
+      "stars": 9,
+      "forks": 2,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-22",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 9
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.11,
+      "is_new": true
+    },
+    "Sivasuthan9/fovea": {
+      "full_name": "Sivasuthan9/fovea",
+      "url": "https://github.com/Sivasuthan9/fovea",
+      "description": "A fast image decision model 🚀 | 1k+ downloads in first 2 weeks on HF🤗",
+      "stars": 20,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "fovea-4b",
+        "jev",
+        "jev-api",
+        "jev-model",
+        "jev-style-classifier",
+        "vision",
+        "vision-jev"
+      ],
+      "pushed_at": "2026-11-28",
+      "created_at": "2026-10-24",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 20
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.38,
+      "is_new": true
+    },
+    "LMDHQ-0420/Vision-Jev": {
+      "full_name": "LMDHQ-0420/Vision-Jev",
+      "url": "https://github.com/LMDHQ-0420/Vision-Jev",
+      "description": "An open vision-enabled JEV-like model.",
+      "stars": 11,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-07",
+      "created_at": "2026-09-24",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 11
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.13,
+      "is_new": true
+    },
+    "arnodjiang/Vision-JEV": {
+      "full_name": "arnodjiang/Vision-JEV",
+      "url": "https://github.com/arnodjiang/Vision-JEV",
+      "description": "General Vision QA By JEV",
+      "stars": 6,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-26",
+      "created_at": "2026-09-21",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 6
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.07,
+      "is_new": true
+    },
+    "sseanliu/Jev-Vision": {
+      "full_name": "sseanliu/Jev-Vision",
+      "url": "https://github.com/sseanliu/Jev-Vision",
+      "description": "Open-weight step verifier for computer-use agents: calibrated ground/skip/effect/done judgments from screenshots in ~160 ms, plus a benchmark with environment-derived labels",
+      "stars": 5,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-21",
+      "created_at": "2026-09-17",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 5
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.06,
+      "is_new": true
+    },
+    "OmniJev/PlayJev": {
+      "full_name": "OmniJev/PlayJev",
+      "url": "https://github.com/OmniJev/PlayJev",
+      "description": "🚀🚀 A 0.8B JEV-like multimodal model playing GUI games directly from raw pixels.",
+      "stars": 73,
+      "forks": 5,
+      "language": "JavaScript",
+      "topics": [
+        "browser-games",
+        "game-ai",
+        "game-playing-agent",
+        "html5-games",
+        "imitation-learning",
+        "jev",
+        "jev-game",
+        "multimodal",
+        "openjev",
+        "playjev",
+        "qwen",
+        "real-time",
+        "small-models",
+        "system-one",
+        "vision-language-model"
+      ],
+      "pushed_at": "2026-09-24",
+      "created_at": "2026-09-17",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 73
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.81,
+      "is_new": true
+    },
+    "XD111ds/GUI-JEV-REPO": {
+      "full_name": "XD111ds/GUI-JEV-REPO",
+      "url": "https://github.com/XD111ds/GUI-JEV-REPO",
+      "description": "",
+      "stars": 25,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-30",
+      "created_at": "2026-11-26",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 25
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 1.25,
+      "is_new": true
+    },
+    "ZihuaEvan/GUI_JEV": {
+      "full_name": "ZihuaEvan/GUI_JEV",
+      "url": "https://github.com/ZihuaEvan/GUI_JEV",
+      "description": "Fast GUI Grounding with jev",
+      "stars": 5,
+      "forks": 2,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-28",
+      "created_at": "2026-09-21",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 5
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.06,
+      "is_new": true
+    },
+    "Gjusev/MK-SH-V": {
+      "full_name": "Gjusev/MK-SH-V",
+      "url": "https://github.com/Gjusev/MK-SH-V",
+      "description": "MK-SH-V: a 260M visual decision model. Calibrated probabilities, a choice, and a refusal below a validated gate, over document pages and screenshots.",
+      "stars": 5,
+      "forks": 1,
+      "language": "Python",
+      "topics": [
+        "abstention",
+        "calibration",
+        "decision-model",
+        "document-understanding",
+        "gui-agents",
+        "selective-prediction"
+      ],
+      "pushed_at": "2026-10-31",
+      "created_at": "2026-10-16",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 5
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.08,
+      "is_new": true
+    },
+    "om-ai-lab/VLX-Decide": {
+      "full_name": "om-ai-lab/VLX-Decide",
+      "url": "https://github.com/om-ai-lab/VLX-Decide",
+      "description": "A robust decision model for multimodal agents with MoR",
+      "stars": 276,
+      "forks": 22,
+      "language": "Python",
+      "topics": [
+        "decison-models",
+        "embodied-ai",
+        "system-one-models",
+        "vision-language-model"
+      ],
+      "pushed_at": "2026-12-13",
+      "created_at": "2026-12-06",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 276
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 27.6,
+      "is_new": true
     }
   }
 }

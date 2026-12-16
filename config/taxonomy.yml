@@ -36,6 +36,8 @@ meta:
       - "vision-language"
       - screenshot
       - gui
+      - pixel
+      - pixels
   # GitHub 跟踪参数
   github_min_stars: 80
   github_max_per_query: 30
@@ -340,6 +342,94 @@ categories:
         - "acceleration"
         - "distillation"
 
+  # ── 6. Vision-Jev · 系统 1 视觉决策模型 ────────────────────────────────────
+  - id: vision-jev
+    name: "Vision-Jev"
+    zh: "Vision-Jev · 系统 1 视觉决策"
+    emoji: "🎯"
+    doc: "docs/vision-jev.md"
+    github_min_stars: 5
+    intro: >-
+      将 Jev 式类型化快决策（System-1 Typed Decision）拓展至像素、GUI 与视频流：
+      跳过自回归自由文本解码（T_decode = 0），在单次前向或共享视觉前缀 KV-Cache 上
+      直接通过校准决策头输出候选集条件概率、布尔判定、标量打分或空间/时序指针，
+      并通过误差预算门控与 System-2 审慎视觉推理无缝路由衔接。
+    arxiv_queries:
+      - 'all:"visual jev" OR all:"vision jev" OR all:"vision-jev" OR all:"visual-jev"'
+      - 'all:"jev-vision" OR all:"pixeljev" OR all:"videojev" OR all:"gui-jev" OR all:"jev-mobile" OR all:"scopeact" OR all:"thinkjev" OR all:"jeveration"'
+      - 'all:"visual decision model" OR all:"visual decision models" OR all:"visual choice model" OR all:"visualdecision"'
+      - '(all:"typed decision" OR all:"typed decisions") AND (all:visual OR all:vision OR all:image OR all:video OR all:gui OR all:multimodal)'
+      - '(all:"system one model" OR all:"system one models") AND (all:visual OR all:vision OR all:video OR all:gui OR all:image OR all:multimodal)'
+      - 'all:jev AND (all:visual OR all:vision OR all:video OR all:gui OR all:pixel OR all:multimodal)'
+    github_queries:
+      - 'jev visual in:name,description,topics'
+      - 'jev vision in:name,description,topics'
+      - 'jev gui in:name,description,topics'
+      - 'videojev in:name,description,topics'
+      - 'thinkjev in:name,description,topics'
+      - 'BLIPLiveJev in:name,description,topics'
+      - 'VLX-Decide in:name,description,topics'
+      - '"visual decision model" in:name,description,topics'
+    classics:
+      - {id: "2609.25845", expect: "visual jev", note: "Visual Jev 开山之作：单次共享视觉前缀编码 + 批量独立问题后缀掩码并行，直接从 LM Head 输出校准候选概率"}
+      - {id: "2609.29283", expect: "pixel", note: "PixelJev：系统研究轻量开源多模态模型从原生像素直接输出运行时候选集校准概率的迁移机制与校准边界"}
+      - {id: "2609.30186", expect: "mobile", note: "Jev-Mobile / ScopeAct：高层 VLM 低频规划 + 轻量类型化视觉决策模型高频执行的双频移动端 GUI 智能体"}
+      - {id: "2610.18615", expect: "videojev", note: "VideoJev：面向视频理解与交互的 System-1 模型，免自回归解码统一时序片段定位与多选问答并支持跨轮缓存复用"}
+      - {id: "2610.37732", expect: "thinkjev", note: "ThinkJev：单模型统一 System-1 直出校准概率与按误差预算自适应触发 System-2 思考，桥接快慢类型化决策"}
+      - {id: "2611.24738", expect: "jeveration", note: "Jeveration：探索 System-1 决策模型与生成能力的统一边界，拓展快系统在受控输出空间中的表达力"}
+      - {id: "2611.35786", expect: "gui-jev", note: "GUI-JEV：基于共享视觉指针与块内偏移精炼的单次前向 GUI 动作选择架构，并构建 OSWorld-JEV 评测基准"}
+      - {id: "2612.14465", expect: "visual decision", note: "VisualDecision：在 5,561 个证据保持视觉变换下解耦重复采样噪声与视觉偏移敏感度的视觉决策模型稳定性基准"}
+    keywords:
+      strong:
+        - "visual jev"
+        - "visual-jev"
+        - "vision jev"
+        - "vision-jev"
+        - "jev-vision"
+        - "jev-visual"
+        - "jev-style"
+        - "pixeljev"
+        - "videojev"
+        - "gui-jev"
+        - "gui_jev"
+        - "jev-mobile"
+        - "scopeact"
+        - "thinkjev"
+        - "jeveration"
+        - "openjev"
+        - "unijev"
+        - "forensicjev"
+        - "blip-live-jev"
+        - "bliplivejev"
+        - "vlx-decide"
+        - "pixelone"
+        - "visualjevbench"
+        - "omnidecisionbench"
+        - "visual decision model"
+        - "visual decision models"
+        - "visual choice model"
+        - "visualdecision"
+        - "typed decision model"
+        - "typed decision models"
+        - "calibrated typed decision"
+        - "calibrated typed decisions"
+        - "system one model"
+        - "system one models"
+      medium:
+        - "typed decision"
+        - "typed decisions"
+        - "shared visual context"
+        - "shared visual prefix"
+        - "candidate-conditioned"
+        - "direct candidate scoring"
+        - "prefill-only"
+        - "runtime candidate set"
+      weak:
+        - "calibrated probabilities"
+        - "forced-choice"
+        - "decision head"
+        - "pointer head"
+
 # ─────────────────────────────────────────────────────────────────────────────
 # GitHub 种子仓库：长期跟踪，不受搜索排名影响。
 # 脚本会用 /repos/{full_name} 校验，失效的自动跳过并在日志里提示。
@@ -359,3 +449,17 @@ github_seed:
   - {full_name: "mbzuai-oryx/Video-ChatGPT", category: video-reasoning}
   - {full_name: "NVlabs/VILA", category: multimodal-reasoning}
   - {full_name: "OpenAdaptAI/OpenAdapt", category: agentic-vision}
+  - {full_name: "guanxuyu-sv/Visual-Jev", category: vision-jev}
+  - {full_name: "MCG-NJU/VideoJev", category: vision-jev}
+  - {full_name: "OmniJev/PlayJev", category: vision-jev}
+  - {full_name: "ZihuaEvan/GUI_JEV", category: vision-jev}
+  - {full_name: "ding-xiaolu/ThinkJev", category: vision-jev}
+  - {full_name: "xinwang-nwpu/jev-mobile", category: vision-jev}
+  - {full_name: "droidrun/mobile-jev", category: vision-jev}
+  - {full_name: "sseanliu/Jev-Vision", category: vision-jev}
+  - {full_name: "jiangxiluning/Visual-Jev", category: vision-jev}
+  - {full_name: "IamBusy/OpenJev-Vision", category: vision-jev}
+  - {full_name: "hr98w/jev-visual", category: vision-jev}
+  - {full_name: "Trilarflagz/VisualDecision", category: vision-jev}
+  - {full_name: "SalesforceAIResearch/BLIPLiveJev", category: vision-jev}
+  - {full_name: "om-ai-lab/VLX-Decide", category: vision-jev}

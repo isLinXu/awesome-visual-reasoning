@@ -7,11 +7,11 @@
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 1,206 |
-| 文档内可浏览条目 | 879 |
-| 近 7 天新发布 | 42 |
-| 跟踪仓库 | 148 |
-| 跟踪仓库总 star | 369,943 |
+| 收录论文（全量库） | 1,240 |
+| 文档内可浏览条目 | 914 |
+| 近 7 天新发布 | 44 |
+| 跟踪仓库 | 178 |
+| 跟踪仓库总 star | 373,081 |
 
 ## 🧠 Latent Visual Reasoning · 近 7 天新发布 2 篇
 
@@ -68,10 +68,12 @@
 - [REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models](https://arxiv.org/abs/2612.14464) · `2026-12-09` · score 5.5
 - [Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models](https://arxiv.org/abs/2612.14545) · `2026-12-09` · score 3.5
 
-## 🎯 Vision-Jev · 近 7 天新发布 2 篇
+## 🎯 Vision-Jev · 近 7 天新发布 4 篇
 
-- [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) · `2026-12-10` · score 21.0
-- [VisualDecision: Stability of Visual Decision Models](https://arxiv.org/abs/2612.14465) · `2026-12-09` · score 18.0
+- [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) · `2026-12-14` · score 15.5
+- [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) · `2026-12-12` · score 10.5
+- [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) · `2026-12-10` · score 31.5
+- [VisualDecision: Stability of Visual Decision Models](https://arxiv.org/abs/2612.14465) · `2026-12-09` · score 24.0
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 

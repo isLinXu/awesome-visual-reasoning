@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:23:51Z",
+  "updated": "2026-12-16T09:59:14Z",
   "repos": {
     "bytedance/UI-TARS": {
       "full_name": "bytedance/UI-TARS",
@@ -27048,6 +27048,1006 @@
       "delta_7d": null,
       "delta_30d": null,
       "velocity": 27.6,
+      "is_new": true
+    },
+    "jin-s13/OpenVisualJev": {
+      "full_name": "jin-s13/OpenVisualJev",
+      "url": "https://github.com/jin-s13/OpenVisualJev",
+      "description": "A multimodal decision model built on Qwen3-VL for dynamic candidate scoring, permutation-equivariant comparison, and calibrated probabilities. Official code and technical report.",
+      "stars": 4,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "decision-model",
+        "fine-grained-classification",
+        "multimodal",
+        "pointer-networks",
+        "probability-calibration",
+        "qwen3-vl",
+        "vision-language-model",
+        "visual-question-answering"
+      ],
+      "pushed_at": "2026-10-18",
+      "created_at": "2026-10-16",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 4
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.07,
+      "is_new": true
+    },
+    "lytang63/OmniMed-Jev": {
+      "full_name": "lytang63/OmniMed-Jev",
+      "url": "https://github.com/lytang63/OmniMed-Jev",
+      "description": "Code for \"OmniMed-Jev: Calibrating LVLM Confidence for Trustworthy Medical Multimodal Decisions via System One\"",
+      "stars": 4,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-14",
+      "created_at": "2026-09-25",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 4
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.05,
+      "is_new": true
+    },
+    "Trilarflagz/VisualDecision": {
+      "full_name": "Trilarflagz/VisualDecision",
+      "url": "https://github.com/Trilarflagz/VisualDecision",
+      "description": "Stability of Visual Decision Models. Code for a benchmark that separates repeat noise from real shift under answer-preserving changes: 386 questions, 6,504 versions, 13 conditions.",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-12-10",
+      "created_at": "2026-12-08",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 3
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.38,
+      "is_new": true
+    },
+    "SalesforceAIResearch/BLIPLiveJev": {
+      "full_name": "SalesforceAIResearch/BLIPLiveJev",
+      "url": "https://github.com/SalesforceAIResearch/BLIPLiveJev",
+      "description": "",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-12-07",
+      "created_at": "2026-11-29",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 3
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.18,
+      "is_new": true
+    },
+    "Da1daidaidai/EarthJev": {
+      "full_name": "Da1daidaidai/EarthJev",
+      "url": "https://github.com/Da1daidaidai/EarthJev",
+      "description": "EarthJev: Efficient Visual Evidence Acquisition and Decision for UHR Remote Sensing Understanding",
+      "stars": 113,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-10",
+      "created_at": "2026-11-03",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 113
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 2.63,
+      "is_new": true
+    },
+    "earlyaidopters/away-together-starter": {
+      "full_name": "earlyaidopters/away-together-starter",
+      "url": "https://github.com/earlyaidopters/away-together-starter",
+      "description": "Free Jev-inspired AI starter: visual guide, recorded travel demo, reusable prompt and small training recipe.",
+      "stars": 17,
+      "forks": 6,
+      "language": "HTML",
+      "topics": [],
+      "pushed_at": "2026-09-23",
+      "created_at": "2026-09-23",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 17
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.2,
+      "is_new": true
+    },
+    "jhq1234/MemJev": {
+      "full_name": "jhq1234/MemJev",
+      "url": "https://github.com/jhq1234/MemJev",
+      "description": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "stars": 10,
+      "forks": 1,
+      "language": "",
+      "topics": [],
+      "pushed_at": "2026-12-04",
+      "created_at": "2026-12-01",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 10
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.67,
+      "is_new": true
+    },
+    "Kai-Sheng-caesar/NavJev-Code": {
+      "full_name": "Kai-Sheng-caesar/NavJev-Code",
+      "url": "https://github.com/Kai-Sheng-caesar/NavJev-Code",
+      "description": "NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory",
+      "stars": 8,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-22",
+      "created_at": "2026-10-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 8
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.15,
+      "is_new": true
+    },
+    "zfkarl/MedJev": {
+      "full_name": "zfkarl/MedJev",
+      "url": "https://github.com/zfkarl/MedJev",
+      "description": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+      "stars": 21,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-12-04",
+      "created_at": "2026-11-14",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 21
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.66,
+      "is_new": true
+    },
+    "ZJU4EmbodiedAI/JevVLA": {
+      "full_name": "ZJU4EmbodiedAI/JevVLA",
+      "url": "https://github.com/ZJU4EmbodiedAI/JevVLA",
+      "description": "`Jev-inspired energy-based adaptation for vision-language-action policies, unifying candidate selection and continuous action guidance.`",
+      "stars": 7,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-30",
+      "created_at": "2026-09-30",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 7
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.09,
+      "is_new": true
+    },
+    "Valen-Team/Valen": {
+      "full_name": "Valen-Team/Valen",
+      "url": "https://github.com/Valen-Team/Valen",
+      "description": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, GGUF, vLLM and SGLang; fine-tuning code included.",
+      "stars": 980,
+      "forks": 91,
+      "language": "Python",
+      "topics": [
+        "decision-model",
+        "fine-tuning",
+        "gguf",
+        "jev",
+        "multimodal",
+        "onnx",
+        "structured-output",
+        "system-one",
+        "typed-decisions",
+        "video-understanding",
+        "vision-language-model",
+        "visual-grounding",
+        "vllm",
+        "vlm",
+        "zero-shot-classification"
+      ],
+      "pushed_at": "2026-12-15",
+      "created_at": "2026-09-23",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 980
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 11.67,
+      "is_new": true
+    },
+    "OmniJev/OneJev": {
+      "full_name": "OmniJev/OneJev",
+      "url": "https://github.com/OmniJev/OneJev",
+      "description": "🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.",
+      "stars": 327,
+      "forks": 31,
+      "language": "Python",
+      "topics": [
+        "calibration",
+        "computer-use",
+        "decision-model",
+        "gui-agent",
+        "huggingface",
+        "jev",
+        "llm",
+        "multimodal",
+        "pytorch",
+        "qwen",
+        "system-one",
+        "typesafe",
+        "video-understanding",
+        "vision-language-model",
+        "vlm"
+      ],
+      "pushed_at": "2026-12-16",
+      "created_at": "2026-09-27",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 327
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 4.09,
+      "is_new": true
+    },
+    "sqwishai/ippon": {
+      "full_name": "sqwishai/ippon",
+      "url": "https://github.com/sqwishai/ippon",
+      "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
+      "stars": 152,
+      "forks": 8,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "apple-silicon",
+        "claude-code",
+        "decision-models",
+        "gguf",
+        "inference",
+        "jev",
+        "jev-compatible",
+        "llm",
+        "local-ai",
+        "local-inference",
+        "macos",
+        "mcp",
+        "metal",
+        "mlx",
+        "multimodal",
+        "python",
+        "rust",
+        "systemone"
+      ],
+      "pushed_at": "2026-12-16",
+      "created_at": "2026-11-24",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 152
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 6.91,
+      "is_new": true
+    },
+    "DeepAleph/jevreel": {
+      "full_name": "DeepAleph/jevreel",
+      "url": "https://github.com/DeepAleph/jevreel",
+      "description": "A zero-embedding approach to video intelligence, using Jev: contact sheets + typed decisions, as MCP tools and a skill for any coding agent.",
+      "stars": 55,
+      "forks": 5,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "contact-sheets",
+        "decision-model",
+        "jev",
+        "mcp",
+        "video",
+        "video-search"
+      ],
+      "pushed_at": "2026-12-10",
+      "created_at": "2026-10-15",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 55
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.89,
+      "is_new": true
+    },
+    "Valen-Team/JevalKit": {
+      "full_name": "Valen-Team/JevalKit",
+      "url": "https://github.com/Valen-Team/JevalKit",
+      "description": "Evaluate typed decision models such as Jev and Valen on text, image and video benchmarks, with one runner and a public leaderboard.",
+      "stars": 13,
+      "forks": 7,
+      "language": "Python",
+      "topics": [
+        "benchmark",
+        "decision-model",
+        "evaluation",
+        "jev",
+        "leaderboard"
+      ],
+      "pushed_at": "2026-11-15",
+      "created_at": "2026-10-16",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 13
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.21,
+      "is_new": true
+    },
+    "mani-aiml/jev-demos": {
+      "full_name": "mani-aiml/jev-demos",
+      "url": "https://github.com/mani-aiml/jev-demos",
+      "description": "Demos with Jev, TypeSafe's System One model, one folder per demo. Code behind the videos on The Agentic Enterprise.",
+      "stars": 9,
+      "forks": 4,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-19",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 9
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.11,
+      "is_new": true
+    },
+    "wjnwjnwj/UniJev": {
+      "full_name": "wjnwjnwj/UniJev",
+      "url": "https://github.com/wjnwjnwj/UniJev",
+      "description": "A unified jev, suppoting text, image and video modality, and applying CORA for caliberation",
+      "stars": 5,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-23",
+      "created_at": "2026-10-14",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 5
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.08,
+      "is_new": true
+    },
+    "OmniJev/Flide": {
+      "full_name": "OmniJev/Flide",
+      "url": "https://github.com/OmniJev/Flide",
+      "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
+      "stars": 618,
+      "forks": 47,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "cuda",
+        "decision-making",
+        "decision-model",
+        "deterministic-inference",
+        "gemma",
+        "inference-engine",
+        "jev",
+        "kv-cache",
+        "llm",
+        "llm-agents",
+        "llm-as-a-judge",
+        "llm-inference",
+        "llm-serving",
+        "multimodal",
+        "prefix-caching",
+        "pytorch",
+        "qwen",
+        "system-one",
+        "triton"
+      ],
+      "pushed_at": "2026-12-10",
+      "created_at": "2026-10-24",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 618
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 11.66,
+      "is_new": true
+    },
+    "SimpleJev/JevAny": {
+      "full_name": "SimpleJev/JevAny",
+      "url": "https://github.com/SimpleJev/JevAny",
+      "description": "Open infrastructure for training, evaluating, and deploying System 1 decision models across language and multimodal backbones.",
+      "stars": 170,
+      "forks": 17,
+      "language": "Python",
+      "topics": [
+        "decision-making",
+        "decision-model",
+        "jev",
+        "jev-ai",
+        "jev-model",
+        "lora",
+        "multimodal",
+        "reinforcement-learning",
+        "system-1"
+      ],
+      "pushed_at": "2026-12-15",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 170
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 2.0,
+      "is_new": true
+    },
+    "PsiACE/dohnuts": {
+      "full_name": "PsiACE/dohnuts",
+      "url": "https://github.com/PsiACE/dohnuts",
+      "description": "Dohnuts builds small multimodal models for direct decisions. -> System One model",
+      "stars": 39,
+      "forks": 5,
+      "language": "Python",
+      "topics": [
+        "decision-model",
+        "jev",
+        "laya",
+        "llm",
+        "lora",
+        "rlcd",
+        "system-one",
+        "typesafe"
+      ],
+      "pushed_at": "2026-10-06",
+      "created_at": "2026-09-21",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 39
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.45,
+      "is_new": true
+    },
+    "hongliang-wei/jevtrainer": {
+      "full_name": "hongliang-wei/jevtrainer",
+      "url": "https://github.com/hongliang-wei/jevtrainer",
+      "description": "Easy and Efficient Decision Model Training",
+      "stars": 27,
+      "forks": 2,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "decision-model",
+        "fine-tuning",
+        "jev",
+        "multimodal",
+        "omni"
+      ],
+      "pushed_at": "2026-10-11",
+      "created_at": "2026-09-29",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 27
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.35,
+      "is_new": true
+    },
+    "shapsider/OmniJev": {
+      "full_name": "shapsider/OmniJev",
+      "url": "https://github.com/shapsider/OmniJev",
+      "description": "OmniJev — multimodal finite-choice decision interface and MuJoCo embodied workbench: trajectory replays, decision probes, benchmark panels, 60s walkthrough.",
+      "stars": 22,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "decision-making",
+        "embodied-ai",
+        "mujoco",
+        "multimodal",
+        "robotics",
+        "vlm"
+      ],
+      "pushed_at": "2026-09-24",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 22
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.26,
+      "is_new": true
+    },
+    "SoMarkAI/docision": {
+      "full_name": "SoMarkAI/docision",
+      "url": "https://github.com/SoMarkAI/docision",
+      "description": "Jev-Inspired Multimodal Decisions for Documents.",
+      "stars": 18,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-10-14",
+      "created_at": "2026-10-14",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 18
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.29,
+      "is_new": true
+    },
+    "FuturixAI-and-Quantum-Works/carve-jev": {
+      "full_name": "FuturixAI-and-Quantum-Works/carve-jev",
+      "url": "https://github.com/FuturixAI-and-Quantum-Works/carve-jev",
+      "description": "Open-source Jev-like model family with one-token Qwen3.8 decisions, TypeSafe API, one-command setup, and reproducible benchmarks.",
+      "stars": 11,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "benchmark",
+        "classification",
+        "decision-model",
+        "jev",
+        "jev-like",
+        "llm-inference",
+        "model-family",
+        "multimodal",
+        "open-source",
+        "quickstart",
+        "qwen",
+        "reproducible-research",
+        "system-one",
+        "tool-calling",
+        "typesafe",
+        "typesafe-ai",
+        "vllm"
+      ],
+      "pushed_at": "2026-10-09",
+      "created_at": "2026-09-24",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 11
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.13,
+      "is_new": true
+    },
+    "ZJU-OmniAI/Awesome-Jev": {
+      "full_name": "ZJU-OmniAI/Awesome-Jev",
+      "url": "https://github.com/ZJU-OmniAI/Awesome-Jev",
+      "description": "A curated survey of Jev: model foundations, agent applications, and embodied intelligence.",
+      "stars": 9,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "awesome-list",
+        "embodied-ai",
+        "jev",
+        "multimodal",
+        "system-one",
+        "world-models"
+      ],
+      "pushed_at": "2026-11-11",
+      "created_at": "2026-10-29",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 9
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.19,
+      "is_new": true
+    },
+    "Carol-lyh/Jeveration": {
+      "full_name": "Carol-lyh/Jeveration",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
+      "stars": 339,
+      "forks": 26,
+      "language": "Python",
+      "topics": [
+        "dense-prediction",
+        "image-generation",
+        "image-to-image",
+        "pytorch",
+        "text-to-image",
+        "vision-language-model"
+      ],
+      "pushed_at": "2026-11-23",
+      "created_at": "2026-11-18",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 339
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 12.11,
+      "is_new": true
+    },
+    "sgyaqing/verdict": {
+      "full_name": "sgyaqing/verdict",
+      "url": "https://github.com/sgyaqing/verdict",
+      "description": "A high-performance serving engine for System One decision models.",
+      "stars": 13,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "decider",
+        "decision-models",
+        "inference",
+        "inference-engine",
+        "inference-server",
+        "laya",
+        "laya-mlx",
+        "model-serving",
+        "onejev",
+        "serving",
+        "serving-infrastructure",
+        "serving-ml",
+        "system-one",
+        "system-one-models",
+        "von"
+      ],
+      "pushed_at": "2026-11-10",
+      "created_at": "2026-10-07",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 13
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.19,
+      "is_new": true
+    },
+    "mani-mirzaei/Jeveration-Enhanced": {
+      "full_name": "mani-mirzaei/Jeveration-Enhanced",
+      "url": "https://github.com/mani-mirzaei/Jeveration-Enhanced",
+      "description": "",
+      "stars": 6,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-30",
+      "created_at": "2026-11-23",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 6
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.26,
+      "is_new": true
+    },
+    "JunMa11/MedJev": {
+      "full_name": "JunMa11/MedJev",
+      "url": "https://github.com/JunMa11/MedJev",
+      "description": "",
+      "stars": 129,
+      "forks": 23,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-12-02",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 129
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 1.52,
+      "is_new": true
+    },
+    "PAI-CUHK/MEDJEV": {
+      "full_name": "PAI-CUHK/MEDJEV",
+      "url": "https://github.com/PAI-CUHK/MEDJEV",
+      "description": "Independent JEV-inspired System One-style typed decision research for clinical evidence, biomedical NLP, calibrated probabilities, and sleep signals",
+      "stars": 6,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "biomedical-nlp",
+        "calibrated-probabilities",
+        "clinical-ai",
+        "evidence-reasoning",
+        "jev",
+        "medical-ai",
+        "sleep-analysis",
+        "system-one",
+        "typed-decisions"
+      ],
+      "pushed_at": "2026-09-23",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 6
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.07,
       "is_new": true
     }
   }

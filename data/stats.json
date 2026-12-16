@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T09:24:10Z",
-  "papers_total": 1206,
-  "papers_in_docs": 879,
-  "papers_new_7d": 42,
-  "papers_last_30d": 307,
-  "repos_total": 148,
-  "repos_stars_total": 369943,
+  "generated_at": "2026-12-16T09:59:37Z",
+  "papers_total": 1240,
+  "papers_in_docs": 914,
+  "papers_new_7d": 44,
+  "papers_last_30d": 325,
+  "repos_total": 178,
+  "repos_stars_total": 373081,
   "categories": {
     "latent-visual-reasoning": {
       "name": "Latent Visual Reasoning",
@@ -44,10 +44,10 @@
     },
     "vision-jev": {
       "name": "Vision-Jev",
-      "papers": 32,
-      "papers_last_30d": 16,
-      "papers_new_7d": 2,
-      "rows_in_doc": 32
+      "papers": 67,
+      "papers_last_30d": 36,
+      "papers_new_7d": 4,
+      "rows_in_doc": 67
     }
   }
 }

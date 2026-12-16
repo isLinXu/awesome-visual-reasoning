@@ -78,7 +78,7 @@ def is_negative(paper: Dict[str, Any], negatives: List[str]) -> bool:
 
 def has_modality_anchor(paper: Dict[str, Any], anchors: List[str]) -> bool:
     text = f"{paper['title']} {paper['abstract']}".lower()
-    return any(a.lower() in text for a in anchors)
+    return any(re.search(rf"\b{re.escape(a.lower())}\b", text) is not None for a in anchors)
 
 
 def classify(

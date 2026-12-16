@@ -26,15 +26,21 @@ meta:
     modality_anchors:
       - image
       - images
+      - imaging
       - visual
       - vision
       - video
+      - videos
       - multimodal
       - multi-modal
       - mllm
+      - mllms
       - vlm
+      - vlms
       - "vision-language"
+      - vqa
       - screenshot
+      - screenshots
       - gui
       - pixel
       - pixels
@@ -48,6 +54,14 @@ meta:
     - "NanmiCoder/cc-haha"                 # Claude Code 桌面工作台，编程助手而非视觉推理
     - "the-open-agent/openagent"           # 通用个人助理，视觉只是附属能力
     - "feder-cr/invisible_playwright_mcp"  # 反爬 MCP，与视觉推理无关
+    - "modelscope/ms-swift"                # 通用微调框架（topics 含 jev），非视觉推理/决策专仓
+    - "szczyglis-dev/py-gpt"               # 通用桌面聊天客户端
+    - "ZeroTang05/VideoAdGuard"            # 浏览器文本评论过滤插件
+    - "jevois/jevois"                      # 2017 智能相机硬件框架（同名碰撞，非 Jev 决策模型）
+    - "jevois/jevoisextra"                 # 同名硬件相机扩展模块
+    - "jevajs/Jeva"                        # JavaScript 教程仓库（同名碰撞）
+    - "j-east/JevonsCameraViewer"          # USB 摄像头预览工具（前缀碰撞）
+    - "managedcode/LlmTestServer"          # .NET LLM 接口 Mock 测试服务（topics 泛标）
 
 # 打分权重：命中 strong / medium / weak 关键词时累加
 weights:
@@ -350,34 +364,45 @@ categories:
     doc: "docs/vision-jev.md"
     github_min_stars: 5
     intro: >-
-      将 Jev 式类型化快决策（System-1 Typed Decision）拓展至像素、GUI 与视频流：
+      将 Jev 式类型化快决策（System-1 Typed Decision）拓展至像素、GUI、视频流与具身导航/VLA：
       跳过自回归自由文本解码（T_decode = 0），在单次前向或共享视觉前缀 KV-Cache 上
       直接通过校准决策头输出候选集条件概率、布尔判定、标量打分或空间/时序指针，
       并通过误差预算门控与 System-2 审慎视觉推理无缝路由衔接。
     arxiv_queries:
-      - 'all:"visual jev" OR all:"vision jev" OR all:"vision-jev" OR all:"visual-jev"'
-      - 'all:"jev-vision" OR all:"pixeljev" OR all:"videojev" OR all:"gui-jev" OR all:"jev-mobile" OR all:"scopeact" OR all:"thinkjev" OR all:"jeveration"'
-      - 'all:"visual decision model" OR all:"visual decision models" OR all:"visual choice model" OR all:"visualdecision"'
-      - '(all:"typed decision" OR all:"typed decisions") AND (all:visual OR all:vision OR all:image OR all:video OR all:gui OR all:multimodal)'
-      - '(all:"system one model" OR all:"system one models") AND (all:visual OR all:vision OR all:video OR all:gui OR all:image OR all:multimodal)'
-      - 'all:jev AND (all:visual OR all:vision OR all:video OR all:gui OR all:pixel OR all:multimodal)'
+      - 'all:"visual jev" OR all:"vision jev" OR all:"vision-jev" OR all:"visual-jev" OR all:"jev-vision" OR all:"jev-visual" OR all:"fastjev" OR all:"vidm"'
+      - 'all:"pixeljev" OR all:"videojev" OR all:"gui-jev" OR all:"jev-mobile" OR all:"scopeact" OR all:"jeveration" OR all:"unijev" OR all:"onejev" OR all:"pixelone"'
+      - 'all:"medjev" OR all:"surgjev" OR all:"slidejev" OR all:"retijev" OR all:"nujev" OR all:"omnimed-jev" OR all:"facejev" OR all:"forensicjev" OR all:"editjev" OR all:"jevqa"'
+      - 'all:"jevvla" OR all:"jev-wam" OR all:"memjev" OR all:"robojev" OR all:"navjev" OR all:"jevnavagent" OR all:"agenticjevnav" OR all:"mjev-spatial" OR all:"geojev" OR all:"eo-jev"'
+      - 'all:"blip-live-jev" OR all:"vlx-decide" OR all:"intern-decision" OR all:"biarbiter" OR all:"loopseek" OR all:"s1arena-mm" OR all:"humandec" OR all:"meddm-bench" OR all:"decisionrobust"'
+      - 'all:"visual decision model" OR all:"visual decision models" OR all:"visual choice model" OR all:"visualdecision" OR all:"visualjevbench" OR all:"omnidecisionbench"'
+      - '(ti:jev OR abs:jev) AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:pixel OR ti:multimodal OR ti:vlm OR ti:vqa OR ti:navigation OR ti:embodied OR ti:robot)'
+      - '(ti:jev OR abs:jev) AND (abs:image OR abs:images OR abs:imaging OR abs:pixel OR abs:gui OR abs:screenshot)'
+      - '(ti:jev OR abs:jev) AND (abs:visual OR abs:vision OR abs:video OR abs:vlm OR abs:mllm OR abs:multimodal)'
+      - '(ti:"system one" OR ti:"system-1" OR ti:"typed decisions" OR ti:"decision models") AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:multimodal OR ti:pixel OR abs:vlm OR abs:mllm)'
     github_queries:
       - 'jev visual in:name,description,topics'
       - 'jev vision in:name,description,topics'
+      - 'jev video in:name,description,topics'
       - 'jev gui in:name,description,topics'
-      - 'videojev in:name,description,topics'
-      - 'thinkjev in:name,description,topics'
-      - 'BLIPLiveJev in:name,description,topics'
-      - 'VLX-Decide in:name,description,topics'
+      - 'jev multimodal in:name,description,topics'
+      - 'videojev OR onejev OR jeveration in:name,description,topics'
+      - 'Valen multimodal decision in:name,description,topics'
+      - 'Flide jev in:name,description,topics'
+      - 'EarthJev OR MedJev OR MemJev OR JevVLA in:name,description,topics'
+      - 'VLX-Decide OR UniJev OR NavJev in:name,description,topics'
       - '"visual decision model" in:name,description,topics'
     classics:
       - {id: "2609.25845", expect: "visual jev", note: "Visual Jev 开山之作：单次共享视觉前缀编码 + 批量独立问题后缀掩码并行，直接从 LM Head 输出校准候选概率"}
       - {id: "2609.29283", expect: "pixel", note: "PixelJev：系统研究轻量开源多模态模型从原生像素直接输出运行时候选集校准概率的迁移机制与校准边界"}
       - {id: "2609.30186", expect: "mobile", note: "Jev-Mobile / ScopeAct：高层 VLM 低频规划 + 轻量类型化视觉决策模型高频执行的双频移动端 GUI 智能体"}
+      - {id: "2610.11379", expect: "fastjev", note: "FastJEV：深入剖析多模态候选直接评分中的推理状态冗余，实现紧凑高吞吐 JEV 推理加速"}
       - {id: "2610.18615", expect: "videojev", note: "VideoJev：面向视频理解与交互的 System-1 模型，免自回归解码统一时序片段定位与多选问答并支持跨轮缓存复用"}
-      - {id: "2610.37732", expect: "thinkjev", note: "ThinkJev：单模型统一 System-1 直出校准概率与按误差预算自适应触发 System-2 思考，桥接快慢类型化决策"}
-      - {id: "2611.24738", expect: "jeveration", note: "Jeveration：探索 System-1 决策模型与生成能力的统一边界，拓展快系统在受控输出空间中的表达力"}
+      - {id: "2610.25784", expect: "unijev", note: "UniJev：在图文音三模态 System-1 决策模型中解耦分类准确率与概率校准度，构建跨模态统一快决策基线"}
+      - {id: "2610.35010", expect: "jevvla", note: "JevVLA：将 Jev 式能量化候选评分引入具身视觉–语言–动作（VLA）策略，统一离散候选选择与连续动作块适应"}
+      - {id: "2611.24738", expect: "jeveration", note: "Jeveration：探索 System-1 单次前向决策范式与高质量视觉生成的统一边界"}
+      - {id: "2611.29773", expect: "s1arena-mm", note: "S1Arena-MM：系统评测哪些多模态判别任务可安全交由 OneJev / Jev-Omni 等 System-1 模型独立完成"}
       - {id: "2611.35786", expect: "gui-jev", note: "GUI-JEV：基于共享视觉指针与块内偏移精炼的单次前向 GUI 动作选择架构，并构建 OSWorld-JEV 评测基准"}
+      - {id: "2612.07612", expect: "blip-live-jev", note: "BLIP-Live-Jev：面向主动流式视频助手的 Jev 式实时响应时机与交互决策控制器"}
       - {id: "2612.14465", expect: "visual decision", note: "VisualDecision：在 5,561 个证据保持视觉变换下解耦重复采样噪声与视觉偏移敏感度的视觉决策模型稳定性基准"}
     keywords:
       strong:
@@ -388,42 +413,105 @@ categories:
         - "jev-vision"
         - "jev-visual"
         - "jev-style"
+        - "jev-like"
+        - "jev-based"
+        - "jev-inspired"
         - "pixeljev"
         - "videojev"
         - "gui-jev"
         - "gui_jev"
         - "jev-mobile"
         - "scopeact"
-        - "thinkjev"
         - "jeveration"
         - "openjev"
         - "unijev"
+        - "onejev"
+        - "omnijev"
+        - "jev-omni"
+        - "jevany"
+        - "fastjev"
+        - "vidm"
         - "forensicjev"
+        - "facejev"
+        - "editjev"
+        - "medjev"
+        - "surgjev"
+        - "slidejev"
+        - "retijev"
+        - "nujev"
+        - "omnimed-jev"
+        - "geojev"
+        - "earthjev"
+        - "eo-jev"
+        - "jevqa"
+        - "mjev-spatial"
+        - "jevvla"
+        - "jev-wam"
+        - "memjev"
+        - "robojev"
+        - "jev-ad"
+        - "navjev"
+        - "jevnavagent"
+        - "agenticjevnav"
+        - "beliefnav"
         - "blip-live-jev"
         - "bliplivejev"
         - "vlx-decide"
+        - "intern-decision"
+        - "biarbiter"
+        - "loopseek"
         - "pixelone"
+        - "visualdecision"
         - "visualjevbench"
         - "omnidecisionbench"
+        - "s1arena-mm"
+        - "humandec"
+        - "meddm-bench"
+        - "decisionrobust"
         - "visual decision model"
         - "visual decision models"
         - "visual choice model"
-        - "visualdecision"
+        - "visual choice models"
+        - "parallel visual decision"
+        - "direct visual decisions"
+        - "structured visual judgments"
+        - "multimodal decision model"
+        - "multimodal decision models"
+        - "multimodal decision making"
+        - "multimodal decision-making"
+        - "vision-language decision"
+        - "decision circuits"
         - "typed decision model"
         - "typed decision models"
-        - "calibrated typed decision"
-        - "calibrated typed decisions"
+        - "typed system-1"
         - "system one model"
         - "system one models"
+        - "system-one model"
+        - "system one decision"
+        - "system-one decision"
+        - "system 1 decision"
+        - "system-1 decision"
+        - "system one search"
+        - "system one routing"
+        - "system one spatial"
+        - "system one surgical"
+        - "system one vision"
+        - "fast decision model"
+        - "candidate-scoring decision"
       medium:
         - "typed decision"
         - "typed decisions"
+        - "system-one"
+        - "system one"
+        - "decision model"
+        - "decision models"
         - "shared visual context"
         - "shared visual prefix"
         - "candidate-conditioned"
         - "direct candidate scoring"
         - "prefill-only"
         - "runtime candidate set"
+        - "single-forward"
       weak:
         - "calibrated probabilities"
         - "forced-choice"
@@ -451,15 +539,30 @@ github_seed:
   - {full_name: "OpenAdaptAI/OpenAdapt", category: agentic-vision}
   - {full_name: "guanxuyu-sv/Visual-Jev", category: vision-jev}
   - {full_name: "MCG-NJU/VideoJev", category: vision-jev}
+  - {full_name: "Valen-Team/Valen", category: vision-jev}
+  - {full_name: "OmniJev/Flide", category: vision-jev}
+  - {full_name: "OmniJev/OneJev", category: vision-jev}
   - {full_name: "OmniJev/PlayJev", category: vision-jev}
+  - {full_name: "Carol-lyh/Jeveration", category: vision-jev}
+  - {full_name: "SimpleJev/JevAny", category: vision-jev}
+  - {full_name: "Da1daidaidai/EarthJev", category: vision-jev}
+  - {full_name: "YUTA-fywoo/jev-gui-delegate", category: vision-jev}
+  - {full_name: "sqwishai/ippon", category: vision-jev}
+  - {full_name: "savka777/jev-use", category: vision-jev}
+  - {full_name: "hr98w/jev-visual", category: vision-jev}
+  - {full_name: "IamBusy/OpenJev-Vision", category: vision-jev}
+  - {full_name: "JunMa11/MedJev", category: vision-jev}
+  - {full_name: "zfkarl/MedJev", category: vision-jev}
+  - {full_name: "primorLee/JEV-WAM", category: vision-jev}
+  - {full_name: "jhq1234/MemJev", category: vision-jev}
+  - {full_name: "Kai-Sheng-caesar/NavJev-Code", category: vision-jev}
+  - {full_name: "ZJU4EmbodiedAI/JevVLA", category: vision-jev}
+  - {full_name: "wjnwjnwj/UniJev", category: vision-jev}
   - {full_name: "ZihuaEvan/GUI_JEV", category: vision-jev}
-  - {full_name: "ding-xiaolu/ThinkJev", category: vision-jev}
-  - {full_name: "xinwang-nwpu/jev-mobile", category: vision-jev}
-  - {full_name: "droidrun/mobile-jev", category: vision-jev}
   - {full_name: "sseanliu/Jev-Vision", category: vision-jev}
   - {full_name: "jiangxiluning/Visual-Jev", category: vision-jev}
-  - {full_name: "IamBusy/OpenJev-Vision", category: vision-jev}
-  - {full_name: "hr98w/jev-visual", category: vision-jev}
+  - {full_name: "jin-s13/OpenVisualJev", category: vision-jev}
+  - {full_name: "lytang63/OmniMed-Jev", category: vision-jev}
   - {full_name: "Trilarflagz/VisualDecision", category: vision-jev}
   - {full_name: "SalesforceAIResearch/BLIPLiveJev", category: vision-jev}
   - {full_name: "om-ai-lab/VLX-Decide", category: vision-jev}

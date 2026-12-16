@@ -46,7 +46,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,206<!--/STATS:papers-->** | **<!--STATS:papers_new-->+42<!--/STATS:papers_new-->** | **<!--STATS:repos-->148<!--/STATS:repos-->** | **<!--STATS:stars-->369,943<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,240<!--/STATS:papers-->** | **<!--STATS:papers_new-->+44<!--/STATS:papers_new-->** | **<!--STATS:repos-->178<!--/STATS:repos-->** | **<!--STATS:stars-->373,081<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
@@ -170,7 +170,7 @@ flowchart TB
 | 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 9 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
 | 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
 | ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> |
-| 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video pointer heads | [vision-jev.md](docs/vision-jev.md) | 8 | <!--STATS:cat_vision-jev-->32<!--/STATS:cat_vision-jev--> |
+| 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video/VLA pointer heads | [vision-jev.md](docs/vision-jev.md) | 12 | <!--STATS:cat_vision-jev-->67<!--/STATS:cat_vision-jev--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
 
@@ -178,7 +178,7 @@ flowchart TB
 
 ## Curated Foundational Literature
 
-The table below highlights representative landmark works that defined paradigms or evaluation protocols across the tracked fronts. All **48** core foundational milestones (`2023–2025`, analyzed in [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)) together with **8** representative `2026` **Vision-Jev** milestones (archived in [`config/taxonomy.yml`](config/taxonomy.yml)) are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
+The table below highlights representative landmark works that defined paradigms or evaluation protocols across the tracked fronts. All **48** core foundational milestones (`2023–2025`, analyzed in [**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)) together with **12** representative `2026` **Vision-Jev** milestones (archived in [`config/taxonomy.yml`](config/taxonomy.yml)) are automatically verified against arXiv IDs and expected title keywords by [`scripts/seed_classics.py`](scripts/seed_classics.py) to prevent link rot or metadata drift:
 
 | Track | Representative Milestone Paper | arXiv | Key Scientific Contribution |
 | :-- | :-- | :-- | :-- |
@@ -231,7 +231,8 @@ The table below highlights representative landmark works that defined paradigms 
 - **🎯 Vision-Jev · System-1 Visual Decision Models** (see [track survey](docs/vision-jev.md))
   - [2609.25845](https://arxiv.org/abs/2609.25845) — *Visual Jev: Accurate and Efficient Decisions from Shared Visual Context*
   - [2610.18615](https://arxiv.org/abs/2610.18615) — *VideoJev: System One Model for Video Understanding and Interaction*
-  - [2610.37732](https://arxiv.org/abs/2610.37732) — *ThinkJev: One Thought, Every Budget for Calibrated Typed Decisions*
+  - [2610.25784](https://arxiv.org/abs/2610.25784) — *UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models*
+  - [2610.35010](https://arxiv.org/abs/2610.35010) — *JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies*
   - [2611.35786](https://arxiv.org/abs/2611.35786) — *GUI-JEV: Grounded Action Selection for Fast GUI Automation*
 
 </details>

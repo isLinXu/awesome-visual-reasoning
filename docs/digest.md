@@ -7,11 +7,11 @@
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 1,240 |
-| 文档内可浏览条目 | 914 |
+| 收录论文（全量库） | 1,255 |
+| 文档内可浏览条目 | 930 |
 | 近 7 天新发布 | 44 |
-| 跟踪仓库 | 178 |
-| 跟踪仓库总 star | 373,081 |
+| 跟踪仓库 | 185 |
+| 跟踪仓库总 star | 373,624 |
 
 ## 🧠 Latent Visual Reasoning · 近 7 天新发布 2 篇
 
@@ -71,7 +71,7 @@
 ## 🎯 Vision-Jev · 近 7 天新发布 4 篇
 
 - [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) · `2026-12-14` · score 15.5
-- [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) · `2026-12-12` · score 10.5
+- [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) · `2026-12-12` · score 16.5
 - [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) · `2026-12-10` · score 31.5
 - [VisualDecision: Stability of Visual Decision Models](https://arxiv.org/abs/2612.14465) · `2026-12-09` · score 24.0
 

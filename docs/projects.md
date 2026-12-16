@@ -42,7 +42,7 @@
 | 1 | [**trycua/cua**](https://github.com/trycua/cua) | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes… | ⭐ 35,902 | +682 | +3,485 | Rust | `agentic-vision` |
 | 2 | [**netease-youdao/LobsterAI**](https://github.com/netease-youdao/LobsterAI) | Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) —… | ⭐ 6,739 | +479 | — | TypeScript | `agentic-vision` |
 | 3 | [**vercel-labs/agent-desktop**](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | ⭐ 29,077 | +467 | +4,704 | Rust | `agentic-vision` |
-| 4 | [**om-ai-lab/VLX-Decide**](https://github.com/om-ai-lab/VLX-Decide) 🆕 | A robust decision model for multimodal agents with MoR | ⭐ 276 | ≈+193 | — | Python | `vision-jev` |
+| 4 | [**om-ai-lab/VLX-Decide**](https://github.com/om-ai-lab/VLX-Decide) 🆕 | A robust decision model for multimodal agents with MoR | ⭐ 280 | ≈+196 | — | Python | `vision-jev` |
 | 5 | [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | A framework for efficient model inference with omni-modality models | ⭐ 8,390 | +155 | +606 | Python | `multimodal-reasoning` |
 | 6 | [**ComputerUseAgent/AutoCua**](https://github.com/ComputerUseAgent/AutoCua) 🆕 | Computer-use ecosystem for every OS: agent to control your phone, browser… | ⭐ 1,765 | +120 | +516 | Rust | `agentic-vision` |
 | 7 | [**Carol-lyh/Jeveration**](https://github.com/Carol-lyh/Jeveration) 🆕 | [arXiv] Jeveration: System One Models Now Generate… | ⭐ 339 | ≈+85 | — | Python | `vision-jev` |
@@ -62,43 +62,43 @@
 | 21 | [**Da1daidaidai/EarthJev**](https://github.com/Da1daidaidai/EarthJev) 🆕 | EarthJev: Efficient Visual Evidence Acquisition and Decision for UHR Remote Se… | ⭐ 113 | ≈+18 | — | Python | `vision-jev` |
 | 22 | [**xlang-ai/OSWorld-V2**](https://github.com/xlang-ai/OSWorld-V2) | OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks | ⭐ 469 | +18 | +48 | Python | `agentic-vision` |
 | 23 | [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | See, hear, and interact on your local devices. | ⭐ 27,257 | +17 | +102 | Python | `multimodal-reasoning` |
-| 24 | [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | Compile, verify, and self-heal any GUI workflow or AI agent… | ⭐ 1,932 | +14 | +48 | Python | `agentic-vision` |
-| 25 | [**SimpleJev/JevAny**](https://github.com/SimpleJev/JevAny) 🆕 | Open infrastructure for training, evaluating… | ⭐ 170 | ≈+14 | — | Python | `vision-jev` |
-| 26 | [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) 🆕 | WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Ten… | ⭐ 323 | +13 | — | Python | `multimodal-reasoning` `video-reasoning` |
-| 27 | [**xlang-ai/OSWorld**](https://github.com/xlang-ai/OSWorld) | [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in… | ⭐ 3,307 | +12 | +45 | Python | `agentic-vision` |
-| 28 | [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding… | ⭐ 2,236 | +11 | +187 | Python | `video-reasoning` |
-| 29 | [**JunMa11/MedJev**](https://github.com/JunMa11/MedJev) 🆕 | （无描述） | ⭐ 129 | ≈+11 | — | Python | `vision-jev` |
-| 30 | [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | The long-horizon computer-use harness. Run AI agents across desktop apps and t… | ⭐ 1,929 | +9 | +55 | Python | `agentic-vision` |
-| 31 | [**XD111ds/GUI-JEV-REPO**](https://github.com/XD111ds/GUI-JEV-REPO) 🆕 | （无描述） | ⭐ 25 | ≈+9 | — | Python | `vision-jev` |
-| 32 | [**DeepAleph/jevreel**](https://github.com/DeepAleph/jevreel) 🆕 | A zero-embedding approach to video intelligence… | ⭐ 55 | ≈+6 | — | Python | `vision-jev` |
-| 33 | [**Purewhiter/mobilegym**](https://github.com/Purewhiter/mobilegym) | [EMNLP 2026] MobileGym: A Verifiable and Highly Parallel Simulation Platform f… | ⭐ 886 | +6 | +20 | Python | `agentic-vision` |
-| 34 | [**skalesapp/skales**](https://github.com/skalesapp/skales) | Personal AI agent harness for macOS, Windows, Linux, Android & iOS… | ⭐ 2,250 | +6 | +9 | — | `agentic-vision` |
-| 35 | [**OmniJev/PlayJev**](https://github.com/OmniJev/PlayJev) 🆕 | 🚀🚀 A 0.8B JEV-like multimodal model playing GUI games directly from raw pixels… | ⭐ 73 | ≈+6 | — | JavaScript | `vision-jev` |
-| 36 | [**guanxuyu-sv/Visual-Jev**](https://github.com/guanxuyu-sv/Visual-Jev) 🆕 | （无描述） | ⭐ 63 | ≈+5 | — | Python | `vision-jev` |
-| 37 | [**X-PLUG/MobileAgent**](https://github.com/X-PLUG/MobileAgent) | Mobile-Agent: The Powerful GUI Agent Family | ⭐ 9,444 | +5 | +62 | Python | `agentic-vision` |
-| 38 | [**microsoft/OmniParser**](https://github.com/microsoft/OmniParser) | A simple screen parsing tool towards pure vision based GUI agent | ⭐ 25,684 | +5 | +58 | Jupyter Notebook | `agentic-vision` |
-| 39 | [**jhq1234/MemJev**](https://github.com/jhq1234/MemJev) 🆕 | MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memo… | ⭐ 10 | ≈+5 | — | — | `vision-jev` |
-| 40 | [**zfkarl/MedJev**](https://github.com/zfkarl/MedJev) 🆕 | MedJev: A System One Vision-Language Decision Model for Fast and Effective Med… | ⭐ 21 | ≈+5 | — | Python | `vision-jev` |
-| 41 | [**e2b-dev/open-computer-use**](https://github.com/e2b-dev/open-computer-use) | AI computer use powered by open source LLMs and E2B Desktop Sandbox | ⭐ 2,430 | +4 | +19 | Python | `agentic-vision` |
-| 42 | [**OSU-NLP-Group/GUI-Agents-Paper-List**](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) | Awesome GUI Agent Paper List | ⭐ 941 | +4 | +9 | TypeScript | `agentic-vision` |
-| 43 | [**MoonshotAI/Kimi-K2.5**](https://github.com/MoonshotAI/Kimi-K2.5) | Open Visual Agentic Intelligence | ⭐ 2,322 | +4 | -1 | — | `agentic-vision` |
-| 44 | [**IamBusy/OpenJev-Vision**](https://github.com/IamBusy/OpenJev-Vision) 🆕 | Open visual probability research: encode an image once… | ⭐ 43 | ≈+3 | — | Python | `vision-jev` |
-| 45 | [**PsiACE/dohnuts**](https://github.com/PsiACE/dohnuts) 🆕 | Dohnuts builds small multimodal models for direct decisions… | ⭐ 39 | ≈+3 | — | Python | `vision-jev` |
-| 46 | [**Tongyi-MAI/OpenGCUA**](https://github.com/Tongyi-MAI/OpenGCUA) 🆕 | An open-source stack for generalist computer-use agents… | ⭐ 646 | +3 | +40 | HTML | `agentic-vision` |
-| 47 | [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at… | ⭐ 697 | +3 | +21 | Python | `multimodal-reasoning` |
-| 48 | [**OpenMOSS/MOSS-VL**](https://github.com/OpenMOSS/MOSS-VL) | An open-weight 11B model series for long-form and real-time video understandin… | ⭐ 852 | +3 | +19 | C++ | `video-reasoning` |
-| 49 | [**ctoldigital/axuse**](https://github.com/ctoldigital/axuse) 🆕 | Accessibility-first browser & computer use for AI agents — one MCP server for… | ⭐ 822 | +3 | +18 | JavaScript | `agentic-vision` |
-| 50 | [**IPADS-SAI/MobiAgent**](https://github.com/IPADS-SAI/MobiAgent) | The Intelligent GUI Agent for Mobile Phones | ⭐ 1,945 | +3 | +10 | Python | `agentic-vision` |
-| 51 | [**bytedance/Lance**](https://github.com/bytedance/Lance) | A 3B-active-parameter native unified multimodal model for image and video unde… | ⭐ 1,378 | +3 | +10 | Python | `video-reasoning` |
-| 52 | [**yoloytang/BVB**](https://github.com/yoloytang/BVB) | BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction… | ⭐ 130 | +3 | +6 | Python | `video-reasoning` |
-| 53 | [**ZJU-REAL/Awesome-GUI-Agents**](https://github.com/ZJU-REAL/Awesome-GUI-Agents) | A curated collection of resources, tools… | ⭐ 474 | +3 | +5 | — | `agentic-vision` |
-| 54 | [**Sivasuthan9/fovea**](https://github.com/Sivasuthan9/fovea) 🆕 | A fast image decision model 🚀 \| 1k+ downloads in first 2 weeks on HF🤗 | ⭐ 20 | ≈+3 | — | Python | `vision-jev` |
-| 55 | [**Trilarflagz/VisualDecision**](https://github.com/Trilarflagz/VisualDecision) 🆕 | Stability of Visual Decision Models. Code for a benchmark that separates repea… | ⭐ 3 | ≈+3 | — | Python | `vision-jev` |
-| 56 | [**hongliang-wei/jevtrainer**](https://github.com/hongliang-wei/jevtrainer) 🆕 | Easy and Efficient Decision Model Training | ⭐ 27 | ≈+2 | — | Python | `vision-jev` |
-| 57 | [**jyrao/UniSoccer**](https://github.com/jyrao/UniSoccer) | [CVPR 2025] "Towards Universal Soccer Video Understanding". | ⭐ 237 | ≈+2 | — | Python | `video-reasoning` |
-| 58 | [**SoMarkAI/docision**](https://github.com/SoMarkAI/docision) 🆕 | Jev-Inspired Multimodal Decisions for Documents. | ⭐ 18 | ≈+2 | — | Python | `vision-jev` |
-| 59 | [**Tongyi-MAI/MAI-UI**](https://github.com/Tongyi-MAI/MAI-UI) | Qwen-UI-Agent: Towards Next-Generation Real-World Centric Foundation GUI Agent | ⭐ 2,446 | +2 | +17 | Jupyter Notebook | `agentic-vision` |
-| 60 | [**sotayang/Awesome-Streaming-Video-Understanding**](https://github.com/sotayang/Awesome-Streaming-Video-Understanding) | 🔥🔥🔥 [Awesome] Latest Papers, Codes & Datasets on Streaming / Online Video Unde… | ⭐ 512 | +2 | +14 | — | `video-reasoning` |
+| 24 | [**ThinkFlowLab/system1-agents**](https://github.com/ThinkFlowLab/system1-agents) 🆕 | System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use… | ⭐ 192 | ≈+16 | — | Python | `vision-jev` |
+| 25 | [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | Compile, verify, and self-heal any GUI workflow or AI agent… | ⭐ 1,932 | +14 | +48 | Python | `agentic-vision` |
+| 26 | [**SimpleJev/JevAny**](https://github.com/SimpleJev/JevAny) 🆕 | Open infrastructure for training, evaluating… | ⭐ 170 | ≈+14 | — | Python | `vision-jev` |
+| 27 | [**YUTA-fywoo/jev-gui-delegate**](https://github.com/YUTA-fywoo/jev-gui-delegate) 🆕 | AI-assisted Windows and Chrome GUI delegation for Codex: task contracts… | ⭐ 164 | ≈+14 | — | Python | `vision-jev` |
+| 28 | [**Tencent/WeMM-Video**](https://github.com/Tencent/WeMM-Video) 🆕 | WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Ten… | ⭐ 323 | +13 | — | Python | `multimodal-reasoning` `video-reasoning` |
+| 29 | [**xlang-ai/OSWorld**](https://github.com/xlang-ai/OSWorld) | [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in… | ⭐ 3,307 | +12 | +45 | Python | `agentic-vision` |
+| 30 | [**HKUDS/VideoAgent**](https://github.com/HKUDS/VideoAgent) | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding… | ⭐ 2,236 | +11 | +187 | Python | `video-reasoning` |
+| 31 | [**savka777/jev-use**](https://github.com/savka777/jev-use) 🆕 | Say it, and your Mac does it. A computer-use harness on Jev that reads the scr… | ⭐ 135 | ≈+11 | — | Swift | `vision-jev` |
+| 32 | [**JunMa11/MedJev**](https://github.com/JunMa11/MedJev) 🆕 | （无描述） | ⭐ 129 | ≈+11 | — | Python | `vision-jev` |
+| 33 | [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | The long-horizon computer-use harness. Run AI agents across desktop apps and t… | ⭐ 1,929 | +9 | +55 | Python | `agentic-vision` |
+| 34 | [**XD111ds/GUI-JEV-REPO**](https://github.com/XD111ds/GUI-JEV-REPO) 🆕 | （无描述） | ⭐ 25 | ≈+9 | — | Python | `vision-jev` |
+| 35 | [**DeepAleph/jevreel**](https://github.com/DeepAleph/jevreel) 🆕 | A zero-embedding approach to video intelligence… | ⭐ 55 | ≈+6 | — | Python | `vision-jev` |
+| 36 | [**Purewhiter/mobilegym**](https://github.com/Purewhiter/mobilegym) | [EMNLP 2026] MobileGym: A Verifiable and Highly Parallel Simulation Platform f… | ⭐ 886 | +6 | +20 | Python | `agentic-vision` |
+| 37 | [**skalesapp/skales**](https://github.com/skalesapp/skales) | Personal AI agent harness for macOS, Windows, Linux, Android & iOS… | ⭐ 2,250 | +6 | +9 | — | `agentic-vision` |
+| 38 | [**OmniJev/PlayJev**](https://github.com/OmniJev/PlayJev) 🆕 | 🚀🚀 A 0.8B JEV-like multimodal model playing GUI games directly from raw pixels… | ⭐ 73 | ≈+6 | — | JavaScript | `vision-jev` |
+| 39 | [**guanxuyu-sv/Visual-Jev**](https://github.com/guanxuyu-sv/Visual-Jev) 🆕 | （无描述） | ⭐ 63 | ≈+5 | — | Python | `vision-jev` |
+| 40 | [**X-PLUG/MobileAgent**](https://github.com/X-PLUG/MobileAgent) | Mobile-Agent: The Powerful GUI Agent Family | ⭐ 9,444 | +5 | +62 | Python | `agentic-vision` |
+| 41 | [**microsoft/OmniParser**](https://github.com/microsoft/OmniParser) | A simple screen parsing tool towards pure vision based GUI agent | ⭐ 25,684 | +5 | +58 | Jupyter Notebook | `agentic-vision` |
+| 42 | [**jhq1234/MemJev**](https://github.com/jhq1234/MemJev) 🆕 | MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memo… | ⭐ 10 | ≈+5 | — | — | `vision-jev` |
+| 43 | [**zfkarl/MedJev**](https://github.com/zfkarl/MedJev) 🆕 | MedJev: A System One Vision-Language Decision Model for Fast and Effective Med… | ⭐ 21 | ≈+5 | — | Python | `vision-jev` |
+| 44 | [**e2b-dev/open-computer-use**](https://github.com/e2b-dev/open-computer-use) | AI computer use powered by open source LLMs and E2B Desktop Sandbox | ⭐ 2,430 | +4 | +19 | Python | `agentic-vision` |
+| 45 | [**OSU-NLP-Group/GUI-Agents-Paper-List**](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) | Awesome GUI Agent Paper List | ⭐ 941 | +4 | +9 | TypeScript | `agentic-vision` |
+| 46 | [**MoonshotAI/Kimi-K2.5**](https://github.com/MoonshotAI/Kimi-K2.5) | Open Visual Agentic Intelligence | ⭐ 2,322 | +4 | -1 | — | `agentic-vision` |
+| 47 | [**IamBusy/OpenJev-Vision**](https://github.com/IamBusy/OpenJev-Vision) 🆕 | Open visual probability research: encode an image once… | ⭐ 43 | ≈+3 | — | Python | `vision-jev` |
+| 48 | [**PsiACE/dohnuts**](https://github.com/PsiACE/dohnuts) 🆕 | Dohnuts builds small multimodal models for direct decisions… | ⭐ 39 | ≈+3 | — | Python | `vision-jev` |
+| 49 | [**Tongyi-MAI/OpenGCUA**](https://github.com/Tongyi-MAI/OpenGCUA) 🆕 | An open-source stack for generalist computer-use agents… | ⭐ 646 | +3 | +40 | HTML | `agentic-vision` |
+| 50 | [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at… | ⭐ 697 | +3 | +21 | Python | `multimodal-reasoning` |
+| 51 | [**OpenMOSS/MOSS-VL**](https://github.com/OpenMOSS/MOSS-VL) | An open-weight 11B model series for long-form and real-time video understandin… | ⭐ 852 | +3 | +19 | C++ | `video-reasoning` |
+| 52 | [**ctoldigital/axuse**](https://github.com/ctoldigital/axuse) 🆕 | Accessibility-first browser & computer use for AI agents — one MCP server for… | ⭐ 822 | +3 | +18 | JavaScript | `agentic-vision` |
+| 53 | [**IPADS-SAI/MobiAgent**](https://github.com/IPADS-SAI/MobiAgent) | The Intelligent GUI Agent for Mobile Phones | ⭐ 1,945 | +3 | +10 | Python | `agentic-vision` |
+| 54 | [**bytedance/Lance**](https://github.com/bytedance/Lance) | A 3B-active-parameter native unified multimodal model for image and video unde… | ⭐ 1,378 | +3 | +10 | Python | `video-reasoning` |
+| 55 | [**yoloytang/BVB**](https://github.com/yoloytang/BVB) | BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction… | ⭐ 130 | +3 | +6 | Python | `video-reasoning` |
+| 56 | [**ZJU-REAL/Awesome-GUI-Agents**](https://github.com/ZJU-REAL/Awesome-GUI-Agents) | A curated collection of resources, tools… | ⭐ 474 | +3 | +5 | — | `agentic-vision` |
+| 57 | [**Sivasuthan9/fovea**](https://github.com/Sivasuthan9/fovea) 🆕 | A fast image decision model 🚀 \| 1k+ downloads in first 2 weeks on HF🤗 | ⭐ 20 | ≈+3 | — | Python | `vision-jev` |
+| 58 | [**Trilarflagz/VisualDecision**](https://github.com/Trilarflagz/VisualDecision) 🆕 | Stability of Visual Decision Models. Code for a benchmark that separates repea… | ⭐ 3 | ≈+3 | — | Python | `vision-jev` |
+| 59 | [**hongliang-wei/jevtrainer**](https://github.com/hongliang-wei/jevtrainer) 🆕 | Easy and Efficient Decision Model Training | ⭐ 27 | ≈+2 | — | Python | `vision-jev` |
+| 60 | [**jcpsimmons/jev-macos-loop**](https://github.com/jcpsimmons/jev-macos-loop) 🆕 | Open-source macOS AI computer use and native GUI automation on Apple silicon… | ⭐ 30 | ≈+2 | — | JavaScript | `vision-jev` |
 <!-- table:end repos -->
 
 ## 怎么读这张榜

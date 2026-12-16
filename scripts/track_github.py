@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -156,11 +157,13 @@ def render_row(rank: int, repo: Dict[str, Any]) -> str:
     return row
 
 
-def is_relevant(item: Dict[str, Any], category: Dict[str, Any]) -> bool:
+def is_relevant(item: Dict[str, Any], category: Dict[str, Any], anchors: Optional[List[str]] = None) -> bool:
     """搜索结果的相关性闸门。
 
-    GitHub 搜索是"分词匹配"，`video llm` 会命中"用 LLM 生成短视频"这类无关仓库
-    （star 还特别高）。这里要求名称/描述/topics 里真的出现该赛道的强或中档关键词。
+    GitHub 搜索是"分词匹配"，`video llm` 会命中"用 LLM 生成短视频"这类无关仓库，
+    `jev` 也会命中纯文本路由或缩写碰撞仓库。这里同时要求：
+      1) 名称/描述/topics 命中至少一个视觉模态锚点（词边界匹配）
+      2) 名称/描述/topics 出现该赛道的强或中档关键词
     种子仓库不走这道闸门——它们是人挑的。
     """
     keywords = category.get("keywords") or {}
@@ -172,6 +175,8 @@ def is_relevant(item: Dict[str, Any], category: Dict[str, Any]) -> bool:
             " ".join(item.get("topics") or []),
         ]
     ).lower()
+    if anchors and not any(re.search(rf"\b{re.escape(a.lower())}\b", text) for a in anchors):
+        return False
     return any(t.lower() in text for t in terms)
 
 
@@ -199,12 +204,14 @@ def main() -> int:
 
     found: Dict[str, Dict[str, Any]] = {}
 
+    anchors = (meta.get("filters") or {}).get("modality_anchors") or []
+
     def merge(item: Dict[str, Any], category: str, check_relevance: bool = False) -> bool:
         if (item.get("full_name") or "").lower() in blocklist:
             return False
         if check_relevance:
             cat = next((c for c in config["categories"] if c["id"] == category), None)
-            if cat is not None and not is_relevant(item, cat):
+            if cat is not None and not is_relevant(item, cat, anchors):
                 return False
         norm = normalize(item, category)
         if norm["archived"]:

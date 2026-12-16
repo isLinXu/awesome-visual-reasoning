@@ -82,11 +82,14 @@ def has_modality_anchor(paper: Dict[str, Any], anchors: List[str]) -> bool:
 
 
 def classify(
-    paper: Dict[str, Any], config: Dict[str, Any], allowed: Optional[set[str]] = None
+    paper: Dict[str, Any],
+    config: Dict[str, Any],
+    allowed: Optional[set[str]] = None,
+    negatives: Optional[List[str]] = None,
 ) -> Optional[Tuple[str, float]]:
     """返回 (赛道 id, 最高分)；不过闸门则返回 None。
 
-    三道闸门：模态锚点 → strong 关键词命中 → 最低分。
+    三道闸门：负向词过滤（支持赛道级 negative_exempt 豁免）→ 模态锚点 → strong 关键词命中 → 最低分。
     allowed 限定候选赛道——单赛道运行时必须传，否则论文会被分到没在跑的赛道里丢掉。
     """
     filters = (config["meta"].get("filters") or {})
@@ -95,10 +98,15 @@ def classify(
     if anchors and not has_modality_anchor(paper, anchors):
         return None
 
+    base_neg = negatives or []
     weights = config["weights"]
     best: Optional[Tuple[str, float, int]] = None
     for cat in config["categories"]:
         if allowed is not None and cat["id"] not in allowed:
+            continue
+        exempt = {e.lower() for e in (cat.get("negative_exempt") or [])}
+        cat_neg = [n for n in base_neg if n.lower() not in exempt]
+        if cat_neg and is_negative(paper, cat_neg):
             continue
         s, strong_hits = score_paper(paper, cat, weights)
         if best is None or s > best[1]:
@@ -277,9 +285,7 @@ def main() -> int:
             if p["arxiv_id"] in seen_ids:
                 continue
             seen_ids.add(p["arxiv_id"])
-            if is_negative(p, negatives):
-                continue
-            verdict = classify(p, config, allowed_ids)
+            verdict = classify(p, config, allowed_ids, negatives)
             if verdict is None:
                 continue
             best_id, score = verdict
@@ -297,9 +303,7 @@ def main() -> int:
                 indexed[p["arxiv_id"]]["hf_upvotes"] = p.get("hf_upvotes", 0)
                 indexed[p["arxiv_id"]].setdefault("github_repo", p.get("github_repo", ""))
                 continue
-            if is_negative(p, negatives):
-                continue
-            verdict = classify(p, config, allowed_ids)
+            verdict = classify(p, config, allowed_ids, negatives)
             if verdict is None:
                 continue
             best_id, score = verdict

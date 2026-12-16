@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:57:19Z",
+  "updated": "2026-12-16T10:33:04Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10823,9 +10823,10 @@
       "published": "2026-11-24",
       "url": "https://arxiv.org/abs/2611.33368",
       "categories": [
-        "video-reasoning"
+        "video-reasoning",
+        "vision-jev"
       ],
-      "score": 6.0,
+      "score": 12.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-24"
     },
@@ -10947,7 +10948,7 @@
         "agentic-vision",
         "vision-jev"
       ],
-      "score": 13.5,
+      "score": 19.5,
       "primary_category": "cs.LG",
       "first_seen": "2026-11-27"
     },
@@ -12983,8 +12984,8 @@
       "categories": [
         "vision-jev"
       ],
-      "score": 10.5,
-      "primary_category": "",
+      "score": 16.5,
+      "primary_category": "cs.CV",
       "first_seen": "2026-12-12"
     },
     "2612.16507": {
@@ -13042,6 +13043,17 @@
       "primary_category": "cs.AI",
       "first_seen": "2026-12-07"
     },
+    "2612.10068": {
+      "title": "Can Decision Models Authorize Actions Safely When Visual Relations Change?",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.10068",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-06"
+    },
     "2612.09104": {
       "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
       "published": "2026-12-05",
@@ -13063,17 +13075,6 @@
       "score": 3.0,
       "primary_category": "cs.RO",
       "first_seen": "2026-12-05"
-    },
-    "2612.08250": {
-      "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
-      "published": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.08250",
-      "categories": [
-        "vision-jev"
-      ],
-      "score": 18.0,
-      "primary_category": "cs.LG",
-      "first_seen": "2026-12-04"
     },
     "2612.07612": {
       "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
@@ -13152,6 +13153,28 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-30"
     },
+    "2611.40389": {
+      "title": "Executable Decision Circuits of Multimodal Large Language Models",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40389",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-30"
+    },
+    "2611.40847": {
+      "title": "OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40847",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-30"
+    },
     "2611.40421": {
       "title": "BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making",
       "published": "2026-11-30",
@@ -13162,6 +13185,17 @@
       "score": 6.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-11-30"
+    },
+    "2611.38866": {
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38866",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-28"
     },
     "2611.38857": {
       "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
@@ -13206,6 +13240,17 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-24"
+    },
+    "2611.30096": {
+      "title": "When \"A or B\" Is Less Likely than A: Coherent Probabilities for Vision Decision Models",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30096",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
     },
     "2611.30235": {
       "title": "PixelOne: From Options to Pixels in a Single Forward for GUI Grounding",
@@ -13295,6 +13340,17 @@
       "primary_category": "cs.AI",
       "first_seen": "2026-11-19"
     },
+    "2611.24738": {
+      "title": "Jeveration: System One Models Now Generate",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.24738",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 21.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-18"
+    },
     "2611.22879": {
       "title": "SlideJev: Order-Stable and Tissue-Grounded Jev Decisions for Whole-Slide Pathology",
       "published": "2026-11-17",
@@ -13328,6 +13384,28 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-16"
     },
+    "2611.21995": {
+      "title": "Deciding Without Pointing: A Case Study of Whether a Decision Model Localizes the Anomalies It Detects",
+      "published": "2026-11-16",
+      "url": "https://arxiv.org/abs/2611.21995",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-16"
+    },
+    "2611.19912": {
+      "title": "AgenticJevNav: Agentic Object Search and Navigation via Event-Driven Verification",
+      "published": "2026-11-15",
+      "url": "https://arxiv.org/abs/2611.19912",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-15"
+    },
     "2611.11359": {
       "title": "NuJEV: Structured Visual Judgments for Consistent Nuclei Quantification",
       "published": "2026-11-08",
@@ -13350,16 +13428,16 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-06"
     },
-    "2611.03360": {
-      "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
-      "published": "2026-11-02",
-      "url": "https://arxiv.org/abs/2611.03360",
+    "2611.05448": {
+      "title": "Jev with Foresight: Safe Language-Guided Autonomous Driving via a Language World Model",
+      "published": "2026-11-03",
+      "url": "https://arxiv.org/abs/2611.05448",
       "categories": [
         "vision-jev"
       ],
-      "score": 15.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-11-02"
+      "score": 9.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-11-03"
     },
     "2611.03371": {
       "title": "EO-Jev: Decision Model for Earth Observation",
@@ -13383,17 +13461,6 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-02"
     },
-    "2611.01631": {
-      "title": "Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks",
-      "published": "2026-11-01",
-      "url": "https://arxiv.org/abs/2611.01631",
-      "categories": [
-        "vision-jev"
-      ],
-      "score": 12.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-11-01"
-    },
     "2611.02096": {
       "title": "EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover",
       "published": "2026-11-01",
@@ -13412,7 +13479,7 @@
       "categories": [
         "vision-jev"
       ],
-      "score": 15.0,
+      "score": 18.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-10-30"
     },
@@ -13436,6 +13503,17 @@
       ],
       "score": 6.0,
       "primary_category": "cs.RO",
+      "first_seen": "2026-10-24"
+    },
+    "2610.33702": {
+      "title": "Seeing the Options: What Should a Visual Candidate See?",
+      "published": "2026-10-24",
+      "url": "https://arxiv.org/abs/2610.33702",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
       "first_seen": "2026-10-24"
     },
     "2610.32635": {
@@ -13526,6 +13604,17 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-10-12"
     },
+    "2610.15742": {
+      "title": "RSAJEV: Training-Free Abstaining Prototype Memory for Eliminating Silent Hallucination in JEV-Based Remote Sensing Classification",
+      "published": "2026-10-11",
+      "url": "https://arxiv.org/abs/2610.15742",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-11"
+    },
     "2612.23041": {
       "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
       "published": "2026-10-10",
@@ -13544,20 +13633,9 @@
       "categories": [
         "vision-jev"
       ],
-      "score": 18.0,
+      "score": 24.0,
       "primary_category": "eess.IV",
       "first_seen": "2026-10-09"
-    },
-    "2610.11316": {
-      "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
-      "published": "2026-10-08",
-      "url": "https://arxiv.org/abs/2610.11316",
-      "categories": [
-        "vision-jev"
-      ],
-      "score": 18.0,
-      "primary_category": "cs.CL",
-      "first_seen": "2026-10-08"
     },
     "2610.11379": {
       "title": "FastJEV: Understanding Redundancy for Compact JEV Inference",
@@ -13603,6 +13681,17 @@
       "primary_category": "cs.LG",
       "first_seen": "2026-09-30"
     },
+    "2609.34180": {
+      "title": "Decision Readouts for Text-Mediated Video Anomaly Detection: An Exploratory Evaluation of Jev and Qwen",
+      "published": "2026-09-28",
+      "url": "https://arxiv.org/abs/2609.34180",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-09-28"
+    },
     "2609.34969": {
       "title": "NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory",
       "published": "2026-09-28",
@@ -13613,6 +13702,17 @@
       "score": 6.0,
       "primary_category": "cs.RO",
       "first_seen": "2026-09-28"
+    },
+    "2609.33874": {
+      "title": "JET: Justification Evaluation in Transformer",
+      "published": "2026-09-27",
+      "url": "https://arxiv.org/abs/2609.33874",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-09-27"
     },
     "2609.29283": {
       "title": "From Text Decisions to Pixels: An Study of Jev-Style Visual Choice Model",
@@ -13646,6 +13746,72 @@
       "score": 12.0,
       "primary_category": "eess.IV",
       "first_seen": "2026-09-21"
+    },
+    "2612.08250": {
+      "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.08250",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-04"
+    },
+    "2611.23698": {
+      "title": "Fast closed-loop STEM navigation using vision-language models with typed decisions",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.23698",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cond-mat.mtrl-sci",
+      "first_seen": "2026-11-18"
+    },
+    "2611.03360": {
+      "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
+      "published": "2026-11-02",
+      "url": "https://arxiv.org/abs/2611.03360",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-02"
+    },
+    "2611.01631": {
+      "title": "Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks",
+      "published": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.01631",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-01"
+    },
+    "2610.11316": {
+      "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
+      "published": "2026-10-08",
+      "url": "https://arxiv.org/abs/2610.11316",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-10-08"
+    },
+    "2610.09683": {
+      "title": "System Switch: When Should a Fast Decision Model Stop and Think?",
+      "published": "2026-10-07",
+      "url": "https://arxiv.org/abs/2610.09683",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-07"
     }
   }
 }

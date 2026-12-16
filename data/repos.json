@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:59:14Z",
+  "updated": "2026-12-16T10:36:29Z",
   "repos": {
     "bytedance/UI-TARS": {
       "full_name": "bytedance/UI-TARS",
@@ -27022,7 +27022,7 @@
       "full_name": "om-ai-lab/VLX-Decide",
       "url": "https://github.com/om-ai-lab/VLX-Decide",
       "description": "A robust decision model for multimodal agents with MoR",
-      "stars": 276,
+      "stars": 280,
       "forks": 22,
       "language": "Python",
       "topics": [
@@ -27047,7 +27047,7 @@
       ],
       "delta_7d": null,
       "delta_30d": null,
-      "velocity": 27.6,
+      "velocity": 28.0,
       "is_new": true
     },
     "jin-s13/OpenVisualJev": {
@@ -27192,33 +27192,6 @@
       "delta_7d": null,
       "delta_30d": null,
       "velocity": 2.63,
-      "is_new": true
-    },
-    "earlyaidopters/away-together-starter": {
-      "full_name": "earlyaidopters/away-together-starter",
-      "url": "https://github.com/earlyaidopters/away-together-starter",
-      "description": "Free Jev-inspired AI starter: visual guide, recorded travel demo, reusable prompt and small training recipe.",
-      "stars": 17,
-      "forks": 6,
-      "language": "HTML",
-      "topics": [],
-      "pushed_at": "2026-09-23",
-      "created_at": "2026-09-23",
-      "archived": false,
-      "categories": [
-        "vision-jev"
-      ],
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "stars": 17
-        }
-      ],
-      "delta_7d": null,
-      "delta_30d": null,
-      "velocity": 0.2,
       "is_new": true
     },
     "jhq1234/MemJev": {
@@ -27529,33 +27502,6 @@
       "delta_7d": null,
       "delta_30d": null,
       "velocity": 0.21,
-      "is_new": true
-    },
-    "mani-aiml/jev-demos": {
-      "full_name": "mani-aiml/jev-demos",
-      "url": "https://github.com/mani-aiml/jev-demos",
-      "description": "Demos with Jev, TypeSafe's System One model, one folder per demo. Code behind the videos on The Agentic Enterprise.",
-      "stars": 9,
-      "forks": 4,
-      "language": "Python",
-      "topics": [],
-      "pushed_at": "2026-10-19",
-      "created_at": "2026-09-22",
-      "archived": false,
-      "categories": [
-        "vision-jev"
-      ],
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "stars": 9
-        }
-      ],
-      "delta_7d": null,
-      "delta_30d": null,
-      "velocity": 0.11,
       "is_new": true
     },
     "wjnwjnwj/UniJev": {
@@ -28013,26 +27959,146 @@
       "velocity": 1.52,
       "is_new": true
     },
-    "PAI-CUHK/MEDJEV": {
-      "full_name": "PAI-CUHK/MEDJEV",
-      "url": "https://github.com/PAI-CUHK/MEDJEV",
-      "description": "Independent JEV-inspired System One-style typed decision research for clinical evidence, biomedical NLP, calibrated probabilities, and sleep signals",
+    "ZTRRTUO/Jev-PhoneControl": {
+      "full_name": "ZTRRTUO/Jev-PhoneControl",
+      "url": "https://github.com/ZTRRTUO/Jev-PhoneControl",
+      "description": "Visual Android automation powered by three agents: vision, a text-only supervisor, and TypeSafe JEV. Executes actions through ADB with a local web console.",
+      "stars": 7,
+      "forks": 2,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-26",
+      "created_at": "2026-09-26",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 7
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.09,
+      "is_new": true
+    },
+    "savka777/jev-use": {
+      "full_name": "savka777/jev-use",
+      "url": "https://github.com/savka777/jev-use",
+      "description": "Say it, and your Mac does it. A computer-use harness on Jev that reads the screen through Accessibility. Fast, no vision model",
+      "stars": 135,
+      "forks": 19,
+      "language": "Swift",
+      "topics": [
+        "accessibility",
+        "ai",
+        "ai-agents",
+        "browser-use",
+        "computer-use",
+        "harness",
+        "jev",
+        "macos",
+        "swift",
+        "typesafe-ai",
+        "voice-control"
+      ],
+      "pushed_at": "2026-09-21",
+      "created_at": "2026-09-19",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 135
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 1.53,
+      "is_new": true
+    },
+    "jcpsimmons/jev-macos-loop": {
+      "full_name": "jcpsimmons/jev-macos-loop",
+      "url": "https://github.com/jcpsimmons/jev-macos-loop",
+      "description": "Open-source macOS AI computer use and native GUI automation on Apple silicon. Jev + OmniParser CoreML + Apple Vision OCR. Bring your own OpenRouter, Vercel AI Gateway, or TypesafeAI token.",
+      "stars": 30,
+      "forks": 1,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "ai-agents",
+        "apple-silicon",
+        "apple-vision",
+        "computer-use",
+        "coreml",
+        "desktop-automation",
+        "gui-automation",
+        "jev",
+        "macos",
+        "omniparser",
+        "openrouter",
+        "swift",
+        "typesafeai",
+        "vercel-ai-gateway"
+      ],
+      "pushed_at": "2026-09-18",
+      "created_at": "2026-09-18",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 30
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.34,
+      "is_new": true
+    },
+    "Acekorneya/POK-Agent": {
+      "full_name": "Acekorneya/POK-Agent",
+      "url": "https://github.com/Acekorneya/POK-Agent",
+      "description": "POK-Agent: a Windows computer-use AI agent. A large model plans (System 2) and a small fast model acts on screen (System 1: JEV or local Laya). Repeated tasks become muscle memory, so the big model is called less every time. Local-first, voice and vision, Rust + Tauri, open source.",
       "stars": 6,
       "forks": 0,
-      "language": "Python",
+      "language": "Rust",
       "topics": [
-        "biomedical-nlp",
-        "calibrated-probabilities",
-        "clinical-ai",
-        "evidence-reasoning",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
         "jev",
-        "medical-ai",
-        "sleep-analysis",
-        "system-one",
-        "typed-decisions"
+        "laya",
+        "llm",
+        "lm-studio",
+        "local-first",
+        "ollama",
+        "rust",
+        "self-improving-ai",
+        "speech-to-text",
+        "system-1",
+        "system-1-system-2",
+        "system-2",
+        "tauri",
+        "ui-automation",
+        "vision-language-model",
+        "windows",
+        "windows-agent-arena"
       ],
-      "pushed_at": "2026-09-23",
-      "created_at": "2026-09-22",
+      "pushed_at": "2026-11-08",
+      "created_at": "2026-09-30",
       "archived": false,
       "categories": [
         "vision-jev"
@@ -28047,7 +28113,210 @@
       ],
       "delta_7d": null,
       "delta_30d": null,
-      "velocity": 0.07,
+      "velocity": 0.08,
+      "is_new": true
+    },
+    "ThinkFlowLab/system1-agents": {
+      "full_name": "ThinkFlowLab/system1-agents",
+      "url": "https://github.com/ThinkFlowLab/system1-agents",
+      "description": "System 1 decision models (Jev, Laya, Cua-S1) as brain for agents: Browser use, computer use, games and robotics",
+      "stars": 192,
+      "forks": 28,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "browser-agent",
+        "browser-automation",
+        "claude-code-plugin",
+        "computer-use",
+        "cua",
+        "decision-model",
+        "jev",
+        "laya",
+        "mcp-server",
+        "openjiuwen",
+        "system-one"
+      ],
+      "pushed_at": "2026-12-14",
+      "created_at": "2026-09-22",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 192
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 2.26,
+      "is_new": true
+    },
+    "YUTA-fywoo/jev-gui-delegate": {
+      "full_name": "YUTA-fywoo/jev-gui-delegate",
+      "url": "https://github.com/YUTA-fywoo/jev-gui-delegate",
+      "description": "AI-assisted Windows and Chrome GUI delegation for Codex: task contracts, local execution, Jev semantic decisions, recovery and outcome verification.",
+      "stars": 164,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-27",
+      "created_at": "2026-09-25",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 164
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 2.0,
+      "is_new": true
+    },
+    "ypcypc/JEMM": {
+      "full_name": "ypcypc/JEMM",
+      "url": "https://github.com/ypcypc/JEMM",
+      "description": "Like Jev, but multimodal and open-weight: picks one candidate per question, with probabilities, from text or screenshots.",
+      "stars": 16,
+      "forks": 3,
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-09-26",
+      "created_at": "2026-09-26",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 16
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.2,
+      "is_new": true
+    },
+    "moeinheidari7829/Kev-Bio": {
+      "full_name": "moeinheidari7829/Kev-Bio",
+      "url": "https://github.com/moeinheidari7829/Kev-Bio",
+      "description": "Official code for \"Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry\" (arXiv 2611.03360)",
+      "stars": 7,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "biometry",
+        "echocardiography",
+        "jev",
+        "jev-ai",
+        "kev",
+        "medical-imaging",
+        "system-one",
+        "ultrasound"
+      ],
+      "pushed_at": "2026-11-07",
+      "created_at": "2026-11-06",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 7
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.17,
+      "is_new": true
+    },
+    "naver-ai/ReadPoint": {
+      "full_name": "naver-ai/ReadPoint",
+      "url": "https://github.com/naver-ai/ReadPoint",
+      "description": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "stars": 2,
+      "forks": 1,
+      "language": "",
+      "topics": [
+        "decision-model",
+        "edge-ai",
+        "pointing",
+        "vision-language-model",
+        "visual-grounding"
+      ],
+      "pushed_at": "2026-12-09",
+      "created_at": "2026-11-27",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 2
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.11,
+      "is_new": true
+    },
+    "dongxinsuperman/jev-phone": {
+      "full_name": "dongxinsuperman/jev-phone",
+      "url": "https://github.com/dongxinsuperman/jev-phone",
+      "description": "Jev 多模态手机自动化：面向 Android、iOS、HarmonyOS 的独立 Python 点击 SDK，毫秒级本地处理。 Jev-powered multimodal mobile automation: a standalone Python tap SDK for Android, iOS and HarmonyOS, with millisecond-level local processing.",
+      "stars": 12,
+      "forks": 1,
+      "language": "Python",
+      "topics": [
+        "android",
+        "harmonyos",
+        "ios",
+        "jev",
+        "mobile-automation",
+        "multimodal",
+        "python",
+        "sdk",
+        "ui-automation",
+        "uiautomator2",
+        "visual-grounding",
+        "webdriveragent"
+      ],
+      "pushed_at": "2026-10-15",
+      "created_at": "2026-10-12",
+      "archived": false,
+      "categories": [
+        "vision-jev"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "stars": 12
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 0.18,
       "is_new": true
     }
   }

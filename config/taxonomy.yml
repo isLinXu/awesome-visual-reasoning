@@ -44,6 +44,10 @@ meta:
       - gui
       - pixel
       - pixels
+      - rgb
+      - robot
+      - robots
+      - "autonomous driving"
   # GitHub 跟踪参数
   github_min_stars: 80
   github_max_per_query: 30
@@ -62,6 +66,20 @@ meta:
     - "jevajs/Jeva"                        # JavaScript 教程仓库（同名碰撞）
     - "j-east/JevonsCameraViewer"          # USB 摄像头预览工具（前缀碰撞）
     - "managedcode/LlmTestServer"          # .NET LLM 接口 Mock 测试服务（topics 泛标）
+    - "earlyaidopters/away-together-starter" # 旅游 Prompt 入门教程（"visual guide" 非视觉模型）
+    - "mani-aiml/jev-demos"                # 通用视频频道配套演示代码（非视觉决策模型）
+    - "PAI-CUHK/MEDJEV"                    # 生物医学文本 NLP 与睡眠信号（非医学影像视觉模型）
+    - "Baron-von-Riedesel/Jemm"            # DOS 扩展内存管理器（JEMM 缩写碰撞）
+    - "Baron-von-Riedesel/JAIUSB"          # DOS USB 工具（JEMM 缩写碰撞）
+    - "CesarBianchi/JellyfinEasyMetadataManager" # Jellyfin 媒体元数据工具（JEMM 缩写碰撞）
+    - "jemmziray-tech/jemmziray-tech"      # 个人主页仓库（JEMM 前缀碰撞）
+    - "jexp/neo4jev"                       # Neo4j 纯文本图数据库路由
+    - "avbiswas/bev-train"                 # Qwen3 纯文本选项顺序不变性训练
+    - "shitianfang/jev-use"                # 纯文本命令行 Agent 插件
+    - "TheoOliveira/pi-jev"                # 编程助手纯文本工具路由
+    - "walidboulanouar/awesome-jev-use-cases" # 通用文本 Jev 用例汇总（非视觉专仓）
+    - "kraayenjon/awesome-jev"             # 通用文本 Jev 资源汇总（非视觉专仓）
+    - "BudEcosystem/Bud-Decision-Studio"   # 通用桌面启动器
 
 # 打分权重：命中 strong / medium / weak 关键词时累加
 weights:
@@ -363,6 +381,9 @@ categories:
     emoji: "🎯"
     doc: "docs/vision-jev.md"
     github_min_stars: 5
+    negative_exempt:
+      - "text-to-image generation"
+      - "remote sensing classification"
     intro: >-
       将 Jev 式类型化快决策（System-1 Typed Decision）拓展至像素、GUI、视频流与具身导航/VLA：
       跳过自回归自由文本解码（T_decode = 0），在单次前向或共享视觉前缀 KV-Cache 上
@@ -372,13 +393,15 @@ categories:
       - 'all:"visual jev" OR all:"vision jev" OR all:"vision-jev" OR all:"visual-jev" OR all:"jev-vision" OR all:"jev-visual" OR all:"fastjev" OR all:"vidm"'
       - 'all:"pixeljev" OR all:"videojev" OR all:"gui-jev" OR all:"jev-mobile" OR all:"scopeact" OR all:"jeveration" OR all:"unijev" OR all:"onejev" OR all:"pixelone"'
       - 'all:"medjev" OR all:"surgjev" OR all:"slidejev" OR all:"retijev" OR all:"nujev" OR all:"omnimed-jev" OR all:"facejev" OR all:"forensicjev" OR all:"editjev" OR all:"jevqa"'
-      - 'all:"jevvla" OR all:"jev-wam" OR all:"memjev" OR all:"robojev" OR all:"navjev" OR all:"jevnavagent" OR all:"agenticjevnav" OR all:"mjev-spatial" OR all:"geojev" OR all:"eo-jev"'
+      - 'all:"jevvla" OR all:"jev-wam" OR all:"memjev" OR all:"robojev" OR all:"navjev" OR all:"jevnavagent" OR all:"agenticjevnav" OR all:"mjev-spatial" OR all:"geojev" OR all:"eo-jev" OR all:"rsajev"'
       - 'all:"blip-live-jev" OR all:"vlx-decide" OR all:"intern-decision" OR all:"biarbiter" OR all:"loopseek" OR all:"s1arena-mm" OR all:"humandec" OR all:"meddm-bench" OR all:"decisionrobust"'
-      - 'all:"visual decision model" OR all:"visual decision models" OR all:"visual choice model" OR all:"visualdecision" OR all:"visualjevbench" OR all:"omnidecisionbench"'
-      - '(ti:jev OR abs:jev) AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:pixel OR ti:multimodal OR ti:vlm OR ti:vqa OR ti:navigation OR ti:embodied OR ti:robot)'
-      - '(ti:jev OR abs:jev) AND (abs:image OR abs:images OR abs:imaging OR abs:pixel OR abs:gui OR abs:screenshot)'
-      - '(ti:jev OR abs:jev) AND (abs:visual OR abs:vision OR abs:video OR abs:vlm OR abs:mllm OR abs:multimodal)'
-      - '(ti:"system one" OR ti:"system-1" OR ti:"typed decisions" OR ti:"decision models") AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:multimodal OR ti:pixel OR abs:vlm OR abs:mllm)'
+      - 'all:"visual decision model" OR all:"visual decision models" OR all:"vision decision model" OR all:"vision decision models" OR all:"visual choice model" OR all:"visualdecision" OR all:"visualjevbench" OR all:"omnidecisionbench"'
+      - 'all:"pointing decision model" OR all:"pointing decision models" OR all:"executable decision circuits" OR all:"videos with decision models" OR all:"single-pass decision model" OR all:"valen-decision" OR all:"lightdecision"'
+      - '(all:"clef-flash" OR all:"clef-omni" OR all:"decision readouts" OR all:"candidate likelihoods directly" OR all:"authorize actions safely") AND (all:visual OR all:vision OR all:image OR all:video OR all:vlm OR all:screenshot OR all:multimodal)'
+      - '(ti:jev OR abs:jev) AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:pixel OR ti:multimodal OR ti:vlm OR ti:vqa OR ti:navigation OR ti:embodied OR ti:robot OR ti:driving)'
+      - '(ti:jev OR abs:jev) AND (abs:image OR abs:images OR abs:imaging OR abs:pixel OR abs:gui OR abs:screenshot OR abs:rgb)'
+      - '(ti:jev OR abs:jev) AND (abs:visual OR abs:vision OR abs:video OR abs:vlm OR abs:mllm OR abs:multimodal OR abs:robot OR abs:"autonomous driving")'
+      - '(ti:"system one" OR ti:"system-1" OR ti:"typed decisions" OR ti:"decision models") AND (ti:visual OR ti:vision OR ti:image OR ti:video OR ti:gui OR ti:multimodal OR ti:pixel OR abs:vlm OR abs:mllm OR abs:"vision-language models")'
     github_queries:
       - 'jev visual in:name,description,topics'
       - 'jev vision in:name,description,topics'
@@ -390,6 +413,8 @@ categories:
       - 'Flide jev in:name,description,topics'
       - 'EarthJev OR MedJev OR MemJev OR JevVLA in:name,description,topics'
       - 'VLX-Decide OR UniJev OR NavJev in:name,description,topics'
+      - 'ReadPoint pointing decision in:name,description,topics'
+      - 'system1-agents OR Kev-Bio OR JEV-WAM OR POK-Agent in:name,description,topics'
       - '"visual decision model" in:name,description,topics'
     classics:
       - {id: "2609.25845", expect: "visual jev", note: "Visual Jev 开山之作：单次共享视觉前缀编码 + 批量独立问题后缀掩码并行，直接从 LM Head 输出校准候选概率"}
@@ -443,6 +468,7 @@ categories:
         - "geojev"
         - "earthjev"
         - "eo-jev"
+        - "rsajev"
         - "jevqa"
         - "mjev-spatial"
         - "jevvla"
@@ -450,6 +476,12 @@ categories:
         - "memjev"
         - "robojev"
         - "jev-ad"
+        - "online latent exception detector"
+        - "kev-bio"
+        - "pok-agent"
+        - "jev-phone"
+        - "jev-macos-loop"
+        - "jev-gui-delegate"
         - "navjev"
         - "jevnavagent"
         - "agenticjevnav"
@@ -461,6 +493,8 @@ categories:
         - "biarbiter"
         - "loopseek"
         - "pixelone"
+        - "clef-flash"
+        - "clef-omni"
         - "visualdecision"
         - "visualjevbench"
         - "omnidecisionbench"
@@ -470,6 +504,10 @@ categories:
         - "decisionrobust"
         - "visual decision model"
         - "visual decision models"
+        - "vision decision model"
+        - "vision decision models"
+        - "pointing decision model"
+        - "pointing decision models"
         - "visual choice model"
         - "visual choice models"
         - "parallel visual decision"
@@ -480,7 +518,18 @@ categories:
         - "multimodal decision making"
         - "multimodal decision-making"
         - "vision-language decision"
+        - "executable decision circuits"
         - "decision circuits"
+        - "videos with decision models"
+        - "single-pass decision model"
+        - "single-pass decision models"
+        - "valen-decision"
+        - "lightdecision"
+        - "readpoint"
+        - "decision readouts"
+        - "candidate likelihoods directly"
+        - "vision-language models with typed decisions"
+        - "authorize actions safely"
         - "typed decision model"
         - "typed decision models"
         - "typed system-1"
@@ -566,3 +615,11 @@ github_seed:
   - {full_name: "Trilarflagz/VisualDecision", category: vision-jev}
   - {full_name: "SalesforceAIResearch/BLIPLiveJev", category: vision-jev}
   - {full_name: "om-ai-lab/VLX-Decide", category: vision-jev}
+  - {full_name: "naver-ai/ReadPoint", category: vision-jev}
+  - {full_name: "ThinkFlowLab/system1-agents", category: vision-jev}
+  - {full_name: "jcpsimmons/jev-macos-loop", category: vision-jev}
+  - {full_name: "ypcypc/JEMM", category: vision-jev}
+  - {full_name: "dongxinsuperman/jev-phone", category: vision-jev}
+  - {full_name: "moeinheidari7829/Kev-Bio", category: vision-jev}
+  - {full_name: "ZTRRTUO/Jev-PhoneControl", category: vision-jev}
+  - {full_name: "Acekorneya/POK-Agent", category: vision-jev}

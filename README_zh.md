@@ -48,7 +48,7 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,240<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+44<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->178<!--/STATS:repos-->** 个 | **<!--STATS:stars-->373,081<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,255<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+44<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->185<!--/STATS:repos-->** 个 | **<!--STATS:stars-->373,624<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理与校准快决策**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条 System-2 主干研究分支，以及横切**视觉推理效率**维度与新兴 **Vision-Jev（系统 1 视觉决策模型）** 专题，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
@@ -172,7 +172,7 @@ flowchart TB
 | 🎬 **Video Reasoning**<br/>视频推理 | 面向长程视频的跨帧因果推理、细粒度时序定位、关键帧主动检索与流式记忆管理 | [video-reasoning.md](docs/video-reasoning.md) | 9 篇 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> 篇 |
 | 🌐 **Multimodal Reasoning**<br/>多模态推理底座 | 视觉–语言推理的共性基础：RLVR/GRPO 训练、过程监督、测试时扩展、学科级评测与全模态建模 | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 篇 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> 篇 |
 | ⚡ **Efficient Visual Reasoning**<br/>视觉推理效率（横切） | 缓解长链推理与高分辨率输入的计算开销：视觉 Token 压缩剪枝、动态分辨率与 Thinking Budget | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 篇 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> 篇 |
-| 🎯 **Vision-Jev**<br/>系统 1 视觉决策模型 | 共享视觉前缀 + 免自回归解码的类型化决策头：运行时候选集校准概率、布尔/打分及 GUI/视频/具身指针直出 | [vision-jev.md](docs/vision-jev.md) | 12 篇 | <!--STATS:cat_vision-jev-->67<!--/STATS:cat_vision-jev--> 篇 |
+| 🎯 **Vision-Jev**<br/>系统 1 视觉决策模型 | 共享视觉前缀 + 免自回归解码的类型化决策头：运行时候选集校准概率、布尔/打分及 GUI/视频/具身指针直出 | [vision-jev.md](docs/vision-jev.md) | 12 篇 | <!--STATS:cat_vision-jev-->83<!--/STATS:cat_vision-jev--> 篇 |
 
 > 各专题文档单表默认展示最近 **200** 篇高相关度文献（按提交日期倒序）；历史归档全量数据保留于 [`data/papers.json`](data/papers.json)。
 

@@ -46,7 +46,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,240<!--/STATS:papers-->** | **<!--STATS:papers_new-->+44<!--/STATS:papers_new-->** | **<!--STATS:repos-->178<!--/STATS:repos-->** | **<!--STATS:stars-->373,081<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,255<!--/STATS:papers-->** | **<!--STATS:papers_new-->+44<!--/STATS:papers_new-->** | **<!--STATS:repos-->185<!--/STATS:repos-->** | **<!--STATS:stars-->373,624<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-16<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
@@ -170,7 +170,7 @@ flowchart TB
 | 🎬 **Video Reasoning** | Tackles long-horizon cross-frame causality, fine-grained temporal grounding, active keyframe retrieval, and streaming memory | [video-reasoning.md](docs/video-reasoning.md) | 9 | <!--STATS:cat_video-reasoning-->200<!--/STATS:cat_video-reasoning--> |
 | 🌐 **Multimodal Reasoning** | Shared foundation for visual-language reasoning: RLVR/GRPO post-training, process supervision, test-time scaling, and omni-modal models | [multimodal-reasoning.md](docs/multimodal-reasoning.md) | 12 | <!--STATS:cat_multimodal-reasoning-->200<!--/STATS:cat_multimodal-reasoning--> |
 | ⚡ **Efficient Visual Reasoning** | Alleviates high-resolution and long-chain inference overhead via visual token compression, dynamic resolution, and thinking budgets | [efficient-visual-reasoning.md](docs/efficient-visual-reasoning.md) | 8 | <!--STATS:cat_efficient-visual-reasoning-->170<!--/STATS:cat_efficient-visual-reasoning--> |
-| 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video/VLA pointer heads | [vision-jev.md](docs/vision-jev.md) | 12 | <!--STATS:cat_vision-jev-->67<!--/STATS:cat_vision-jev--> |
+| 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video/VLA pointer heads | [vision-jev.md](docs/vision-jev.md) | 12 | <!--STATS:cat_vision-jev-->83<!--/STATS:cat_vision-jev--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
 

@@ -84,6 +84,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference** | Woo-Jin Wang, Eun-Sol Park et al. | Vision-language-action (VLA) models incur substantial inference cost from repeatedly processing… | [📄 2612.23894](https://arxiv.org/abs/2612.23894) `cs.RO` |
 | 2026-12-14 | **CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models** | Lei Xiong, Zihao Ren et al. | Robotic manipulation with vision-language-action (VLA) models requires efficient inference over… | [📄 2612.22363](https://arxiv.org/abs/2612.22363) `cs.CV` |
 | 2026-12-14 | **Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation** | Wentao Huang, Jie Liu et al. | Vision-language-action (VLA) models have shown great promise for embodied AI… | [📄 2612.22290](https://arxiv.org/abs/2612.22290) `cs.RO` |
 | 2026-12-13 | **One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models** | Jing Li, Hongyu Qu et al. | Action-chunk vision-language-action (VLA) models predict multiple future actions per inference… | [📄 2612.21026](https://arxiv.org/abs/2612.21026) `cs.CV` |

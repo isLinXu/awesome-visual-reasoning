@@ -99,6 +99,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents** | Ines Riahi, Abduljalil Radman et al. | Latent reasoning lets multimodal models carry out intermediate reasoning steps in a continuous… | [📄 2612.24034](https://arxiv.org/abs/2612.24034) `cs.CV` |
 | 2026-12-14 | **LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving** | Dongqian Guo, Yucheng Zhou et al. | Explicit Chain-of-Thought (CoT) reasoning can improve trajectory planning in autonomous driving… | [📄 2612.21471](https://arxiv.org/abs/2612.21471) `cs.CV` |
 | 2026-12-10 | **Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles** | Amirhossein Abaskohi, Yuhang He et al. | Vision-language agents solve long-horizon visual puzzles better when they reason before acting… | [📄 2612.15943](https://arxiv.org/abs/2612.15943) `cs.CL` |
 | 2026-12-08 | **Demystifying Thinking With Images** | Bingyang Wang, Xinyan Velocity Yu et al. | Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view… | [📄 2612.12272](https://arxiv.org/abs/2612.12272) `cs.CV` |

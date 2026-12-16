@@ -81,6 +81,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **Temporal Context for Robust Echocardiographic Key-Frame Segmentation** | Abhinav Dhere | Accurate left ventricular segmentation at end-diastole and end-systole is required for echocard… | [📄 2612.24249](https://arxiv.org/abs/2612.24249) `cs.CV` |
+| 2026-12-14 | **VideoGeneralist: Coding Agents Are Strong Video Reasoners** | Joseph Fioresi, Fabian Caba Heilbron et al. | Answering questions about long recordings or multiple related videos requires finding and relat… | [📄 2612.23244](https://arxiv.org/abs/2612.23244) `cs.CV` |
 | 2026-12-12 | **Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs** | Chanwut Kittivorawong, Litao Hu et al. | Video LLMs answer questions about a video by encoding patches from its frames into visual token… | [📄 2612.19674](https://arxiv.org/abs/2612.19674) `cs.CV` |
 | 2026-12-12 | **Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior** | Chen Yang | Computational ethology has converged on a default workflow: annotate keypoints… | [📄 2612.20160](https://arxiv.org/abs/2612.20160) `cs.AI` |
 | 2026-12-11 | **StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning** | Xin Tang, Lei Ji et al. | Streaming video reasoning requires interpreting continuously arriving observations while mainta… | [📄 2612.18304](https://arxiv.org/abs/2612.18304) `cs.CV` |
@@ -279,8 +281,6 @@
 | 2026-08-06 | **ChronoVision: Temporal Reasoning via Latent State Reconstruction** | Yifan Shen, Jian Xu et al. | Multimodal large language models excel at passive perception but struggle with complex visual c... | [📄 2608.05631](https://arxiv.org/abs/2608.05631) `cs.CV` |
 | 2026-08-06 | **The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping** | Sarvesh Baskar, Zikui Cai et al. | Real-world video benchmarks provide broad coverage... | [📄 2608.06361](https://arxiv.org/abs/2608.06361) `cs.AI` |
 | 2026-08-05 | **TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition** | Fang Li, Shihao Zou et al. | Understanding complex surgical scenes requires recognizing multiple interdependent entities... | [📄 2608.04606](https://arxiv.org/abs/2608.04606) `cs.CV` |
-| 2026-08-05 | **Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models** | Weiheng Zhao, Haoyi Jiang et al. | World Action Models (WAMs) improve robot manipulation by learning how the environment evolves b... | [📄 2608.04404](https://arxiv.org/abs/2608.04404) `cs.CV` |
-| 2026-08-04 | **Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding** | Lucy Lin, Ayush Jain et al. | Large Multimodal Models (LMMs) have achieved remarkable success on images and short videos... | [📄 2608.02980](https://arxiv.org/abs/2608.02980) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

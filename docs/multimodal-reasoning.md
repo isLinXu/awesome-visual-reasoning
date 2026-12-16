@@ -92,6 +92,7 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images** | Ashkan Mirzaei, Ximing Lu et al. | We experimentally identify a limitation of static visual datasets for training multimodal reaso… | [📄 2612.24740](https://arxiv.org/abs/2612.24740) `cs.AI` |
 | 2026-12-14 | **Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones** | Hailong Zou, Kaiwen Lin et al. | Smartphones are ubiquitous interfaces for everyday human-computer interaction… | [📄 2612.21977](https://arxiv.org/abs/2612.21977) `cs.AR` |
 | 2026-12-13 | **VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration** | Yuk Kwan Chong, Weihao Gao et al. | Real-world understanding, reasoning, and control require models to track fine-grained visual an… | [📄 2612.20632](https://arxiv.org/abs/2612.20632) `cs.CV` |
 | 2026-12-13 | **CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs** | Yihui Zhang, Xiang Feng et al. | Multimodal large language models (MLLMs) are commonly evaluated on visual reasoning problems by… | [📄 2612.20789](https://arxiv.org/abs/2612.20789) `cs.CV` |
@@ -291,7 +292,6 @@ SFT（图文指令）
 | 2026-09-28 | **Medical Image Alignment Assessment as a Test of Generalist Visual Reasoning in Frontier Multimodal Models** | Ross Callaghan, Niannu Gao et al. | Frontier multimodal large language models (MLLMs) are increasingly positioned as general purpos... | [📄 2610.06896](https://arxiv.org/abs/2610.06896) `cs.CV` |
 | 2026-09-28 | **MiCo: Mutual Information Coverage Optimization through Semantic Erasure Modeling for Efficient MLLM Inference** | Tinghao Wang, Yichen Guo et al. | Multimodal large language models (MLLMs) have demonstrated impressive performance in multimodal... | [📄 2609.34330](https://arxiv.org/abs/2609.34330) `cs.CV` |
 | 2026-09-28 | **SyncRA: Learning Temporal Correspondence in Omni-Modal Models** | Zelong Xu, Yan Li et al. | Recent omni-modal models demonstrate strong perception of audio and visual inputs... | [📄 2609.34363](https://arxiv.org/abs/2609.34363) `cs.CV` |
-| 2026-09-28 | **Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding** | Nanxing Hu, Xiaoyue Duan et al. | Video temporal grounding (VTG) aims to localize the video interval corresponding to a language... | [📄 2609.34598](https://arxiv.org/abs/2609.34598) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

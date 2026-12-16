@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:33:04Z",
+  "updated": "2026-12-16T12:46:10Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -13812,6 +13812,61 @@
       "score": 12.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-10-07"
+    },
+    "2612.24034": {
+      "title": "Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24034",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.24249": {
+      "title": "Temporal Context for Robust Echocardiographic Key-Frame Segmentation",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24249",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.23244": {
+      "title": "VideoGeneralist: Coding Agents Are Strong Video Reasoners",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.23244",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-14"
+    },
+    "2612.24740": {
+      "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24740",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-15"
+    },
+    "2612.23894": {
+      "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23894",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-15"
     }
   }
 }

@@ -21,6 +21,7 @@
 
 <br/>
 
+[News](#news-and-milestones) ·
 [Paper & Roadmap](#flagship-paper-and-research-roadmap) ·
 [Motivation](#motivation-and-problem-formulation) ·
 [Taxonomy](#research-taxonomy-and-paradigm-landscape) ·
@@ -50,6 +51,16 @@
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
+
+---
+
+## News and Milestones
+
+- **`[2026-12-16]`** 🎯 **New Track Launched — `Vision-Jev` (System-1 Visual Decision Models)**: Added automated daily ingestion, word-boundary visual modality gating, **12** verified foundational papers, **83** curated & backfilled preprints, and **52** open-source repositories spanning shared-prefix visual fast decisions, GUI/pointing readouts, streaming video controllers, and embodied VLA policies ([`docs/vision-jev.md`](docs/vision-jev.md)).
+- **`[2026-12-16]`** 📄 **Flagship Roadmap Paper Live on arXiv ([`arXiv:2612.20089`](https://arxiv.org/abs/2612.20089))**: Released our 49-page paper *"Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"*, along with compiled [English](assets/paper/visual-reasoning-roadmap-en.pdf) & [Chinese](assets/paper/visual-reasoning-roadmap-zh.pdf) PDFs and high-resolution schematic diagrams.
+- **`[2026-11-28]`** 🏛️ **1,000+ Paper Milestone & Foundational Audit Snapshot**: Expanded automated `seed_classics.py` arXiv-ID verification across core tracks and archived the 1,039-paper / 127-repository empirical audit snapshot (`commit 6f16e81`) analyzed in our paper.
+- **`[2026-11-27]`** 🌐 **Bilingual Academic Edition (`EN` / `中文`)**: Launched synchronized English and Chinese documentation paired with dual-theme (`light` / `dark`) vector bibliometric SVGs.
+- **`[2026-10-26]`** 🚀 **Observatory Initialized**: Launched the declarative taxonomy ([`config/taxonomy.yml`](config/taxonomy.yml)), daily `01:30 UTC` GitHub Actions tracking across arXiv / HuggingFace / GitHub, 7-day star velocity leaderboard ([`docs/projects.md`](docs/projects.md)), and automated weekly digest ([`docs/digest.md`](docs/digest.md)).
 
 ---
 

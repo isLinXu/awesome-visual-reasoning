@@ -23,6 +23,7 @@
 
 <br/>
 
+[最新动态](#最新动态与里程碑) ·
 [旗舰论文](#配套旗舰论文与研究路线图) ·
 [研究背景](#研究背景与问题形式化) ·
 [分类体系](#研究分类体系与范式图谱) ·
@@ -52,6 +53,16 @@
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理与校准快决策**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条 System-2 主干研究分支，以及横切**视觉推理效率**维度与新兴 **Vision-Jev（系统 1 视觉决策模型）** 专题，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
+
+---
+
+## 最新动态与里程碑
+
+- **`[2026-12-16]`** 🎯 **新增 `Vision-Jev`（系统 1 视觉决策模型）追踪方向**：上线每日自动抓取与词边界视觉模态门控，完成 **12 篇**校验代表作、**83 篇**预印本与 **52 个**开源仓库的全谱系回溯，覆盖共享视觉前缀快决策、GUI 指点直出、流式视频响应控制与具身 VLA 策略（详见 [`docs/vision-jev.md`](docs/vision-jev.md)）。
+- **`[2026-12-16]`** 📄 **旗舰研究路线图论文正式发布（[`arXiv:2612.20089`](https://arxiv.org/abs/2612.20089)）**：49 页长文 *"Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"* 上线 arXiv，仓库同步提供[英文编译版 PDF](assets/paper/visual-reasoning-roadmap-en.pdf)、[中文编译版 PDF](assets/paper/visual-reasoning-roadmap-zh.pdf) 与全套高清机理/计量插图。
+- **`[2026-11-28]`** 🏛️ **文献库突破 1,000+ 篇并完成实证审计快照**：扩展核心分支奠基文献 `seed_classics.py` 自动校验，冻结论文实证章节所使用的 1,039 篇文献与 127 个开源项目审计基线（`commit 6f16e81`）。
+- **`[2026-11-27]`** 🌐 **中英双语学术版上线**：发布同步维护的英文默认主文档与中文主文档，配套浅色/深色双主题自适应矢量文献计量图表。
+- **`[2026-10-26]`** 🚀 **追踪系统初始化上线**：建立声明式分类配置（[`config/taxonomy.yml`](config/taxonomy.yml)）、每日 `01:30 UTC` GitHub Actions 跨源自动同步、7 日 Star 增速雷达榜（[`docs/projects.md`](docs/projects.md)）与自动周报（[`docs/digest.md`](docs/digest.md)）。
 
 ---
 

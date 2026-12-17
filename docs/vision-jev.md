@@ -91,6 +91,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-16 | **DecOne: Fine-Tuning a Small Multimodal Decision Model for Legal-Action Robot Choices and Calibrated Escalation** | Ashish Bhardwaj, Mithun Mukherjee et al. | A robot's tactical layer repeatedly faces the same small question: given one camera frame… | [📄 2612.26237](https://arxiv.org/abs/2612.26237) `cs.HC` |
+| 2026-12-16 | **JevAgent: Bringing Decision Models into Agent Systems** | Tao Zhang, Ziqi Zhang et al. | Existing agent systems typically make decisions in a System 2-like manner… | [📄 2612.26255](https://arxiv.org/abs/2612.26255) `cs.CV` [💻](https://github.com/taoszhang/JevAgent) |
 | 2026-12-14 | **SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling** | Shyam Nandan Rai, Francesco Di Salvo et al. | Vision-language models (VLMs) enable question answering about surgical scenes… | [📄 2612.23356](https://arxiv.org/abs/2612.23356) `cs.CV` |
 | 2026-12-12 | **Valen-Decision-1.5 Technical Report** | Valen-Team | Valen-Decision-1.5 is an open family of five fast… | [📄 2612.19976](https://arxiv.org/abs/2612.19976) `cs.CV` [💻](https://github.com/Valen-Team/Valen) |
 | 2026-12-10 | **Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models** | Tao Han, Haiyan Yin et al. | Typed decision models are cheap to build: developers quickly adapt a few public backbone checkp… | [📄 2612.16507](https://arxiv.org/abs/2612.16507) `cs.CR` [💻](https://github.com/Tauhmax/Sibling-Attack) |

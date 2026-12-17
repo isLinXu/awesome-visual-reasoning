@@ -81,6 +81,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-16 | **VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding** | Yuhao Qin, Junbo Wang et al. | Multimodal large language models (MLLMs) often need to locate brief visual cues among thousands… | [📄 2612.26985](https://arxiv.org/abs/2612.26985) `cs.CV` |
 | 2026-12-15 | **Temporal Context for Robust Echocardiographic Key-Frame Segmentation** | Abhinav Dhere | Accurate left ventricular segmentation at end-diastole and end-systole is required for echocard… | [📄 2612.24249](https://arxiv.org/abs/2612.24249) `cs.CV` |
 | 2026-12-14 | **VideoGeneralist: Coding Agents Are Strong Video Reasoners** | Joseph Fioresi, Fabian Caba Heilbron et al. | Answering questions about long recordings or multiple related videos requires finding and relat… | [📄 2612.23244](https://arxiv.org/abs/2612.23244) `cs.CV` |
 | 2026-12-12 | **Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs** | Chanwut Kittivorawong, Litao Hu et al. | Video LLMs answer questions about a video by encoding patches from its frames into visual token… | [📄 2612.19674](https://arxiv.org/abs/2612.19674) `cs.CV` |
@@ -280,7 +281,6 @@
 | 2026-08-07 | **I Seek You in Videos: Identity-Conditioned Queries for Person-Centric Video Reasoning** | Shibo Gao, Chongxiao Wang et al. | Real-world video reasoning often involves multimodal, multi-source inputs... | [📄 2608.07417](https://arxiv.org/abs/2608.07417) `cs.CV` |
 | 2026-08-06 | **ChronoVision: Temporal Reasoning via Latent State Reconstruction** | Yifan Shen, Jian Xu et al. | Multimodal large language models excel at passive perception but struggle with complex visual c... | [📄 2608.05631](https://arxiv.org/abs/2608.05631) `cs.CV` |
 | 2026-08-06 | **The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping** | Sarvesh Baskar, Zikui Cai et al. | Real-world video benchmarks provide broad coverage... | [📄 2608.06361](https://arxiv.org/abs/2608.06361) `cs.AI` |
-| 2026-08-05 | **TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition** | Fang Li, Shihao Zou et al. | Understanding complex surgical scenes requires recognizing multiple interdependent entities... | [📄 2608.04606](https://arxiv.org/abs/2608.04606) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

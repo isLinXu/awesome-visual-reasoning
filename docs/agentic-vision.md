@@ -79,6 +79,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-16 | **Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?** | Tongxu Luo, Jiaxi Bi et al. | Frontier AI agents now excel in competition math, coding, and static visual reasoning… | [📄 2612.26079](https://arxiv.org/abs/2612.26079) `cs.AI` [💻](https://github.com/bijiaxihh/Toy-Challenge) |
+| 2026-12-16 | **BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents** | Chihun Choi, Jungyoon Shin et al. | On-device mobile GUI agents promise to operate smartphone apps for users without the privacy… | [📄 2612.26032](https://arxiv.org/abs/2612.26032) `cs.AI` |
+| 2026-12-16 | **DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents** | Haowen Hu, Liuxin Zhang et al. | Despite advances in visual grounding and multi-step task execution… | [📄 2612.26760](https://arxiv.org/abs/2612.26760) `cs.AI` |
+| 2026-12-16 | **Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++** | Yixuan Zhou, Tianyu Huang et al. | How reliably can robots retrieve objects from cluttered shelves, drawers… | [📄 2612.25782](https://arxiv.org/abs/2612.25782) `cs.RO` |
 | 2026-12-14 | **Eidolon: Accelerating OS Agent Serving with Speculative Action Execution** | Zerui Wang, Qinghao Hu et al. | OS agents, also known as computer-use agents, drive desktop applications through a sequential l… | [📄 2612.21689](https://arxiv.org/abs/2612.21689) `cs.DC` |
 | 2026-12-13 | **CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent** | Haolin Yu, Yingming Li | Building upon Multimodal Large Language Models (MLLMs)… | [📄 2612.20859](https://arxiv.org/abs/2612.20859) `cs.AI` |
 | 2026-12-13 | **Look Then Write: How Attention Heads Turn Temporal Evidence into Decisions in Vision-Language Models** | Qirui Chen, Jie Zhao et al. | Vision-language models increasingly power visual agents, video search… | [📄 2612.20531](https://arxiv.org/abs/2612.20531) `cs.CV` |
@@ -275,10 +279,6 @@
 | 2026-09-26 | **The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models** | Dongsheng Liu, Chao Jin et al. | GUI World Models (GUI-WMs) are increasingly used to predict future states for agent planning an... | [📄 2609.32679](https://arxiv.org/abs/2609.32679) `cs.LG` |
 | 2026-09-25 | **CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs** | Zhenhao Zhang, Zhaoyu Fan et al. | Interactive CAPTCHAs remain challenging for computer-use agents... | [📄 2609.31957](https://arxiv.org/abs/2609.31957) `cs.CV` |
 | 2026-09-24 | **Jev-Mobile: Jev as an Executor for Mobile GUI Agents** | Linghua Zhang | Vision-language models (VLMs) have become a common foundation for autonomous mobile GUI agents... | [📄 2609.30186](https://arxiv.org/abs/2609.30186) `cs.AI` |
-| 2026-09-24 | **The Hard Part Comes After Search: Benchmarking Web Agents on Synthesizing, Organizing, and Displaying Knowledge** | Alexander Gill, Md Farhan Ishmam et al. | Existing computer-use agent benchmarks do not fully evaluate agents acting as assistants... | [📄 2609.30604](https://arxiv.org/abs/2609.30604) `cs.CL` |
-| 2026-09-23 | **Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents** | Zeyu Zhang, Dingyi Rong et al. | Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by... | [📄 2609.27461](https://arxiv.org/abs/2609.27461) `cs.CV` |
-| 2026-09-23 | **CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments** | Yuxuan Li, Will Epperson et al. | Computer-use agents (CUAs) increasingly act on behalf of users online... | [📄 2609.27273](https://arxiv.org/abs/2609.27273) `cs.AI` |
-| 2026-09-19 | **Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling** | Xi Cheng, Chenxi Zhai et al. | Generating parametric CAD models requires accurate geometry and stable feature dependencies... | [📄 2609.22688](https://arxiv.org/abs/2609.22688) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

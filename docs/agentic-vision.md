@@ -79,6 +79,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-17 | **GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation** | Seyed Mehdi Ayyoubzadeh, Yang Wang et al. | GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks… | [📄 2612.28910](https://arxiv.org/abs/2612.28910) `cs.LG` |
 | 2026-12-16 | **Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?** | Tongxu Luo, Jiaxi Bi et al. | Frontier AI agents now excel in competition math, coding, and static visual reasoning… | [📄 2612.26079](https://arxiv.org/abs/2612.26079) `cs.AI` [💻](https://github.com/bijiaxihh/Toy-Challenge) |
 | 2026-12-16 | **BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents** | Chihun Choi, Jungyoon Shin et al. | On-device mobile GUI agents promise to operate smartphone apps for users without the privacy… | [📄 2612.26032](https://arxiv.org/abs/2612.26032) `cs.AI` |
 | 2026-12-16 | **DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents** | Haowen Hu, Liuxin Zhang et al. | Despite advances in visual grounding and multi-step task execution… | [📄 2612.26760](https://arxiv.org/abs/2612.26760) `cs.AI` |
@@ -278,7 +279,6 @@
 | 2026-09-26 | **PastForward: Faster On-Device GUI Agents via Computational Experience Reuse** | Taehwan Park, Changmin Lee et al. | Running GUI agents on edge devices can keep sensitive screens and interaction histories local... | [📄 2609.32166](https://arxiv.org/abs/2609.32166) `cs.AI` |
 | 2026-09-26 | **The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models** | Dongsheng Liu, Chao Jin et al. | GUI World Models (GUI-WMs) are increasingly used to predict future states for agent planning an... | [📄 2609.32679](https://arxiv.org/abs/2609.32679) `cs.LG` |
 | 2026-09-25 | **CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs** | Zhenhao Zhang, Zhaoyu Fan et al. | Interactive CAPTCHAs remain challenging for computer-use agents... | [📄 2609.31957](https://arxiv.org/abs/2609.31957) `cs.CV` |
-| 2026-09-24 | **Jev-Mobile: Jev as an Executor for Mobile GUI Agents** | Linghua Zhang | Vision-language models (VLMs) have become a common foundation for autonomous mobile GUI agents... | [📄 2609.30186](https://arxiv.org/abs/2609.30186) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

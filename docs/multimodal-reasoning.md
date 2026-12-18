@@ -92,6 +92,7 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-17 | **Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning** | Zinan Liu, Soumyaratna Debnath et al. | Artificial intelligence has achieved remarkable progress in multimodal understanding through la… | [📄 2612.28168](https://arxiv.org/abs/2612.28168) `cs.CV` |
 | 2026-12-16 | **Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning** | Xinkun Wang, Linjie Li et al. | Visual reasoning often benefits from intermediate visual steps… | [📄 2612.27115](https://arxiv.org/abs/2612.27115) `cs.CV` |
 | 2026-12-16 | **Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation** | Lionel Deng, Muyuan Lin et al. | PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate… | [📄 2612.25958](https://arxiv.org/abs/2612.25958) `cs.CV` [💻](https://github.com/DAGroup-PKU/PixVerse-Omni) |
 | 2026-12-15 | **VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images** | Ashkan Mirzaei, Ximing Lu et al. | We experimentally identify a limitation of static visual datasets for training multimodal reaso… | [📄 2612.24740](https://arxiv.org/abs/2612.24740) `cs.AI` |
@@ -291,7 +292,6 @@ SFT（图文指令）
 | 2026-09-29 | **Interpolated Policy Distillation: A Controllable Continuum Between Off-Policy and On-Policy Distillation** | Youxu Shi, Yifan Sun et al. | Off-policy and on-policy distillation have traditionally been formulated as separate paradigms... | [📄 2609.37170](https://arxiv.org/abs/2609.37170) `cs.LG` |
 | 2026-09-29 | **Calibrate the Decisions That Change the Future: On-Policy Post-Training Quantization for Multimodal Large Language Models** | Wenxiao Fan, Jingling Fu et al. | Post-training quantization (PTQ) lowers deployment cost for multimodal large language models... | [📄 2609.36828](https://arxiv.org/abs/2609.36828) `cs.AI` |
 | 2026-09-28 | **Distilling Visual Reasoning into Text Space** | Wenhan Yang, Nilay Naharas et al. | Large Vision-Language Models (LVLMs) have shown strong promise for multimodal reasoning... | [📄 2609.34408](https://arxiv.org/abs/2609.34408) `cs.CV` |
-| 2026-09-28 | **Medical Image Alignment Assessment as a Test of Generalist Visual Reasoning in Frontier Multimodal Models** | Ross Callaghan, Niannu Gao et al. | Frontier multimodal large language models (MLLMs) are increasingly positioned as general purpos... | [📄 2610.06896](https://arxiv.org/abs/2610.06896) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

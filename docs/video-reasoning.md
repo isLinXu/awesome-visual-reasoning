@@ -81,6 +81,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-17 | **Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs** | Ayush Gupta, Yan Li et al. | Video-LLMs have emerged as powerful tools for video understanding… | [📄 2612.28588](https://arxiv.org/abs/2612.28588) `cs.CV` |
+| 2026-12-17 | **Gettier strikes again: A benchmark for event-centric multi-video claim verification** | Tyler Skow, Alexander Martin et al. | Video evidence can appear to support a claim about an event while failing to establish crucial… | [📄 2612.28950](https://arxiv.org/abs/2612.28950) `cs.IR` |
+| 2026-12-17 | **TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators** | Leonardo Pampaloni, Andreas Møgelmose | Most stereo estimators used in robot-assisted endoscopic surgery process each frame independent… | [📄 2612.29012](https://arxiv.org/abs/2612.29012) `cs.CV` |
+| 2026-12-06 | **RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning** | Paul Pacaud, Moritz Bohle et al. | Robotic reward models provide fine-grained feedback for policy learning by estimating task prog… | [📄 2612.10013](https://arxiv.org/abs/2612.10013) [💻](https://github.com/paulpacaud/roboprogress) 🤗 |
 | 2026-12-16 | **VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding** | Yuhao Qin, Junbo Wang et al. | Multimodal large language models (MLLMs) often need to locate brief visual cues among thousands… | [📄 2612.26985](https://arxiv.org/abs/2612.26985) `cs.CV` |
 | 2026-12-15 | **Temporal Context for Robust Echocardiographic Key-Frame Segmentation** | Abhinav Dhere | Accurate left ventricular segmentation at end-diastole and end-systole is required for echocard… | [📄 2612.24249](https://arxiv.org/abs/2612.24249) `cs.CV` |
 | 2026-12-14 | **VideoGeneralist: Coding Agents Are Strong Video Reasoners** | Joseph Fioresi, Fabian Caba Heilbron et al. | Answering questions about long recordings or multiple related videos requires finding and relat… | [📄 2612.23244](https://arxiv.org/abs/2612.23244) `cs.CV` |
@@ -277,10 +281,6 @@
 | 2026-08-09 | **REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verificationin Long-Video Question Answering** | Caijun Yan, Yang Zhou et al. | Recently, retrieval-augmented and memory-augmented methods have emerged as two promising paradi... | [📄 2608.08612](https://arxiv.org/abs/2608.08612) `cs.CV` |
 | 2026-08-08 | **SCOUT: Self-Checking and Recovery-Aware Tool-Thought Agents for Ultra-Long Egocentric Video Reasoning** | Keyang Zhong, Kuo Wang et al. | Ultra-long egocentric video understanding requires reasoning over temporally sparse evidence di... | [📄 2608.07959](https://arxiv.org/abs/2608.07959) `cs.AI` |
 | 2026-08-08 | **SportsGrounder: Proposal-Aided Interleaved Grounding for Dense Sports Video Reasoning** | Yizhi Li, Jiawei Jiang et al. | Sports video analysis is crucial for athletic analytics and broadcasting enhancement... | [📄 2608.07932](https://arxiv.org/abs/2608.07932) `cs.CV` |
-| 2026-08-08 | **Wiener Representation Filtering for VLM Hallucination Suppression** | Ameen Ali, Tamim Zoabi et al. | Vision-language models (VLMs) excel at open-ended captioning and visual QA but often describe o... | [📄 2608.08167](https://arxiv.org/abs/2608.08167) `cs.CV` |
-| 2026-08-07 | **I Seek You in Videos: Identity-Conditioned Queries for Person-Centric Video Reasoning** | Shibo Gao, Chongxiao Wang et al. | Real-world video reasoning often involves multimodal, multi-source inputs... | [📄 2608.07417](https://arxiv.org/abs/2608.07417) `cs.CV` |
-| 2026-08-06 | **ChronoVision: Temporal Reasoning via Latent State Reconstruction** | Yifan Shen, Jian Xu et al. | Multimodal large language models excel at passive perception but struggle with complex visual c... | [📄 2608.05631](https://arxiv.org/abs/2608.05631) `cs.CV` |
-| 2026-08-06 | **The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping** | Sarvesh Baskar, Zikui Cai et al. | Real-world video benchmarks provide broad coverage... | [📄 2608.06361](https://arxiv.org/abs/2608.06361) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

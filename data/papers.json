@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:37:02Z",
+  "updated": "2026-12-18T06:59:20Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -10859,7 +10859,7 @@
       "categories": [
         "multimodal-reasoning"
       ],
-      "score": 6.5,
+      "score": 7.0,
       "primary_category": "cs.LG",
       "first_seen": "2026-11-25"
     },
@@ -14010,6 +14010,72 @@
       "score": 12.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-16"
+    },
+    "2612.28910": {
+      "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28910",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28588": {
+      "title": "Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28588",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28950": {
+      "title": "Gettier strikes again: A benchmark for event-centric multi-video claim verification",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28950",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.IR",
+      "first_seen": "2026-12-17"
+    },
+    "2612.29012": {
+      "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29012",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.10013": {
+      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.10013",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "",
+      "first_seen": "2026-12-06"
+    },
+    "2612.28168": {
+      "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28168",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
     }
   }
 }

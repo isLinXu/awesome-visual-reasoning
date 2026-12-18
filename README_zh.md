@@ -49,7 +49,7 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,273<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+54<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->186<!--/STATS:repos-->** 个 | **<!--STATS:stars-->373,843<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-17<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,279<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+48<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->187<!--/STATS:repos-->** 个 | **<!--STATS:stars-->373,940<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-18<!--/STATS:updated-->` |
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理与校准快决策**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条 System-2 主干研究分支，以及横切**视觉推理效率**维度与新兴 **Vision-Jev（系统 1 视觉决策模型）** 专题，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。

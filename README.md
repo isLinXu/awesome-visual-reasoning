@@ -5,7 +5,7 @@
 **A Continuously Updated Academic Taxonomy, Literature Corpus & Open-Source Radar for Visual Reasoning**
 
 <p>
-  <b>English</b> &nbsp;|&nbsp; <a href="README_zh.md">简体中文</a> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2612.20089"><b>📄 Paper (arXiv:2612.20089)</b></a>
+  <b>English</b> &nbsp;|&nbsp; <a href="README_zh.md">简体中文</a> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2612.20089"><b>📄 Paper (arXiv:2612.20089)</b></a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/gatilin/awesome-visual-reasoning"><b>🤗 Live Dataset (Hugging Face)</b></a>
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.20089-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.20089)

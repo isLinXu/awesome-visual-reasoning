@@ -81,6 +81,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-18 | **VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents** | Kangsan Kim, Bhagyashree Puranik et al. | Current long video agents ignore how long the user is willing to wait… | [📄 2612.30006](https://arxiv.org/abs/2612.30006) `cs.CV` |
+| 2026-12-18 | **Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation** | Choo Sin Wai, Dake Zhong et al. | Continual fine-tuning of foundation models must preserve both newly learned tasks and pretraine… | [📄 2612.30389](https://arxiv.org/abs/2612.30389) `cs.LG` |
 | 2026-12-17 | **Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs** | Ayush Gupta, Yan Li et al. | Video-LLMs have emerged as powerful tools for video understanding… | [📄 2612.28588](https://arxiv.org/abs/2612.28588) `cs.CV` |
 | 2026-12-17 | **Gettier strikes again: A benchmark for event-centric multi-video claim verification** | Tyler Skow, Alexander Martin et al. | Video evidence can appear to support a claim about an event while failing to establish crucial… | [📄 2612.28950](https://arxiv.org/abs/2612.28950) `cs.IR` |
 | 2026-12-17 | **TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators** | Leonardo Pampaloni, Andreas Møgelmose | Most stereo estimators used in robot-assisted endoscopic surgery process each frame independent… | [📄 2612.29012](https://arxiv.org/abs/2612.29012) `cs.CV` |
@@ -279,8 +281,6 @@
 | 2026-08-11 | **Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences** | Martina Ianaro, Guilherme Fernandes et al. | As generative multimedia evolves from static image synthesis to complex... | [📄 2608.10908](https://arxiv.org/abs/2608.10908) `cs.CV` |
 | 2026-08-10 | **From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning** | Han Zhang, Yilin Zhao et al. | Detecting a traffic anomaly does not establish whether a video-language model can explain what... | [📄 2608.10317](https://arxiv.org/abs/2608.10317) `cs.CV` |
 | 2026-08-09 | **REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verificationin Long-Video Question Answering** | Caijun Yan, Yang Zhou et al. | Recently, retrieval-augmented and memory-augmented methods have emerged as two promising paradi... | [📄 2608.08612](https://arxiv.org/abs/2608.08612) `cs.CV` |
-| 2026-08-08 | **SCOUT: Self-Checking and Recovery-Aware Tool-Thought Agents for Ultra-Long Egocentric Video Reasoning** | Keyang Zhong, Kuo Wang et al. | Ultra-long egocentric video understanding requires reasoning over temporally sparse evidence di... | [📄 2608.07959](https://arxiv.org/abs/2608.07959) `cs.AI` |
-| 2026-08-08 | **SportsGrounder: Proposal-Aided Interleaved Grounding for Dense Sports Video Reasoning** | Yizhi Li, Jiawei Jiang et al. | Sports video analysis is crucial for athletic analytics and broadcasting enhancement... | [📄 2608.07932](https://arxiv.org/abs/2608.07932) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

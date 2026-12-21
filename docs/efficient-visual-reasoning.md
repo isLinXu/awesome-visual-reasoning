@@ -84,6 +84,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-18 | **SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding** | Won Young Jhoo, Youngjae Cho et al. | Block-diffusion drafters accelerate speculative decoding through parallel token prediction… | [📄 2612.30324](https://arxiv.org/abs/2612.30324) `cs.CV` |
+| 2026-12-17 | **Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning** | Peyman Gholami, Robert Xiao et al. | Modern vision-language models process hundreds to thousands of visual tokens for every query… | [📄 2612.29796](https://arxiv.org/abs/2612.29796) `cs.CV` |
 | 2026-12-16 | **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies** | Haoyuan Guan, Yue Cao et al. | Vision-language-action policies process long visual sequences each time they predict a new acti… | [📄 2612.26459](https://arxiv.org/abs/2612.26459) `cs.RO` |
 | 2026-12-16 | **When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression** | Yufeng Li, Peng Zeng et al. | Visual-token compression improves the efficiency of large vision-language models (LVLMs)… | [📄 2612.26129](https://arxiv.org/abs/2612.26129) `cs.CV` |
 | 2026-12-16 | **Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models** | Haitian Zhang, Junzhe Zhou et al. | Multi-sensor vision-language models can resolve ambiguities in one sensor's observations by dra… | [📄 2612.25768](https://arxiv.org/abs/2612.25768) `cs.CV` |

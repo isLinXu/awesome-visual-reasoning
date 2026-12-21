@@ -92,6 +92,10 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-18 | **EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning** | Xianming Hu, Yihong Huang et al. | Scaling test-time computation by extending the textual reasoning process has substantially impr… | [📄 2612.30102](https://arxiv.org/abs/2612.30102) `cs.CV` |
+| 2026-12-18 | **OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos** | Zhiruo Zhou, Zelin Li et al. | Unified omni-modal language models store dense audio streams and sparse video frames in a share… | [📄 2612.30684](https://arxiv.org/abs/2612.30684) `cs.MM` |
+| 2026-12-18 | **Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models** | Wanjun Du, Zifeng Yuan et al. | Reasoning segmentation requires multimodal large language models (MLLMs) to identify and segmen… | [📄 2612.29883](https://arxiv.org/abs/2612.29883) `cs.CV` |
+| 2026-12-18 | **jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities** | Florian Hönicke, Saba Sturua et al. | Jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B)… | [📄 2612.31221](https://arxiv.org/abs/2612.31221) `cs.CL` |
 | 2026-12-17 | **Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning** | Zinan Liu, Soumyaratna Debnath et al. | Artificial intelligence has achieved remarkable progress in multimodal understanding through la… | [📄 2612.28168](https://arxiv.org/abs/2612.28168) `cs.CV` |
 | 2026-12-16 | **Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning** | Xinkun Wang, Linjie Li et al. | Visual reasoning often benefits from intermediate visual steps… | [📄 2612.27115](https://arxiv.org/abs/2612.27115) `cs.CV` |
 | 2026-12-16 | **Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation** | Lionel Deng, Muyuan Lin et al. | PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate… | [📄 2612.25958](https://arxiv.org/abs/2612.25958) `cs.CV` [💻](https://github.com/DAGroup-PKU/PixVerse-Omni) |
@@ -288,10 +292,6 @@ SFT（图文指令）
 | 2026-09-29 | **MG-Thinker: Bi-Axial Self-Reflection for Multi-Image Reasoning Grounding** | Heyu Huang, Chi Chen et al. | Reinforcement learning (RL) has recently delivered substantial gains in multimodal reasoning... | [📄 2609.37374](https://arxiv.org/abs/2609.37374) `cs.CV` |
 | 2026-09-29 | **OmniRoute: Mapping Temporal Semantic Evidence to Audio-Visual Token Budgets for Efficient Omnimodal Large Language Models** | Yuchen Deng, Zidang Cai et al. | Omnimodal large language models (Omni-LLMs) encode audio and visual streams into temporally int... | [📄 2609.37052](https://arxiv.org/abs/2609.37052) `cs.CV` |
 | 2026-09-29 | **MM-FinEval: A Multi-Task Multimodal Benchmark for Real-World Financial Forecasting** | Dong Shu, Yanguang Liu et al. | Financial forecasting from earnings conference calls requires models to reason over complex cor... | [📄 2609.38523](https://arxiv.org/abs/2609.38523) `cs.LG` |
-| 2026-09-29 | **What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation** | Sieun Hyeon, Yejoon Lee et al. | Omnimodal evaluation should go beyond independent text, image... | [📄 2609.37317](https://arxiv.org/abs/2609.37317) `cs.CV` |
-| 2026-09-29 | **Interpolated Policy Distillation: A Controllable Continuum Between Off-Policy and On-Policy Distillation** | Youxu Shi, Yifan Sun et al. | Off-policy and on-policy distillation have traditionally been formulated as separate paradigms... | [📄 2609.37170](https://arxiv.org/abs/2609.37170) `cs.LG` |
-| 2026-09-29 | **Calibrate the Decisions That Change the Future: On-Policy Post-Training Quantization for Multimodal Large Language Models** | Wenxiao Fan, Jingling Fu et al. | Post-training quantization (PTQ) lowers deployment cost for multimodal large language models... | [📄 2609.36828](https://arxiv.org/abs/2609.36828) `cs.AI` |
-| 2026-09-28 | **Distilling Visual Reasoning into Text Space** | Wenhan Yang, Nilay Naharas et al. | Large Vision-Language Models (LVLMs) have shown strong promise for multimodal reasoning... | [📄 2609.34408](https://arxiv.org/abs/2609.34408) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

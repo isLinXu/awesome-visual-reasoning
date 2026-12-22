@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#E6EDF3">cybopal/PauliBot</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+226</text>
-<text x="24" y="109" font-size="12" fill="#E6EDF3">om-ai-lab/VLX-Decide</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+247</text>
+<text x="24" y="109" font-size="12" fill="#E6EDF3">agentex-ai/SonicDecision</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="98" width="638.4" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+179</text>
-<text x="24" y="139" font-size="12" fill="#E6EDF3">trycua/cua</text>
+<rect x="264" y="98" width="763.6" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+234</text>
+<text x="24" y="139" font-size="12" fill="#E6EDF3">om-ai-lab/VLX-Decide</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="128" width="577.8" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+162</text>
-<text x="24" y="169" font-size="12" fill="#E6EDF3">agent-sh/computer-use-linux</text>
+<rect x="264" y="128" width="574.3" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+176</text>
+<text x="24" y="169" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="158" width="306.7" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+86</text>
-<text x="24" y="199" font-size="12" fill="#E6EDF3">simular-ai/Agent-S</text>
+<rect x="264" y="158" width="267.6" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+82</text>
+<text x="24" y="199" font-size="12" fill="#E6EDF3">Valen-Team/Valen</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="188" width="303.1" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+85</text>
-<text x="24" y="229" font-size="12" fill="#E6EDF3">vercel-labs/agent-desktop</text>
+<rect x="264" y="188" width="244.7" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+75</text>
+<text x="24" y="229" font-size="12" fill="#E6EDF3">Carol-lyh/Jeveration</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="218" width="292.4" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+82</text>
-<text x="24" y="259" font-size="12" fill="#E6EDF3">Carol-lyh/Jeveration</text>
+<rect x="264" y="218" width="244.7" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+75</text>
+<text x="24" y="259" font-size="12" fill="#E6EDF3">OmniJev/Flide</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="248" width="271.0" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+76</text>
-<text x="24" y="289" font-size="12" fill="#E6EDF3">Valen-Team/Valen</text>
+<rect x="264" y="248" width="241.5" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+74</text>
+<text x="24" y="289" font-size="12" fill="#E6EDF3">simular-ai/Agent-S</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="278" width="267.5" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+75</text>
-<text x="24" y="319" font-size="12" fill="#E6EDF3">OmniJev/Flide</text>
+<rect x="264" y="278" width="238.2" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+73</text>
+<text x="24" y="319" font-size="12" fill="#E6EDF3">OthersideAI/self-operating-comput…</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="308" width="267.5" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+75</text>
-<text x="24" y="349" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
+<rect x="264" y="308" width="205.6" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+63</text>
+<text x="24" y="349" font-size="12" fill="#E6EDF3">agent-sh/computer-use-linux</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="338" width="171.2" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+48</text>
+<rect x="264" y="338" width="199.1" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+61</text>
 <text x="24" y="379" font-size="12" fill="#E6EDF3">sqwishai/ippon</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="368" width="142.7" height="16" rx="5" fill="#F43F5E"/>
+<rect x="264" y="368" width="130.5" height="16" rx="5" fill="#F43F5E"/>
 <text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+40</text>
-<text x="24" y="409" font-size="12" fill="#E6EDF3">xlang-ai/OSWorld-V2</text>
+<text x="24" y="409" font-size="12" fill="#E6EDF3">reacher-z/Awesome-CUA</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="398" width="121.3" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+34</text>
+<rect x="264" y="398" width="120.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+37</text>
 </g>
 </svg>

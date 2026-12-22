@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:40:42Z",
+  "updated": "2026-12-22T07:48:16Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -14175,6 +14175,171 @@
       "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-17"
+    },
+    "2612.33907": {
+      "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33907",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.34342": {
+      "title": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34342",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.33401": {
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33401",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-20"
+    },
+    "2612.32063": {
+      "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.32063",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-19"
+    },
+    "2612.32416": {
+      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.32416",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-19"
+    },
+    "2612.34196": {
+      "title": "DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34196",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.32732": {
+      "title": "ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32732",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-20"
+    },
+    "2612.31986": {
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31986",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-19"
+    },
+    "2612.32310": {
+      "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.32310",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-19"
+    },
+    "2612.19990": {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19990",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "",
+      "first_seen": "2026-12-12"
+    },
+    "2612.33950": {
+      "title": "BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33950",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.34553": {
+      "title": "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34553",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.33969": {
+      "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33969",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.32775": {
+      "title": "Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32775",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-20"
+    },
+    "2612.32007": {
+      "title": "Progressive Spatial-to-Semantic Visual Token Pruning for Efficient VLM Inference",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.32007",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-19"
     }
   }
 }

@@ -92,6 +92,10 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-20 | **ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning** | Xiping Li, Jianghong Ma | Interleaved-modal Chain-of-Thought (I-MCoT) has enhanced the capabilities of Vision-Language Mo… | [📄 2612.32732](https://arxiv.org/abs/2612.32732) `cs.CV` |
+| 2026-12-19 | **Learning Transferable Interaction Capabilities in Omni-modal LLMs** | Xingrui Wang, Nilesh Kulkarni et al. | Omni-modal large language models (Omni-LLMs) integrate vision, audio… | [📄 2612.31986](https://arxiv.org/abs/2612.31986) `cs.AI` |
+| 2026-12-19 | **GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics** | Sikai Bai, Haoxi Li et al. | Training multi-turn VLM agents from environment feedback remains challenging because outcome re… | [📄 2612.32310](https://arxiv.org/abs/2612.32310) `cs.AI` |
+| 2026-12-12 | **Can Video Generation Models Really Learn to Reason?** | Hongji Chen, Jingqi Tong et al. | Recent studies suggest that pretrained video generation models already have visual reasoning po… | [📄 2612.19990](https://arxiv.org/abs/2612.19990) [💻](https://github.com/VideoGym/VideoGym) 🤗 |
 | 2026-12-18 | **EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning** | Xianming Hu, Yihong Huang et al. | Scaling test-time computation by extending the textual reasoning process has substantially impr… | [📄 2612.30102](https://arxiv.org/abs/2612.30102) `cs.CV` |
 | 2026-12-18 | **OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos** | Zhiruo Zhou, Zelin Li et al. | Unified omni-modal language models store dense audio streams and sparse video frames in a share… | [📄 2612.30684](https://arxiv.org/abs/2612.30684) `cs.MM` |
 | 2026-12-18 | **Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models** | Wanjun Du, Zifeng Yuan et al. | Reasoning segmentation requires multimodal large language models (MLLMs) to identify and segmen… | [📄 2612.29883](https://arxiv.org/abs/2612.29883) `cs.CV` |
@@ -288,10 +292,6 @@ SFT（图文指令）
 | 2026-09-30 | **Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation** | Jianghao Wang, Ke Meng et al. | Omni-modal large language models (OmniLLMs) enable unified audio-video understanding... | [📄 2609.39953](https://arxiv.org/abs/2609.39953) `cs.CV` |
 | 2026-09-30 | **LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception** | Juyi Lin, Zhiqiang Lao et al. | Hour-scale audio-visual question answering is constrained by a context dilemma: dense whole-rec... | [📄 2609.39938](https://arxiv.org/abs/2609.39938) `cs.CL` |
 | 2026-09-29 | **Visual sensitivity is not claim retractability: persistence-aware credit assignment for multimodal reinforcement learning** | Zhongan Bi, Kepeng Lin et al. | Reinforcement Learning with Verifiable Rewards (RLVR) has been extended to Large Vision-Languag... | [📄 2609.36572](https://arxiv.org/abs/2609.36572) `cs.AI` |
-| 2026-09-29 | **Seeing What Should Be Heard: Diagnosing and Repairing Cross-Modal Shortcuts in Omni-Modal LLMs** | Yueran Ma, Ronghao Lin | Omni-modal large language models (LLMs) are expected to answer a question using the modality it... | [📄 2609.36798](https://arxiv.org/abs/2609.36798) `cs.CV` |
-| 2026-09-29 | **MG-Thinker: Bi-Axial Self-Reflection for Multi-Image Reasoning Grounding** | Heyu Huang, Chi Chen et al. | Reinforcement learning (RL) has recently delivered substantial gains in multimodal reasoning... | [📄 2609.37374](https://arxiv.org/abs/2609.37374) `cs.CV` |
-| 2026-09-29 | **OmniRoute: Mapping Temporal Semantic Evidence to Audio-Visual Token Budgets for Efficient Omnimodal Large Language Models** | Yuchen Deng, Zidang Cai et al. | Omnimodal large language models (Omni-LLMs) encode audio and visual streams into temporally int... | [📄 2609.37052](https://arxiv.org/abs/2609.37052) `cs.CV` |
-| 2026-09-29 | **MM-FinEval: A Multi-Task Multimodal Benchmark for Real-World Financial Forecasting** | Dong Shu, Yanguang Liu et al. | Financial forecasting from earnings conference calls requires models to reason over complex cor... | [📄 2609.38523](https://arxiv.org/abs/2609.38523) `cs.LG` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

@@ -45,7 +45,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Validate config
-        run: python -c "import yaml,sys; c=yaml.safe_load(open('config/taxonomy.yml')); print('categories:', len(c['categories']))"
+        run: python -c "import yaml; c=yaml.safe_load(open('config/taxonomy.yml')); print('categories:', len(c['categories']), 'topics:', len(c.get('topics') or []))"
 
       # 必读清单按 arXiv ID 校验，ID 失效只会跳过、不会写坏文档
       - name: Seed classics
@@ -57,6 +57,12 @@ jobs:
         env:
           DAYS: ${{ github.event.inputs.days || '45' }}
         run: python scripts/fetch_arxiv.py --days "$DAYS" --sources arxiv,hf
+
+      - name: Update cross-cutting topics
+        continue-on-error: true
+        env:
+          DAYS: ${{ github.event.inputs.days || '45' }}
+        run: python scripts/update_topics.py --fetch --days "$DAYS"
 
       - name: Track GitHub repos
         if: ${{ github.event.inputs.skip_github != 'true' }}

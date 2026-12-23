@@ -623,3 +623,93 @@ github_seed:
   - {full_name: "moeinheidari7829/Kev-Bio", category: vision-jev}
   - {full_name: "ZTRRTUO/Jev-PhoneControl", category: vision-jev}
   - {full_name: "Acekorneya/POK-Agent", category: vision-jev}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 横切专题（topics）：无损多标签视图，不改变上方 6 条主赛道的互斥归属与统计口径。
+#   · 命中已有主赛道论文：保留其原 `categories`，仅追加 `topics: [<id>]`
+#   · 仅命中横切专题的新论文：以 `categories: []`、`topics: [<id>]` 入库，
+#     汇总渲染至独立专题文档 `docs/<id>.md`
+# ─────────────────────────────────────────────────────────────────────────────
+topics:
+  - id: visual-opd
+    name: "Visual OPD & OPSD"
+    zh: "视觉在线策略自蒸馏"
+    emoji: "🪞"
+    doc: "docs/visual-opd.md"
+    max_rows: 300
+    negative_exempt:
+      - "remote sensing classification"
+    intro: >-
+      横切后训练与监督范式：学生策略在线采样（on-policy rollouts），由更强教师、
+      特权视觉视图（裁剪/关键帧/视觉线索/多教师）或干净视图在词元级提供分布监督
+      （OPD / OPSD / MOPD），把主动感知与细粒度证据利用内化成单次前向能力，
+      无需外部奖励验证器或推理期视觉工具调用。
+    arxiv_queries:
+      - 'all:"on-policy distillation" AND (all:vision OR all:visual OR all:multimodal OR all:vlm OR all:mllm OR all:video OR all:gui OR all:image)'
+      - 'all:"on-policy self-distillation" AND (all:vision OR all:visual OR all:multimodal OR all:vlm OR all:mllm OR all:video OR all:gui OR all:image)'
+      - 'all:"on-policy-self-distillation" AND (all:vision OR all:visual OR all:multimodal OR all:vlm OR all:mllm OR all:video OR all:gui OR all:image)'
+      - 'all:"vision-opd" OR all:"visual-opd" OR all:"visual-opsd" OR all:"opd-v" OR all:"vc-opd" OR all:"mm-opd" OR all:"va-opd" OR all:"s2vopd"'
+      - 'all:"video-opd" OR all:"video-opsd" OR all:"video-mopd" OR all:"clue-opsd" OR all:"ui-mopd" OR all:"m3opd" OR all:"cp-mopd" OR all:"rs-opsd" OR all:"scopd" OR all:"loopsd" OR all:"opld" OR all:"onpokd"'
+      - 'all:"privileged" AND all:"on-policy" AND all:"distillation" AND (all:vision OR all:visual OR all:multimodal OR all:video OR all:image)'
+    keywords:
+      strong:
+        - "on-policy distillation"
+        - "on-policy self-distillation"
+        - "on-policy-self-distillation"
+        - "on-policy visual evidence distillation"
+        - "on-policy latent distillation"
+        - "on-policy codec distillation"
+        - "on-policy reverse distillation"
+        - "on-policy clean-audio distillation"
+        - "on-policy post-training quantization"
+        - "interpolated policy distillation"
+        - "vision-opd"
+        - "visual-opd"
+        - "visual-opsd"
+        - "opd-v"
+        - "vc-opd"
+        - "mm-opd"
+        - "va-opd"
+        - "s2vopd"
+        - "video-opd"
+        - "video-opsd"
+        - "video-mopd"
+        - "clue-opsd"
+        - "ui-mopd"
+        - "m3opd"
+        - "cp-mopd"
+        - "rs-opsd"
+        - "scopd"
+        - "loopsd"
+        - "opld"
+        - "op-cad"
+        - "onpokd"
+      title_regex:
+        - '\b(opd|opsd|mopd|scopd|loopsd|opld|onpokd)\b'
+        - '\bon-policy\s+(?:self-?)?(?:[\w-]+\s+){0,3}distillation\b'
+        - '\bon-policy-self-distillation\b'
+    subtypes:
+      - id: multi-teacher
+        label: "multi-teacher"
+        zh: "多教师/多专家聚合"
+        keywords: ["multi-teacher", "multi-expert", "multi-platform", "mopd", "consensus policy"]
+      - id: video
+        label: "video"
+        zh: "视频与时序特权蒸馏"
+        keywords: ["video", "frame differential", "time-reversal", "temporal"]
+      - id: agentic
+        label: "agentic"
+        zh: "智能体/GUI 与经验内化"
+        keywords: ["agent", "gui", "ui-mopd", "history compression", "skill", "visual evidence distillation", "weak-to-strong"]
+      - id: efficiency
+        label: "efficiency"
+        zh: "Token 压缩与推理效率"
+        keywords: ["fewer tokens", "token compression", "token pruning", "token reduction", "sparse-context", "scopd", "codec", "quantization", "looped teachers", "loopsd"]
+      - id: perception
+        label: "perception"
+        zh: "特权局部感知内化"
+        keywords: ["fine details", "fine-grained", "crop", "regional-to-global", "progressive-view", "visual cue", "visual-advantage", "va-opd", "evidence-aligned", "thinking without images", "contrastive evidence", "modality balance", "remote sensing", "s2vopd", "self-supervised visual", "vc-opd", "vision-opd", "opd-v", "rs-opsd", "visual manipulation", "unified multimodal"]
+      - id: foundations
+        label: "foundations"
+        zh: "理论、信用分配与潜空间"
+        keywords: ["latent", "opld", "imitation gap", "interpolated", "outcome-guided", "global normalization", "minimal-edit", "relative policy", "verifying visual claims", "allocating visual supervision", "visalloc", "bottleneck between perception", "mm-opd", "clean-audio", "op-cad", "low-quality", "onpokd"]

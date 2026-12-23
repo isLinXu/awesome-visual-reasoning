@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:48:16Z",
+  "updated": "2026-12-23T02:24:51Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -14340,6 +14340,17 @@
       "score": 7.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-19"
+    },
+    "2610.32177": {
+      "title": "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+      "published": "2026-10-23",
+      "url": "https://arxiv.org/abs/2610.32177",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-23"
     }
   }
 }

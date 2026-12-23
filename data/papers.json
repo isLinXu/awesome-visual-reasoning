@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:24:51Z",
+  "updated": "2026-12-23T07:42:48Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -14351,6 +14351,138 @@
       "score": 3.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-10-23"
+    },
+    "2612.37273": {
+      "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37273",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-22"
+    },
+    "2612.36361": {
+      "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36361",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-22"
+    },
+    "2612.35593": {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35415": {
+      "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35415",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.16076": {
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16076",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "",
+      "first_seen": "2026-12-10"
+    },
+    "2612.36905": {
+      "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36905",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-22"
+    },
+    "2612.36580": {
+      "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36580",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-22"
+    },
+    "2612.35524": {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35248": {
+      "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35248",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-21"
+    },
+    "2612.37219": {
+      "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37219",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-22"
+    },
+    "2612.35508": {
+      "title": "What Matters in Query-Agnostic Visual Token Compression",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35508",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.34850": {
+      "title": "Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34850",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-21"
     }
   }
 }

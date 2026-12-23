@@ -92,6 +92,10 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-22 | **Evaluating Any-to-Any Instruction Following with Omni-modal Instruction** | Joonki Min, Hyungwook Choi et al. | Any-to-any models are expected to follow user instructions and respond in multiple modalities… | [📄 2612.36905](https://arxiv.org/abs/2612.36905) `cs.AI` |
+| 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning** | Naiming Liu, Zhiheng Wu et al. | Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio… | [📄 2612.36580](https://arxiv.org/abs/2612.36580) `cs.AI` |
+| 2026-12-21 | **Omni-Agent: Harnessing Agents for Any Modality** | Hao Fei, Mingyang Hao et al. | The data that people and instruments produce extend far beyond text, images… | [📄 2612.35524](https://arxiv.org/abs/2612.35524) `cs.CV` |
+| 2026-12-21 | **EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience** | Junming Liu, Wentao Wang et al. | Unified multimodal models can learn from tasks, images… | [📄 2612.35248](https://arxiv.org/abs/2612.35248) `cs.AI` |
 | 2026-10-23 | **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** | Khai Loong Aw, Klemen Kotar et al. | Adaptively chooses depth, motion and imagined views to answer visual questions. | [📄 2610.32177](https://arxiv.org/abs/2610.32177) `cs.AI` |
 | 2026-12-20 | **ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning** | Xiping Li, Jianghong Ma | Interleaved-modal Chain-of-Thought (I-MCoT) has enhanced the capabilities of Vision-Language Mo… | [📄 2612.32732](https://arxiv.org/abs/2612.32732) `cs.CV` |
 | 2026-12-19 | **Learning Transferable Interaction Capabilities in Omni-modal LLMs** | Xingrui Wang, Nilesh Kulkarni et al. | Omni-modal large language models (Omni-LLMs) integrate vision, audio… | [📄 2612.31986](https://arxiv.org/abs/2612.31986) `cs.AI` |
@@ -288,10 +292,6 @@ SFT（图文指令）
 | 2026-10-01 | **World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories** | Jiahui Lei, Qianqian Wang et al. | Equipping artificial agents with spatial intelligence requires a comprehensive generative prior... | [📄 2610.01742](https://arxiv.org/abs/2610.01742) `cs.RO` |
 | 2026-09-30 | **Reinforcing Multimodal Reasoning via Token-Level Perception-Grounded Advantage Estimation** | Zhihan Zhang, Lizi Liao | Reinforcement Learning with Verifiable Rewards (RLVR) has improved the reasoning capabilities o... | [📄 2609.39168](https://arxiv.org/abs/2609.39168) `cs.AI` |
 | 2026-09-30 | **OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning** | Xingming Shui, Dapeng Chen et al. | Omni-modal large language models deployed in real-world environments encounter external noise t... | [📄 2609.39150](https://arxiv.org/abs/2609.39150) `cs.CV` |
-| 2026-09-30 | **What Do Verifiable Rewards Teach Video-Language Models About Time? A Controlled Multi-Model Study** | Avyay Sadhu, Patrick Cooper | Reinforcement learning from verifiable rewards (RLVR) has produced large reasoning gains in lan... | [📄 2610.03792](https://arxiv.org/abs/2610.03792) `cs.CV` |
-| 2026-09-30 | **OmniReasoning: Pushing the Limits of Audio-Visual Joint Reasoning** | Junming Lin, Yuxuan Wang et al. | Recent advances have enabled unified omni-modal models in understanding audio, vision... | [📄 2609.39490](https://arxiv.org/abs/2609.39490) `cs.CV` |
-| 2026-09-30 | **Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation** | Jianghao Wang, Ke Meng et al. | Omni-modal large language models (OmniLLMs) enable unified audio-video understanding... | [📄 2609.39953](https://arxiv.org/abs/2609.39953) `cs.CV` |
-| 2026-09-30 | **LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception** | Juyi Lin, Zhiqiang Lao et al. | Hour-scale audio-visual question answering is constrained by a context dilemma: dense whole-rec... | [📄 2609.39938](https://arxiv.org/abs/2609.39938) `cs.CL` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

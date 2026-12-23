@@ -79,6 +79,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-22 | **Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs** | TRI Raiden Team, Anthony Liang et al. | Progress in robot learning relies on collecting demonstrations and evaluating policies… | [📄 2612.36361](https://arxiv.org/abs/2612.36361) `cs.RO` |
+| 2026-12-21 | **MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction** | Chang Nie, Xiaoyu Liu et al. | Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration… | [📄 2612.35593](https://arxiv.org/abs/2612.35593) `cs.CL` [💻](https://github.com/MiG-NJU/MiniSkydive) |
 | 2026-12-21 | **Clicking the Past: When Screen History Misdirects Computer-Use Agents** | Tianyu Ding, Jinxin Zhou et al. | Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g… | [📄 2612.33907](https://arxiv.org/abs/2612.33907) `cs.CV` |
 | 2026-12-21 | **DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation** | Ngoc-Khai Hoang, Ngoc-Quan Pham et al. | GUI agents powered by vision-language models offer a promising approach to automating tasks thr… | [📄 2612.34342](https://arxiv.org/abs/2612.34342) `cs.CV` |
 | 2026-12-20 | **Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment** | Tan Shu, Yuanxin Ye et al. | Building damage assessment is critical to disaster response… | [📄 2612.33401](https://arxiv.org/abs/2612.33401) `cs.CV` |
@@ -277,8 +279,6 @@
 | 2026-09-28 | **LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles** | Bingo Zhang, Haochuan Lu et al. | GUI agents need long-horizon visual reasoning: they must interpret a changing interface while k... | [📄 2609.34769](https://arxiv.org/abs/2609.34769) `cs.CL` |
 | 2026-09-28 | **GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions** | Shaoqing Zhang, Kehai Chen et al. | Understanding where and why Graphical User Interface (GUI) agents fail is essential for buildin... | [📄 2609.34113](https://arxiv.org/abs/2609.34113) `cs.AI` |
 | 2026-09-28 | **PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents** | Yangqin Jiang, Lingrui Xu et al. | Mobile GUI agents operate through a perception--action loop: at each step they screenshot the d... | [📄 2609.35671](https://arxiv.org/abs/2609.35671) `cs.AI` |
-| 2026-09-27 | **Relevance Does Not Imply Applicability: Experience Activation for Personal GUI Agents** | Fuyao Zhang, Xuan Wang et al. | Personal Graphical User Interface (GUI) agents rely on interaction history to infer what a user... | [📄 2609.33304](https://arxiv.org/abs/2609.33304) `cs.CV` |
-| 2026-09-26 | **CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering** | Prince Zizhuang Wang, Chenhao Liang et al. | Software development requires more than editing code: developers repeatedly run software... | [📄 2609.32600](https://arxiv.org/abs/2609.32600) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

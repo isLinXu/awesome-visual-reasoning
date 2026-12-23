@@ -81,6 +81,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-21 | **SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization** | Mario Barbara, Amir Mallak et al. | Video summarization benchmarks have largely evolved along two disconnected tracks: standard sum… | [📄 2612.35415](https://arxiv.org/abs/2612.35415) `cs.CV` |
+| 2026-12-10 | **Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards** | Yeyao Tao, Liaoyaqi Wang et al. | Video question answering models often answer correctly without revealing where in the video the… | [📄 2612.16076](https://arxiv.org/abs/2612.16076) 🤗 |
 | 2026-12-21 | **DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation** | Xuehan Hou, Hongyu Zhang et al. | Multi-action human video generation aims to produce a video where a character performs a cohere… | [📄 2612.34196](https://arxiv.org/abs/2612.34196) `cs.CV` |
 | 2026-12-18 | **VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents** | Kangsan Kim, Bhagyashree Puranik et al. | Current long video agents ignore how long the user is willing to wait… | [📄 2612.30006](https://arxiv.org/abs/2612.30006) `cs.CV` |
 | 2026-12-18 | **Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation** | Choo Sin Wai, Dake Zhong et al. | Continual fine-tuning of foundation models must preserve both newly learned tasks and pretraine… | [📄 2612.30389](https://arxiv.org/abs/2612.30389) `cs.LG` |
@@ -279,8 +281,6 @@
 | 2026-08-13 | **UniTraffic-Agent: Unified Traffic Video Reasoning for AI City Challenge 2026 Track 3 with Two Out-of-Domain Evaluations** | Peng Li, Qianqian Xu et al. | Traffic video understanding has become an important problem in intelligent transportation... | [📄 2608.13031](https://arxiv.org/abs/2608.13031) `cs.CV` |
 | 2026-08-12 | **VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding** | Fan Zhang, Guangming Yao et al. | Video understanding is a fundamental task for evaluating the capabilities of multimodal large l... | [📄 2608.14718](https://arxiv.org/abs/2608.14718) `cs.CV` |
 | 2026-08-12 | **Motion-as-Prompt: Enhancing Motion Reasoning in Multimodal Large Language Models via Motion-Guided Cross-Frame Visual Prompting** | Xikai Sun, Kebin Liu et al. | Motion-centric video reasoning is fundamental to interactive applications such as robotic manip... | [📄 2608.11655](https://arxiv.org/abs/2608.11655) `cs.CV` |
-| 2026-08-11 | **Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences** | Martina Ianaro, Guilherme Fernandes et al. | As generative multimedia evolves from static image synthesis to complex... | [📄 2608.10908](https://arxiv.org/abs/2608.10908) `cs.CV` |
-| 2026-08-10 | **From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning** | Han Zhang, Yilin Zhao et al. | Detecting a traffic anomaly does not establish whether a video-language model can explain what... | [📄 2608.10317](https://arxiv.org/abs/2608.10317) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

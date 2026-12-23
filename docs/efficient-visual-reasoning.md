@@ -84,6 +84,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-22 | **InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification** | Wei Yao, Jing Xia et al. | Vision-language-action (VLA) models have been widely adopted for robotic manipulation… | [📄 2612.37219](https://arxiv.org/abs/2612.37219) `cs.CV` |
+| 2026-12-21 | **What Matters in Query-Agnostic Visual Token Compression** | George Pavlidis, Vasileios Arampatzakis et al. | Repeated questions about the same image call for visual evidence that can be compressed once an… | [📄 2612.35508](https://arxiv.org/abs/2612.35508) `cs.CV` |
+| 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs** | Shuai Wang, Shitong Shao et al. | Vision-language models (VLMs) have achieved remarkable progress… | [📄 2612.34850](https://arxiv.org/abs/2612.34850) `cs.LG` |
 | 2026-12-21 | **BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs** | Mengyu Wu, Cheng Cui et al. | High-resolution document parsing VLMs typically encode thousands of visual tokens per page… | [📄 2612.33950](https://arxiv.org/abs/2612.33950) `cs.CV` |
 | 2026-12-21 | **The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning** | Chaehee Song, Seokil Ham et al. | Visual token pruning reduces the inference cost of multimodal large language models by keeping… | [📄 2612.34553](https://arxiv.org/abs/2612.34553) `cs.CV` |
 | 2026-12-21 | **Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN** | Weitao An, Guangtao Lv et al. | In vision-language navigation (VLN) with vision-language-action (VLA) models… | [📄 2612.33969](https://arxiv.org/abs/2612.33969) `cs.CV` |

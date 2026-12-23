@@ -92,6 +92,7 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-05-18 | **Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation** | Qianhao Yuan, Jie Lou et al. | Regional-to-global on-policy self-distillation from a crop-conditioned teacher to internalize fine-grained perception without inference-time crops or tools. | [📄 2605.18740](https://arxiv.org/abs/2605.18740) `cs.CV` [💻](https://github.com/VisionOPD/Vision-OPD) |
 | 2026-12-22 | **Evaluating Any-to-Any Instruction Following with Omni-modal Instruction** | Joonki Min, Hyungwook Choi et al. | Any-to-any models are expected to follow user instructions and respond in multiple modalities… | [📄 2612.36905](https://arxiv.org/abs/2612.36905) `cs.AI` |
 | 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning** | Naiming Liu, Zhiheng Wu et al. | Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio… | [📄 2612.36580](https://arxiv.org/abs/2612.36580) `cs.AI` |
 | 2026-12-21 | **Omni-Agent: Harnessing Agents for Any Modality** | Hao Fei, Mingyang Hao et al. | The data that people and instruments produce extend far beyond text, images… | [📄 2612.35524](https://arxiv.org/abs/2612.35524) `cs.CV` |
@@ -291,7 +292,6 @@ SFT（图文指令）
 | 2026-10-01 | **Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation** | Mohammed Irfan Kurpath, Jaseel Muhammad Kaithakkodan et al. | Extending a text embedding model to new modalities typically degrades text retrieval quality... | [📄 2610.02148](https://arxiv.org/abs/2610.02148) `cs.CV` |
 | 2026-10-01 | **World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories** | Jiahui Lei, Qianqian Wang et al. | Equipping artificial agents with spatial intelligence requires a comprehensive generative prior... | [📄 2610.01742](https://arxiv.org/abs/2610.01742) `cs.RO` |
 | 2026-09-30 | **Reinforcing Multimodal Reasoning via Token-Level Perception-Grounded Advantage Estimation** | Zhihan Zhang, Lizi Liao | Reinforcement Learning with Verifiable Rewards (RLVR) has improved the reasoning capabilities o... | [📄 2609.39168](https://arxiv.org/abs/2609.39168) `cs.AI` |
-| 2026-09-30 | **OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning** | Xingming Shui, Dapeng Chen et al. | Omni-modal large language models deployed in real-world environments encounter external noise t... | [📄 2609.39150](https://arxiv.org/abs/2609.39150) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

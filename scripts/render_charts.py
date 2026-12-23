@@ -41,6 +41,7 @@ TRACK_COLORS = {
     "multimodal-reasoning": "#06B6D4",
     "efficient-visual-reasoning": "#10B981",
     "vision-jev": "#F43F5E",
+    "visual-opd": "#0D9488",
 }
 
 THEMES = {
@@ -148,9 +149,12 @@ def load_data(weeks: int) -> Dict[str, Any]:
     papers = read_json(DATA / "papers.json", {"papers": {}}).get("papers", {})
     repos = read_json(DATA / "repos.json", {"repos": {}}).get("repos", {})
 
-    # 每周 × 每赛道的论文数
+    # 每周 × 每赛道的论文数（横切 topics 独立统计，不混入 6 条主赛道堆叠图与占比）
+    topics = config.get("topics") or []
+    topic_order = [t["id"] for t in topics]
     per_week: Dict[datetime, Counter] = defaultdict(Counter)
     track_total = Counter()
+    topic_per_week: Dict[datetime, Counter] = defaultdict(Counter)
     for rec in papers.values():
         pub = rec.get("published") or ""
         if len(pub) != 10:
@@ -159,10 +163,14 @@ def load_data(weeks: int) -> Dict[str, Any]:
             dt = datetime.strptime(pub, "%Y-%m-%d")
         except ValueError:
             continue
-        bucket = per_week[week_start(dt)]
+        wk = week_start(dt)
+        bucket = per_week[wk]
         for tid in rec.get("categories") or []:
             bucket[tid] += 1
             track_total[tid] += 1
+        for xid in rec.get("topics") or []:
+            if xid in topic_order:
+                topic_per_week[wk][xid] += 1
 
     # 取最近 N 周，并补全中间没有论文的空周（否则 x 轴会跳周）
     if per_week:
@@ -193,6 +201,7 @@ def load_data(weeks: int) -> Dict[str, Any]:
 
     return {
         "order": order,
+        "topic_order": topic_order,
         "names": names,
         "emojis": emojis,
         "papers_total": len(papers),
@@ -201,6 +210,7 @@ def load_data(weeks: int) -> Dict[str, Any]:
         "track_total": track_total,
         "weeks": all_weeks,
         "series": series,
+        "topic_series": {w: topic_per_week.get(w, Counter()) for w in all_weeks},
         "ranking": ranking,
     }
 
@@ -410,13 +420,19 @@ def render_ranking(theme_name: str, theme: Dict[str, str], d: Dict[str, Any], to
 
 
 # ── 图表 5：单赛道迷你趋势线 ──────────────────────────────────────────────────
-def render_spark(theme_name: str, theme: Dict[str, str], d: Dict[str, Any], track_id: str) -> str:
+def render_spark(
+    theme_name: str,
+    theme: Dict[str, str],
+    d: Dict[str, Any],
+    track_id: str,
+    series_key: str = "series",
+) -> str:
     W, H = 900, 96
     pad_l, pad_r, pad_t, pad_b = 8, 8, 22, 20
     plot_w, plot_h = W - pad_l - pad_r, H - pad_t - pad_b
     color = TRACK_COLORS.get(track_id, theme["muted"])
     weeks = d["weeks"]
-    values = [d["series"][w].get(track_id, 0) for w in weeks]
+    values = [d[series_key][w].get(track_id, 0) for w in weeks]
     peak = max(values) or 1
 
     out = svg_open(W, H, theme, f"{track_id} 周度趋势")
@@ -471,6 +487,10 @@ def main() -> int:
         jobs.append((f"ranking-{theme_name}.svg", render_ranking(theme_name, theme, d)))
         for tid in d["order"]:
             jobs.append((f"spark-{tid}-{theme_name}.svg", render_spark(theme_name, theme, d, tid)))
+        for xid in d.get("topic_order", []):
+            jobs.append(
+                (f"spark-{xid}-{theme_name}.svg", render_spark(theme_name, theme, d, xid, series_key="topic_series"))
+            )
 
     changed = 0
     for name, svg in jobs:

@@ -47,7 +47,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,317<!--/STATS:papers-->** | **<!--STATS:papers_new-->+52<!--/STATS:papers_new-->** | **<!--STATS:repos-->192<!--/STATS:repos-->** | **<!--STATS:stars-->417,826<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-23<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,323<!--/STATS:papers-->** | **<!--STATS:papers_new-->+52<!--/STATS:papers_new-->** | **<!--STATS:repos-->192<!--/STATS:repos-->** | **<!--STATS:stars-->417,826<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-23<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).
@@ -56,6 +56,7 @@
 
 ## News and Milestones
 
+- **`[2026-12-23]`** 🪞 **New Cross-Cutting Topic — `Visual OPD & OPSD` (On-Policy Self-Distillation)**: Launched a lossless multi-label view (`topics` in [`config/taxonomy.yml`](config/taxonomy.yml)) tracking **<!--STATS:topic_visual-opd-->48<!--/STATS:topic_visual-opd-->** visual OPD/OPSD/MOPD preprints across all six primary tracks without altering mutually audited track statistics ([`docs/visual-opd.md`](docs/visual-opd.md)).
 - **`[2026-12-16]`** 🎯 **New Track Launched — `Vision-Jev` (System-1 Visual Decision Models)**: Added automated daily ingestion, word-boundary visual modality gating, **12** verified foundational papers, **83** curated & backfilled preprints, and **52** open-source repositories spanning shared-prefix visual fast decisions, GUI/pointing readouts, streaming video controllers, and embodied VLA policies ([`docs/vision-jev.md`](docs/vision-jev.md)).
 - **`[2026-12-16]`** 📄 **Flagship Roadmap Paper Live on arXiv ([`arXiv:2612.20089`](https://arxiv.org/abs/2612.20089))**: Released our 49-page paper *"Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"*, along with compiled [English](assets/paper/visual-reasoning-roadmap-en.pdf) & [Chinese](assets/paper/visual-reasoning-roadmap-zh.pdf) PDFs and high-resolution schematic diagrams.
 - **`[2026-11-28]`** 🏛️ **1,000+ Paper Milestone & Foundational Audit Snapshot**: Expanded automated `seed_classics.py` arXiv-ID verification across core tracks and archived the 1,039-paper / 127-repository empirical audit snapshot (`commit 6f16e81`) analyzed in our paper.
@@ -184,6 +185,12 @@ flowchart TB
 | 🎯 **Vision-Jev** | System-1 typed visual decision models: shared visual prefix + prefill-only calibrated choice, boolean, score, and GUI/video/VLA pointer heads | [vision-jev.md](docs/vision-jev.md) | 12 | <!--STATS:cat_vision-jev-->85<!--/STATS:cat_vision-jev--> |
 
 > Each track document renders up to the **200** most recent high-relevance papers in reverse chronological order; the complete historical archive is preserved in [`data/papers.json`](data/papers.json). *(Note: Track survey commentary in `docs/*.md` is currently authored in Chinese while all paper entries preserve original English titles and abstracts.)*
+
+#### Cross-Cutting Topics (Lossless Multi-Label Views)
+
+| Cross-Cutting Topic | Scope & Theoretical Axis | Topic Survey Document | Tagged Papers |
+| :-- | :-- | :-- | --: |
+| 🪞 **Visual OPD & OPSD** | On-policy distillation / self-distillation across perception, multi-teacher merging, video, agentic/GUI, compression & foundations (zero shift to primary track counts) | [visual-opd.md](docs/visual-opd.md) | <!--STATS:topic_visual-opd-->48<!--/STATS:topic_visual-opd--> |
 
 ---
 
@@ -326,6 +333,7 @@ awesome-visual-reasoning/
 │   ├── multimodal-reasoning.md       # Track 4: Multimodal Reasoning Foundations
 │   ├── efficient-visual-reasoning.md # Track 5: Efficient Visual Reasoning
 │   ├── vision-jev.md                 # Track 6: Vision-Jev (System-1 Visual Decision Models)
+│   ├── visual-opd.md                 # Cross-Cutting Topic: Visual OPD & OPSD
 │   ├── projects.md                   # Open-source star velocity leaderboard
 │   └── digest.md                     # Automatically generated weekly digest
 ├── assets/                           # Auto-rendered light/dark vector SVGs, sparklines, paper figures & compiled EN/ZH PDFs

@@ -113,6 +113,7 @@ def main() -> int:
         files.append(ROOT / "README_zh.md")
     files.append(ROOT / "CONTRIBUTING.md")
     files += [DOCS / Path(c["doc"]).name for c in config["categories"]]
+    files += [DOCS / Path(t["doc"]).name for t in (config.get("topics") or [])]
     files += [DOCS / "projects.md", DOCS / "digest.md"]
 
     all_errors: List[str] = []

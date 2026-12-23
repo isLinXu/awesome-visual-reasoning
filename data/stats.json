@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:50:17Z",
-  "papers_total": 1317,
+  "generated_at": "2026-12-23T14:18:52Z",
+  "papers_total": 1323,
   "papers_in_docs": 949,
   "papers_new_7d": 52,
   "papers_last_30d": 308,
@@ -48,6 +48,15 @@
       "papers_last_30d": 33,
       "papers_new_7d": 2,
       "rows_in_doc": 85
+    }
+  },
+  "topics": {
+    "visual-opd": {
+      "name": "Visual OPD & OPSD",
+      "papers": 48,
+      "papers_last_30d": 9,
+      "papers_new_7d": 1,
+      "rows_in_doc": 48
     }
   }
 }

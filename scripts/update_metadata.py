@@ -91,13 +91,18 @@ def main() -> int:
     since_7 = days_ago_str(args.digest_days)
     since_30 = days_ago_str(30)
 
-    # ── 论文统计 ──
+    # ── 论文统计（6 条主赛道口径保持不变，另附横切 topics 统计）──
+    topics_cfg = config.get("topics") or []
+    per_topic: Dict[str, Dict[str, int]] = {
+        t["id"]: {"total": 0, "recent": 0, "new": 0} for t in topics_cfg
+    }
     per_cat: Dict[str, Dict[str, int]] = {
         c["id"]: {"total": 0, "recent": 0, "new": 0} for c in config["categories"]
     }
     recent_total = new_total = 0
     for pid, p in papers.items():
         cats = p.get("categories") or []
+        tids = p.get("topics") or []
         first_seen = p.get("first_seen", "")
         published = p.get("published", "")
         is_new = first_seen >= since_7
@@ -111,6 +116,17 @@ def main() -> int:
                 per_cat[cid]["total"] += 1
                 per_cat[cid]["recent"] += 1 if is_recent else 0
                 per_cat[cid]["new"] += 1 if is_new else 0
+        for tid in tids:
+            if tid in per_topic:
+                per_topic[tid]["total"] += 1
+                per_topic[tid]["recent"] += 1 if is_recent else 0
+                per_topic[tid]["new"] += 1 if is_new else 0
+
+    topic_by_id = {t["id"]: t for t in topics_cfg}
+    topic_rows = {
+        t["id"]: count_table_rows(Path(DOCS / Path(t["doc"]).name), "papers")
+        for t in topics_cfg
+    }
 
     doc_rows = {
         c["id"]: count_table_rows(Path(DOCS / Path(c["doc"]).name), "papers")
@@ -144,6 +160,16 @@ def main() -> int:
                 "rows_in_doc": doc_rows.get(cid, 0),
             }
             for cid in per_cat
+        },
+        "topics": {
+            tid: {
+                "name": topic_by_id[tid]["name"],
+                "papers": per_topic[tid]["total"],
+                "papers_last_30d": per_topic[tid]["recent"],
+                "papers_new_7d": per_topic[tid]["new"],
+                "rows_in_doc": topic_rows.get(tid, 0),
+            }
+            for tid in per_topic
         },
     }
     write_json(STATS_PATH, stats)
@@ -217,6 +243,8 @@ def main() -> int:
         content = replace_marked(content, "updated", today.strftime("%Y-%m-%d"))
         for cid, n in doc_rows.items():
             content = replace_marked(content, f"cat_{cid}", f"{n:,}")
+        for tid, d_t in per_topic.items():
+            content = replace_marked(content, f"topic_{tid}", f"{d_t['total']:,}")
         if not args.dry_run:
             write_if_changed(readme_path, content)
         updated_readmes.append(readme_path.name)

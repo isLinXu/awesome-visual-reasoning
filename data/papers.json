@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:12:01Z",
+  "updated": "2026-12-23T14:18:42Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -14611,13 +14611,15 @@
       "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
       "published": "2026-05-18",
       "url": "https://arxiv.org/abs/2605.18740",
-      "categories": [],
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 2.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-05-18",
       "topics": [
         "visual-opd"
       ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-05-18",
       "github_repo": "https://github.com/VisionOPD/Vision-OPD"
     },
     "2605.21924": {

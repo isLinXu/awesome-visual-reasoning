@@ -623,6 +623,7 @@ github_seed:
   - {full_name: "moeinheidari7829/Kev-Bio", category: vision-jev}
   - {full_name: "ZTRRTUO/Jev-PhoneControl", category: vision-jev}
   - {full_name: "Acekorneya/POK-Agent", category: vision-jev}
+  - {full_name: "VisionOPD/Vision-OPD", category: multimodal-reasoning}
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 横切专题（topics）：无损多标签视图，不改变上方 6 条主赛道的互斥归属与统计口径。

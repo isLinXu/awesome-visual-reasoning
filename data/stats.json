@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:12:02Z",
+  "generated_at": "2026-12-23T14:18:52Z",
   "papers_total": 1323,
   "papers_in_docs": 949,
   "papers_new_7d": 52,
@@ -30,7 +30,7 @@
     },
     "multimodal-reasoning": {
       "name": "Multimodal Reasoning",
-      "papers": 390,
+      "papers": 391,
       "papers_last_30d": 79,
       "papers_new_7d": 14,
       "rows_in_doc": 200

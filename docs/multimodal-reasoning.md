@@ -92,6 +92,7 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-10-23 | **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** | Khai Loong Aw, Klemen Kotar et al. | Adaptively chooses depth, motion and imagined views to answer visual questions. | [📄 2610.32177](https://arxiv.org/abs/2610.32177) `cs.AI` |
 | 2026-12-20 | **ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning** | Xiping Li, Jianghong Ma | Interleaved-modal Chain-of-Thought (I-MCoT) has enhanced the capabilities of Vision-Language Mo… | [📄 2612.32732](https://arxiv.org/abs/2612.32732) `cs.CV` |
 | 2026-12-19 | **Learning Transferable Interaction Capabilities in Omni-modal LLMs** | Xingrui Wang, Nilesh Kulkarni et al. | Omni-modal large language models (Omni-LLMs) integrate vision, audio… | [📄 2612.31986](https://arxiv.org/abs/2612.31986) `cs.AI` |
 | 2026-12-19 | **GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics** | Sikai Bai, Haoxi Li et al. | Training multi-turn VLM agents from environment feedback remains challenging because outcome re… | [📄 2612.32310](https://arxiv.org/abs/2612.32310) `cs.AI` |
@@ -291,7 +292,6 @@ SFT（图文指令）
 | 2026-09-30 | **OmniReasoning: Pushing the Limits of Audio-Visual Joint Reasoning** | Junming Lin, Yuxuan Wang et al. | Recent advances have enabled unified omni-modal models in understanding audio, vision... | [📄 2609.39490](https://arxiv.org/abs/2609.39490) `cs.CV` |
 | 2026-09-30 | **Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation** | Jianghao Wang, Ke Meng et al. | Omni-modal large language models (OmniLLMs) enable unified audio-video understanding... | [📄 2609.39953](https://arxiv.org/abs/2609.39953) `cs.CV` |
 | 2026-09-30 | **LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception** | Juyi Lin, Zhiqiang Lao et al. | Hour-scale audio-visual question answering is constrained by a context dilemma: dense whole-rec... | [📄 2609.39938](https://arxiv.org/abs/2609.39938) `cs.CL` |
-| 2026-09-29 | **Visual sensitivity is not claim retractability: persistence-aware credit assignment for multimodal reinforcement learning** | Zhongan Bi, Kepeng Lin et al. | Reinforcement Learning with Verifiable Rewards (RLVR) has been extended to Large Vision-Languag... | [📄 2609.36572](https://arxiv.org/abs/2609.36572) `cs.AI` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

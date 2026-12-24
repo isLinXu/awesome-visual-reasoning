@@ -20,3 +20,6 @@ dry-run-*.md
 /paper/
 /paper_zh/
 /*.zip
+
+# Hugging Face 数据集导出产物（由 scripts/export_hf_dataset.py 生成）
+/hf_dataset/

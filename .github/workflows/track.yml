@@ -15,6 +15,11 @@ on:
         type: boolean
         required: false
         default: false
+      refresh_hf_cache:
+        description: "探测新 arXiv ID 是否已有 HF 论文页（较慢）"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -76,6 +81,44 @@ jobs:
 
       - name: Render SVG charts
         run: python scripts/render_charts.py
+
+      # 导出到 hf_dataset/（已 gitignore）并校验五个配置、ID 一致性与 topics 字段
+      - name: Export and verify Hugging Face dataset
+        run: python scripts/export_hf_dataset.py --output hf_dataset --verify
+
+      # 配置 repo secret HF_TOKEN 后自动发布；未配置时只导出校验、不联网修改 Hub
+      - name: Publish dataset to Hugging Face
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO || 'gatilin/awesome-visual-reasoning' }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN 未配置，跳过发布（数据集已导出并校验于 hf_dataset/）"
+            exit 0
+          fi
+          python scripts/export_hf_dataset.py --output hf_dataset --skip-export --verify --publish --repo-id "$HF_DATASET_REPO"
+
+      # 六个分类合集 + 一个索引合集；使用 data/hf_paper_ids.json 缓存避免大量 API 探测
+      - name: Sync Hugging Face collections
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO || 'gatilin/awesome-visual-reasoning' }}
+          HF_NAMESPACE: ${{ vars.HF_NAMESPACE || 'gatilin' }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN 未配置，跳过合集同步"
+            exit 0
+          fi
+          REFRESH=""
+          if [ "${{ github.event.inputs.refresh_hf_cache }}" = "true" ]; then
+            REFRESH="--refresh-cache"
+          fi
+          python scripts/sync_hf_collections.py \
+            --namespace "$HF_NAMESPACE" \
+            --dataset "$HF_DATASET_REPO" \
+            $REFRESH
 
       - name: Lint markdown
         run: python scripts/check_md.py

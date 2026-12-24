@@ -1,0 +1,2218 @@
+{
+  "2306.05424": {
+    "title": "Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and\n  Language Models",
+    "published": "2023-06-08"
+  },
+  "2310.02255": {
+    "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in\n  Visual Contexts",
+    "published": "2023-10-03"
+  },
+  "2311.16502": {
+    "title": "MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning\n  Benchmark for Expert AGI",
+    "published": "2023-11-27"
+  },
+  "2311.17005": {
+    "title": "MVBench: A Comprehensive Multi-modal Video Understanding Benchmark",
+    "published": "2023-11-28"
+  },
+  "2312.08914": {
+    "title": "CogAgent: A Visual Language Model for GUI Agents",
+    "published": "2023-12-14"
+  },
+  "2403.06764": {
+    "title": "An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference\n  Acceleration for Large Vision-Language Models",
+    "published": "2024-03-11"
+  },
+  "2403.09611": {
+    "title": "MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training",
+    "published": "2024-03-14"
+  },
+  "2403.11481": {
+    "title": "VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding",
+    "published": "2024-03-18"
+  },
+  "2403.15388": {
+    "title": "LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models",
+    "published": "2026-01-31"
+  },
+  "2404.07972": {
+    "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real\n  Computer Environments",
+    "published": "2024-04-11"
+  },
+  "2404.12390": {
+    "title": "BLINK: Multimodal Large Language Models Can See but Not Perceive",
+    "published": "2024-04-18"
+  },
+  "2405.21075": {
+    "title": "Video-MME: The First-Ever Comprehensive Evaluation Benchmark of\n  Multi-modal LLMs in Video Analysis",
+    "published": "2024-05-31"
+  },
+  "2406.09403": {
+    "title": "Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal\n  Language Models",
+    "published": "2024-06-13"
+  },
+  "2406.18521": {
+    "title": "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal\n  LLMs",
+    "published": "2024-06-26"
+  },
+  "2408.00203": {
+    "title": "OmniParser for Pure Vision Based GUI Agent",
+    "published": "2024-08-01"
+  },
+  "2408.10188": {
+    "title": "LongVILA: Scaling Long-Context Visual Language Models for Long Videos",
+    "published": "2024-08-19"
+  },
+  "2410.04417": {
+    "title": "SparseVLM: Visual Token Sparsification for Efficient Vision-Language\n  Model Inference",
+    "published": "2024-10-06"
+  },
+  "2410.17247": {
+    "title": "PyramidDrop: Accelerating Your Large Vision-Language Models via Pyramid\n  Visual Redundancy Reduction",
+    "published": "2024-10-22"
+  },
+  "2411.17465": {
+    "title": "ShowUI: One Vision-Language-Action Model for GUI Visual Agent",
+    "published": "2024-11-26"
+  },
+  "2412.04467": {
+    "title": "VisionZip: Longer is Better but Not Necessary in Vision Language Models",
+    "published": "2024-12-05"
+  },
+  "2412.05271": {
+    "title": "Expanding Performance Boundaries of Open-Source Multimodal Models with\n  Model, Data, and Test-Time Scaling",
+    "published": "2024-12-06"
+  },
+  "2412.06769": {
+    "title": "Training Large Language Models to Reason in a Continuous Latent Space",
+    "published": "2024-12-09"
+  },
+  "2412.13303": {
+    "title": "FastVLM: Efficient Vision Encoding for Vision Language Models",
+    "published": "2024-12-17"
+  },
+  "2501.07542": {
+    "title": "Imagine while Reasoning in Space: Multimodal Visualization-of-Thought",
+    "published": "2025-01-13"
+  },
+  "2501.12326": {
+    "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
+    "published": "2025-01-21"
+  },
+  "2501.13826": {
+    "title": "Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline\n  Professional Videos",
+    "published": "2025-01-23"
+  },
+  "2502.12134": {
+    "title": "SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs",
+    "published": "2025-02-17"
+  },
+  "2502.13923": {
+    "title": "Qwen2.5-VL Technical Report",
+    "published": "2025-02-19"
+  },
+  "2503.00540": {
+    "title": "Streaming Video Question-Answering with In-context Video KV-Cache\n  Retrieval",
+    "published": "2025-03-01"
+  },
+  "2503.01785": {
+    "title": "Visual-RFT: Visual Reinforcement Fine-Tuning",
+    "published": "2025-03-03"
+  },
+  "2503.02175": {
+    "title": "DivPrune: Diversity-based Visual Token Pruning for Large Multimodal\n  Models",
+    "published": "2025-03-04"
+  },
+  "2503.06749": {
+    "title": "Vision-R1: Incentivizing Reasoning Capability in Multimodal Large\n  Language Models",
+    "published": "2025-03-09"
+  },
+  "2503.07365": {
+    "title": "MM-Eureka: Exploring Visual Aha Moment with Rule-based Large-scale\n  Reinforcement Learning",
+    "published": "2025-03-10"
+  },
+  "2503.10615": {
+    "title": "R1-Onevision: Advancing Generalized Multimodal Reasoning through\n  Cross-Modal Formalization",
+    "published": "2025-03-13"
+  },
+  "2503.21620": {
+    "title": "UI-R1: Enhancing Action Prediction of GUI Agents by Reinforcement\n  Learning",
+    "published": "2025-03-27"
+  },
+  "2503.21776": {
+    "title": "Video-R1: Reinforcing Video Reasoning in MLLMs",
+    "published": "2025-03-27"
+  },
+  "2504.00906": {
+    "title": "Agent S2: A Compositional Generalist-Specialist Framework for Computer\n  Use Agents",
+    "published": "2025-04-01"
+  },
+  "2504.06958": {
+    "title": "VideoChat-R1: Enhancing Spatio-Temporal Perception via Reinforcement\n  Fine-Tuning",
+    "published": "2025-04-09"
+  },
+  "2504.08837": {
+    "title": "VL-Rethinker: Incentivizing Self-Reflection of Vision-Language Models\n  with Reinforcement Learning",
+    "published": "2025-04-10"
+  },
+  "2504.10458": {
+    "title": "GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI\n  Agents",
+    "published": "2025-04-14"
+  },
+  "2505.14362": {
+    "title": "DeepEyes: Incentivizing \"Thinking with Images\" via Reinforcement\n  Learning",
+    "published": "2025-05-20"
+  },
+  "2505.15966": {
+    "title": "Pixel Reasoner: Incentivizing Pixel-Space Reasoning with\n  Curiosity-Driven Reinforcement Learning",
+    "published": "2025-05-21"
+  },
+  "2505.22525": {
+    "title": "Thinking with Generated Images",
+    "published": "2025-05-28"
+  },
+  "2506.17218": {
+    "title": "Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual\n  Tokens",
+    "published": "2025-06-20"
+  },
+  "2506.23918": {
+    "title": "Thinking with Images for Multimodal Reasoning: Foundations, Methods, and\n  Future Frontiers",
+    "published": "2025-06-30"
+  },
+  "2509.24251": {
+    "title": "Latent Visual Reasoning",
+    "published": "2025-09-29"
+  },
+  "2605.09614": {
+    "title": "Reflection Anchors for Propagation-Aware Visual Retention in Long-Chain Multimodal Reasoning",
+    "published": "2026-11-15"
+  },
+  "2606.00148": {
+    "title": "StemBind: When MLLMs Get Lost Between Rules and Instances in Abstract Visual Reasoning",
+    "published": "2026-05-29"
+  },
+  "2606.00229": {
+    "title": "Continuous Reasoning for Vision-Language-Action",
+    "published": "2026-05-29"
+  },
+  "2606.00712": {
+    "title": "CASTLE2026 Team WDL Technical Report",
+    "published": "2026-05-30"
+  },
+  "2606.01599": {
+    "title": "TRON: Targeted Rule-Verifiable Online Environments for Visual Reasoning RL",
+    "published": "2026-06-01"
+  },
+  "2606.01933": {
+    "title": "3rd Place at CVPR 2026 CASTLE Challenge: Agentic Multi-View Long-Context Video Understanding via Hierarchical Knowledge Graph Retrieval",
+    "published": "2026-06-01"
+  },
+  "2606.02522": {
+    "title": "Moment-Video: Diagnosing Temporal Fidelity of Video MLLMs on Momentary Visual Events",
+    "published": "2026-06-01"
+  },
+  "2606.05711": {
+    "title": "Beyond tokens: a unified framework for latent communication in LLM-based multi-agent systems",
+    "published": "2026-06-05"
+  },
+  "2606.05753": {
+    "title": "Cosine Misleads: Auxiliary Losses Reshape Vision Language Models, Not Their Latents",
+    "published": "2026-06-04"
+  },
+  "2606.05769": {
+    "title": "Imagine Before You Predict: Interleaved Latent Visual Reasoning for Video Event Prediction",
+    "published": "2026-06-04"
+  },
+  "2606.06338": {
+    "title": "StoryVideoQA: Scaling Deep Video Understanding with a Large-Scale, Multi-Genre and Auto-Generated Dataset",
+    "published": "2026-06-04"
+  },
+  "2606.06891": {
+    "title": "Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors",
+    "published": "2026-06-05"
+  },
+  "2606.07512": {
+    "title": "MemDreamer: Decoupling Perception and Reasoning for Long Video Understanding via Hierarchical Graph Memory and Agentic Retrieval Mechanism",
+    "published": "2026-06-05"
+  },
+  "2606.07639": {
+    "title": "MOSS-Video-Preview: Toward Real-Time Video Understanding via Cross-Attention",
+    "published": "2026-06-01"
+  },
+  "2606.08035": {
+    "title": "DyCo-RL: Dynamic Cross-Modal Coordination for Visual Reasoning",
+    "published": "2026-06-06"
+  },
+  "2606.08063": {
+    "title": "Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?",
+    "published": "2026-06-06"
+  },
+  "2606.08719": {
+    "title": "Thinking Without Images: Internalizing Visual Manipulation with On-Policy Self-Distillation",
+    "published": "2026-06-07"
+  },
+  "2606.08728": {
+    "title": "Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",
+    "published": "2026-06-07"
+  },
+  "2606.09091": {
+    "title": "Stabilizing On-Policy Distillation for MLLM Reasoning with Global Normalization",
+    "published": "2026-06-08"
+  },
+  "2606.09290": {
+    "title": "Visual Para-Thinker++: A Single-Policy Multi-Agent Framework for Visual Reasoning",
+    "published": "2026-06-08"
+  },
+  "2606.09585": {
+    "title": "Optical Reasoning: Rethinking Images as an Expressive Reasoning Medium Beyond Text",
+    "published": "2026-06-08"
+  },
+  "2606.09644": {
+    "title": "Where Does the Answer Come From? Benchmarking View-Level Visual Evidence Identification in Multi-View MLLMs for Autonomous Driving",
+    "published": "2026-06-08"
+  },
+  "2606.11078": {
+    "title": "A History-Aware Visually Grounded Critic for Computer Use Agents",
+    "published": "2026-06-09"
+  },
+  "2606.13061": {
+    "title": "LaME: Learning to Think in Latent Space for Multimodal Embedding via Information Bottleneck",
+    "published": "2026-06-11"
+  },
+  "2606.14383": {
+    "title": "IndustryBench-MIPU: Benchmarking Multi-Image Attribute Value Extraction for Industrial Products",
+    "published": "2026-06-12"
+  },
+  "2606.14792": {
+    "title": "Efficient Reinforcement for Visual-Textual Thinking with Discrete Diffusion Model",
+    "published": "2026-06-11"
+  },
+  "2606.15231": {
+    "title": "Visual-Seeker: Towards Visual-Native Multimodal Agentic Search via Active Visual Reasoning",
+    "published": "2026-06-13"
+  },
+  "2606.15417": {
+    "title": "From Frames to Temporal Graphs: In-Context Egocentric Action Recognition with Vision-Language Models",
+    "published": "2026-06-13"
+  },
+  "2606.17053": {
+    "title": "Context-Aware RL for Agentic and Multimodal LLMs",
+    "published": "2026-06-15"
+  },
+  "2606.17183": {
+    "title": "VL-MemKnG: Hybrid Memory with a Spatio-Temporal Knowledge Graph for Question Answering over Long Egocentric Navigation Trajectories",
+    "published": "2026-06-15"
+  },
+  "2606.18974": {
+    "title": "Visual-OPSD: Cross-Modal On-Policy Self-Distillation for Efficient Unified Multimodal Reasoning",
+    "published": "2026-06-17"
+  },
+  "2606.19341": {
+    "title": "Native Active Perception as Reasoning for Omni-Modal Understanding",
+    "published": "2026-06-17"
+  },
+  "2606.20970": {
+    "title": "CogniRoute: Learning to Route Social Evidence in Omni-Modal Models",
+    "published": "2026-06-18"
+  },
+  "2606.22124": {
+    "title": "Surgical Anatomy Recognition with Context Learning using Foundation Representations",
+    "published": "2026-06-20"
+  },
+  "2606.23206": {
+    "title": "CFPO: Counterfactual Policy Optimization for Multimodal Reasoning",
+    "published": "2026-06-22"
+  },
+  "2606.24422": {
+    "title": "EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding",
+    "published": "2026-06-23"
+  },
+  "2606.24602": {
+    "title": "ViTexQA: A Multi-Frame Temporal Perception Dataset for Video Text Question Answering",
+    "published": "2026-06-23"
+  },
+  "2606.24797": {
+    "title": "EG-VQA: Benchmarking Verifiable Video Question Answering with Grounded Temporal Evidence",
+    "published": "2026-06-23"
+  },
+  "2606.25319": {
+    "title": "V-Zero: Answer-Label-Free On-Policy Distillation with Contrastive Evidence Gating for Fine-Grained Visual Reasoning",
+    "published": "2026-06-24"
+  },
+  "2606.25585": {
+    "title": "FeVOS: Foresight Expression Video Object Segmentation",
+    "published": "2026-06-24"
+  },
+  "2606.25842": {
+    "title": "Graph it first! Enabling Reasoning on Long-form Egocentric Videos through Scene Graphs",
+    "published": "2026-07-02"
+  },
+  "2606.26535": {
+    "title": "From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP",
+    "published": "2026-06-25"
+  },
+  "2606.26904": {
+    "title": "Confidence-Aware Tool Orchestration for Robust Video Understanding",
+    "published": "2026-06-25"
+  },
+  "2606.29445": {
+    "title": "Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction",
+    "published": "2026-06-28"
+  },
+  "2606.29705": {
+    "title": "GUICrafter: Weakly-Supervised GUI Agent Leveraging Massive Unannotated Screenshots",
+    "published": "2026-06-29"
+  },
+  "2606.29712": {
+    "title": "Why Struggle with Continuous Latents? Interpretable Discrete Latent Reasoning via Rendered Compression",
+    "published": "2026-06-29"
+  },
+  "2606.29812": {
+    "title": "Consistency as Inductive Bias: Learning Cross-View Invariance for Robust Multimodal Reasoning",
+    "published": "2026-06-29"
+  },
+  "2606.30168": {
+    "title": "Latent Noise Mask for Reducing Visual Redundancy in Multimodal Large Language Models",
+    "published": "2026-06-29"
+  },
+  "2606.30697": {
+    "title": "LUMOS: A Semantic Operating-System Layer for Accessibility-Grounded AI Agents",
+    "published": "2026-06-29"
+  },
+  "2606.31167": {
+    "title": "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents",
+    "published": "2026-06-30"
+  },
+  "2606.31410": {
+    "title": "Xiaomi-GUI-0 Technical Report",
+    "published": "2026-06-30"
+  },
+  "2606.31825": {
+    "title": "Breaking Failure Cascades: Step-Aware Reinforcement Learning for Medical Multimodal Reasoning",
+    "published": "2026-06-30"
+  },
+  "2606.31933": {
+    "title": "No Place to Hide: Benchmarking Video Hallucination with Background-Controlled Pairs",
+    "published": "2026-06-30"
+  },
+  "2606.31986": {
+    "title": "CoLT: Teaching Multi-Modal Models to Think with Chain of Latent Thoughts",
+    "published": "2026-06-30"
+  },
+  "2607.00115": {
+    "title": "PixelEyes: Decoupling Perception and Reasoning for Pinpoint Visual Evidence Seeking",
+    "published": "2026-06-30"
+  },
+  "2607.00446": {
+    "title": "VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement",
+    "published": "2026-07-01"
+  },
+  "2607.00461": {
+    "title": "Multimodal Continuous Reasoning via Asymmetric Mutual Variational Learning",
+    "published": "2026-07-01"
+  },
+  "2607.00502": {
+    "title": "A Task-State Representation for Long-Horizon Mobile GUI Agents",
+    "published": "2026-07-01"
+  },
+  "2607.01191": {
+    "title": "Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning",
+    "published": "2026-07-01"
+  },
+  "2607.02269": {
+    "title": "AnyGroundBench: A Specialized-Domain Benchmark for Video Grounding in Vision-Language Models",
+    "published": "2026-07-02"
+  },
+  "2607.02607": {
+    "title": "Latent Visual Cache for Video Reasoning",
+    "published": "2026-07-01"
+  },
+  "2607.02907": {
+    "title": "ProLaViT: Learning Progressive Latent Visual Thoughts in Structured Latent Space",
+    "published": "2026-07-03"
+  },
+  "2607.02922": {
+    "title": "STAC: Selective Spatiotemporal Aggregation and Compression for Video Reasoning Segmentation",
+    "published": "2026-07-03"
+  },
+  "2607.04364": {
+    "title": "RL Forgets! Towards Continual Policy Optimization",
+    "published": "2026-07-13"
+  },
+  "2607.04425": {
+    "title": "UI-MOPD: Multi-Platform On-Policy Distillation for Continual GUI Agent Learning",
+    "published": "2026-07-05"
+  },
+  "2607.06403": {
+    "title": "From Foundation to Application: Improving VLA Models in Practice",
+    "published": "2026-07-07"
+  },
+  "2607.07033": {
+    "title": "AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning",
+    "published": "2026-07-08"
+  },
+  "2607.07608": {
+    "title": "Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation",
+    "published": "2026-07-08"
+  },
+  "2607.08182": {
+    "title": "LEEVLA: Seeing What Matters in Latent Environment Evolution for Vision-Language-Action",
+    "published": "2026-07-09"
+  },
+  "2607.08434": {
+    "title": "DeltaV: Thinking with Visual State Updates in Unified Large Multimodal Models",
+    "published": "2026-07-09"
+  },
+  "2607.08763": {
+    "title": "OpenCoF: Learning to Reason Through Video Generation",
+    "published": "2026-07-09"
+  },
+  "2607.10966": {
+    "title": "SVR-R1: Bootstrapping Multi-modal Reasoning with Self-verification in Reinforcement Learning",
+    "published": "2026-07-13"
+  },
+  "2607.10990": {
+    "title": "TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding",
+    "published": "2026-07-13"
+  },
+  "2607.11862": {
+    "title": "Evidence-Backed Video Question Answering",
+    "published": "2026-07-13"
+  },
+  "2607.14187": {
+    "title": "RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination",
+    "published": "2026-07-15"
+  },
+  "2607.14548": {
+    "title": "HyMobileAgent: Data-Environment Co-Scaling for Efficient GUI Agents",
+    "published": "2026-07-16"
+  },
+  "2607.15278": {
+    "title": "Hierarchical Denoising For Multi-Step Visual Reasoning",
+    "published": "2026-07-16"
+  },
+  "2607.16193": {
+    "title": "UAV-DualCog: A Dual-Cognition Benchmark for Grounded UAV Agent-World Reasoning with MLLMs",
+    "published": "2026-11-02"
+  },
+  "2607.17599": {
+    "title": "ConsiSpace: Learning Geometric Consistency Matters for Video Spatial Reasoning",
+    "published": "2026-07-20"
+  },
+  "2607.19339": {
+    "title": "OmniReasoner: Thinking with Long Audio-Video via Native Tool Use",
+    "published": "2026-07-21"
+  },
+  "2607.20952": {
+    "title": "The Weight of Silence: A Causal Case for Weights Over the Scratchpad in Latent Chess Reasoning",
+    "published": "2026-07-27"
+  },
+  "2607.21179": {
+    "title": "Out of Sight, Still in Mind: Token Compression for Omni-LLMs",
+    "published": "2026-11-17"
+  },
+  "2607.23700": {
+    "title": "Offline-Online Curriculum RL for Multimodal Reasoning",
+    "published": "2026-07-26"
+  },
+  "2607.23944": {
+    "title": "DICA: Dual-Indicator Guided Contrastive Alignment in Multimodal Large Language Models",
+    "published": "2026-07-27"
+  },
+  "2607.24112": {
+    "title": "Scaling GUI Agents with Visual State Transitions",
+    "published": "2026-07-27"
+  },
+  "2607.24424": {
+    "title": "MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning",
+    "published": "2026-07-27"
+  },
+  "2607.25422": {
+    "title": "Salient Knowledge Pathways: Sparse Cross-Modal Routing for Efficient Knowledge-Intensive Multimodal Question Answering",
+    "published": "2026-07-28"
+  },
+  "2607.25537": {
+    "title": "Visual prompt engineering for video models",
+    "published": "2026-07-28"
+  },
+  "2607.25904": {
+    "title": "Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification",
+    "published": "2026-07-29"
+  },
+  "2607.25993": {
+    "title": "Beyond Zooming: Learning Multi-Tool Visual Reasoning for Ultra-High-Resolution Remote Sensing",
+    "published": "2026-07-28"
+  },
+  "2607.26553": {
+    "title": "ThinkOmni: A Reasoning-Driven Omni-Modal LLM Framework for Audio Forgery Detection and Localization",
+    "published": "2026-07-29"
+  },
+  "2607.26769": {
+    "title": "See2Think: Do Multimodal Models Really Use Intermediate Visual States?",
+    "published": "2026-07-29"
+  },
+  "2607.27806": {
+    "title": "LoMeVQA: A Comprehensive Benchmark for Longitudinal Medical VQA",
+    "published": "2026-07-30"
+  },
+  "2607.28154": {
+    "title": "OPLD: On-Policy Latent Distillation for Multimodal Reasoning",
+    "published": "2026-07-30"
+  },
+  "2607.28225": {
+    "title": "FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification",
+    "published": "2026-07-30"
+  },
+  "2607.28227": {
+    "title": "Qwen-UI-Agent Technical Report: Toward Next-Generation Real-World Centric Foundation GUI Agents",
+    "published": "2026-07-30"
+  },
+  "2607.28374": {
+    "title": "LEDGERMIND: Provenance-Constrained Multimodal Agentic Reasoning with a Structured Evidence Ledger",
+    "published": "2026-07-30"
+  },
+  "2607.28595": {
+    "title": "Beacon: Knowing When and How to Perform Agentic Visual Reasoning",
+    "published": "2026-07-30"
+  },
+  "2608.02148": {
+    "title": "Douyin Multimodal Embedding Model Technical Report",
+    "published": "2026-08-03"
+  },
+  "2608.02833": {
+    "title": "CURV: Enhancing Chart Understanding Through Curriculum Visual Grounded Reasoning",
+    "published": "2026-08-03"
+  },
+  "2608.02980": {
+    "title": "Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding",
+    "published": "2026-08-04"
+  },
+  "2608.03270": {
+    "title": "GUI-Lens: Enabling Precise GUI Grounding for Off-the-Shelf VLMs via Coarse-to-Fine Cropping",
+    "published": "2026-10-30"
+  },
+  "2608.03701": {
+    "title": "LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation",
+    "published": "2026-08-04"
+  },
+  "2608.03812": {
+    "title": "OmniPack: Unified Token Compression for Efficient Omni-modal Large Language Models",
+    "published": "2026-08-04"
+  },
+  "2608.03979": {
+    "title": "Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent",
+    "published": "2026-08-04"
+  },
+  "2608.04404": {
+    "title": "Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models",
+    "published": "2026-08-05"
+  },
+  "2608.04530": {
+    "title": "FocusMem: Factorizing Content, Readout, and Trust in Latent GUI Memory",
+    "published": "2026-08-05"
+  },
+  "2608.05131": {
+    "title": "OPD-V: Visual On-Policy Self-Distillation with Modality Balance",
+    "published": "2026-08-06"
+  },
+  "2608.05485": {
+    "title": "VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing",
+    "published": "2026-08-06"
+  },
+  "2608.05543": {
+    "title": "omni-macos: On-Device Omni-Modal Search on Apple Silicon",
+    "published": "2026-08-07"
+  },
+  "2608.05631": {
+    "title": "ChronoVision: Temporal Reasoning via Latent State Reconstruction",
+    "published": "2026-08-06"
+  },
+  "2608.06013": {
+    "title": "OneEmo: A Unified Multimodal Reasoning Model for Emotion Perception, Understanding, and Interaction",
+    "published": "2026-08-06"
+  },
+  "2608.06065": {
+    "title": "The Next Screenshot Knows: Gated Hindsight Distillation for Mobile GUI Agents",
+    "published": "2026-08-06"
+  },
+  "2608.06270": {
+    "title": "The Illusion of Visual Tool-Use: A Causal Audit of Thinking with Images",
+    "published": "2026-08-06"
+  },
+  "2608.06361": {
+    "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
+    "published": "2026-08-06"
+  },
+  "2608.07193": {
+    "title": "An AI4AI Framework for Visual Token Pruning",
+    "published": "2026-08-07"
+  },
+  "2608.07955": {
+    "title": "Self-Evolving Neuro-Symbolic Skills for Tool-Augmented Spatial Reasoning",
+    "published": "2026-08-08"
+  },
+  "2608.07959": {
+    "title": "SCOUT: Self-Checking and Recovery-Aware Tool-Thought Agents for Ultra-Long Egocentric Video Reasoning",
+    "published": "2026-08-08"
+  },
+  "2608.08557": {
+    "title": "OpenVisTool: An Open Recipe for Synthesizing Instructive Visual Tool-Use Trajectories",
+    "published": "2026-08-09"
+  },
+  "2608.08612": {
+    "title": "REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verificationin Long-Video Question Answering",
+    "published": "2026-08-09"
+  },
+  "2608.08630": {
+    "title": "VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling",
+    "published": "2026-08-09"
+  },
+  "2608.09435": {
+    "title": "Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models",
+    "published": "2026-08-10"
+  },
+  "2608.09818": {
+    "title": "MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation",
+    "published": "2026-08-10"
+  },
+  "2608.10317": {
+    "title": "From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning",
+    "published": "2026-09-23"
+  },
+  "2608.10720": {
+    "title": "Ex-Omni-2D: Expressive Omni-Modal Dialogue Models with Native Visual Presence",
+    "published": "2026-08-11"
+  },
+  "2608.10989": {
+    "title": "Putting Registers to Work: Task Registers for Token Pruning in Vision Transformers",
+    "published": "2026-08-11"
+  },
+  "2608.11329": {
+    "title": "Qwen-MusicAVQA-7B: A Multimodal Model for Music Audio-Visual QA",
+    "published": "2026-08-11"
+  },
+  "2608.11588": {
+    "title": "CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications",
+    "published": "2026-08-12"
+  },
+  "2608.11655": {
+    "title": "Motion-as-Prompt: Enhancing Motion Reasoning in Multimodal Large Language Models via Motion-Guided Cross-Frame Visual Prompting",
+    "published": "2026-08-12"
+  },
+  "2608.13031": {
+    "title": "UniTraffic-Agent: Unified Traffic Video Reasoning for AI City Challenge 2026 Track 3 with Two Out-of-Domain Evaluations",
+    "published": "2026-08-13"
+  },
+  "2608.13226": {
+    "title": "CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport",
+    "published": "2026-08-13"
+  },
+  "2608.13558": {
+    "title": "OmniScientist: An Omni-Modal Omni-Discipline AI Scientist",
+    "published": "2026-08-13"
+  },
+  "2608.14718": {
+    "title": "VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding",
+    "published": "2026-08-12"
+  },
+  "2608.15517": {
+    "title": "GLaQ: Grounding Latent Queries in Visual Evidence for Multimodal Reasoning",
+    "published": "2026-08-18"
+  },
+  "2608.15869": {
+    "title": "Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning",
+    "published": "2026-08-16"
+  },
+  "2608.15930": {
+    "title": "UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations",
+    "published": "2026-08-16"
+  },
+  "2608.18671": {
+    "title": "Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI",
+    "published": "2026-08-19"
+  },
+  "2608.19297": {
+    "title": "Holtercare-Bench: A Multimodal Benchmark for Evaluating Long-Term Dynamic ECG Analysis",
+    "published": "2026-08-19"
+  },
+  "2608.19669": {
+    "title": "Scaffolding Minds: Optimizing Latent Visual Target Representations for Multimodal Reasoning",
+    "published": "2026-09-29"
+  },
+  "2608.21030": {
+    "title": "COMET: Contrastive Motion-Enhanced Temporal Reasoning for Video Multimodal Large Language Models",
+    "published": "2026-08-21"
+  },
+  "2608.21360": {
+    "title": "OmniAssistBench: Assistant-style Interaction Benchmark for Omni-LLMs",
+    "published": "2026-08-21"
+  },
+  "2608.22429": {
+    "title": "Think with Structured Grounding: Perceptual Reinforcement Learning for Chart and Visual-Tabular Understanding",
+    "published": "2026-08-23"
+  },
+  "2608.23329": {
+    "title": "Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents",
+    "published": "2026-08-25"
+  },
+  "2608.24015": {
+    "title": "Reflection with Action-Induced Visual Differences for Desktop GUI Agents",
+    "published": "2026-08-25"
+  },
+  "2608.25417": {
+    "title": "Paint What You See: Benchmarking Dexterous Visual Tool Use in Multimodal Agents",
+    "published": "2026-08-26"
+  },
+  "2608.26105": {
+    "title": "VBVR-Pro: A Scalable and Verifiable Suite for Native Visual Reasoning",
+    "published": "2026-08-26"
+  },
+  "2608.26535": {
+    "title": "Multi2AV-Safety: Benchmarking Safety in Multimodal-to-Audio-Video Generation",
+    "published": "2026-08-27"
+  },
+  "2608.26684": {
+    "title": "Reason in the Words You Speak: Idiolectal Paraphrasing Off-Policy Traces for Reasoning Distillation in VideoLLMs",
+    "published": "2026-08-27"
+  },
+  "2608.27044": {
+    "title": "Omni-Interactive Universal Embedder",
+    "published": "2026-10-19"
+  },
+  "2608.28784": {
+    "title": "ClearText-Video: A Large-Scale Text-Centric Video Dataset Bridging Video Restoration and Scene-Text Enhancement",
+    "published": "2026-08-28"
+  },
+  "2608.28814": {
+    "title": "FigMirror: Ground It, Code It, Plot It",
+    "published": "2026-08-28"
+  },
+  "2608.28958": {
+    "title": "CoVA-SFT: A Large-Scale Dataset for Chain of Visual Abstractions",
+    "published": "2026-08-29"
+  },
+  "2608.29137": {
+    "title": "Chat-Edit-3D++: Interactive 3D and 4D Scene Editing via Large Language Models",
+    "published": "2026-08-29"
+  },
+  "2608.30156": {
+    "title": "Reactivating Test-Time Scaling for Plane Geometry Problem Solving",
+    "published": "2026-08-31"
+  },
+  "2608.30457": {
+    "title": "Learning Where Outcomes Change:Credit-Addressable Reasoning for Multimodal Geometry",
+    "published": "2026-08-31"
+  },
+  "2609.00028": {
+    "title": "UI-Venus-2 Technical Report",
+    "published": "2026-08-27"
+  },
+  "2609.00505": {
+    "title": "ViTAL-X: Video-Text Alignment with Cross-Modal Temporal Edits",
+    "published": "2026-09-01"
+  },
+  "2609.01515": {
+    "title": "TempCloze: Can Video-LLMs Identify the Missing Middle?",
+    "published": "2026-09-01"
+  },
+  "2609.03206": {
+    "title": "Learning to Zoom Efficiently with a Contrastive Curriculum",
+    "published": "2026-09-02"
+  },
+  "2609.04250": {
+    "title": "Motion-Omni: End-to-End Joint Speech and Full-Body Motion for Spoken Dialogue",
+    "published": "2026-08-28"
+  },
+  "2609.04869": {
+    "title": "From Interaction Traces to Persistent Skills: Online Evolution for Computer-Use Agents",
+    "published": "2026-09-04"
+  },
+  "2609.05374": {
+    "title": "CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents",
+    "published": "2026-09-04"
+  },
+  "2609.06011": {
+    "title": "Tri-PvP: Exposing Modality Bias in Omni-Modal Large Language Models through Perceptual-Propositional Evidence Conflicts",
+    "published": "2026-09-05"
+  },
+  "2609.06251": {
+    "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+    "published": "2026-09-05"
+  },
+  "2609.06530": {
+    "title": "Selective Knowledge Control for Continual GUI Agent Learning over Application Streams",
+    "published": "2026-09-06"
+  },
+  "2609.06746": {
+    "title": "Reason Through the Latent! Making Latent Visual Reasoning Necessary",
+    "published": "2026-09-06"
+  },
+  "2609.08345": {
+    "title": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+    "published": "2026-09-08"
+  },
+  "2609.08798": {
+    "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+    "published": "2026-09-08"
+  },
+  "2609.09300": {
+    "title": "Video-MOPD: Multi-Teacher On-Policy Distillation for Video Understanding",
+    "published": "2026-09-08"
+  },
+  "2609.09895": {
+    "title": "Can We Trust Video Hallucination Detectors? VidHalLoc for Evaluating the Evaluators",
+    "published": "2026-09-09"
+  },
+  "2609.09985": {
+    "title": "VLX-VR: An Agentic-Aware Video Reasoning Model",
+    "published": "2026-09-09"
+  },
+  "2609.10297": {
+    "title": "TRACE: Trajectory-robust Admission with Evidence Ordering for Efficient GUI Agents",
+    "published": "2026-09-09"
+  },
+  "2609.11582": {
+    "title": "OmniKVQuant: KV Cache Quantization for Omni-LLMs",
+    "published": "2026-09-10"
+  },
+  "2609.12606": {
+    "title": "Beyond Generation and Accuracy: Diagnosing and Enhancing Visual Chain-of-Thought for Geometry Problem Solving",
+    "published": "2026-09-14"
+  },
+  "2609.13287": {
+    "title": "LLaDA-UI: Bringing Block-wise Diffusion to Vision-Language GUI Agents",
+    "published": "2026-09-09"
+  },
+  "2609.15128": {
+    "title": "Omni-Streaming Thinking",
+    "published": "2026-09-14"
+  },
+  "2609.15134": {
+    "title": "HazardAuditor: From Executable Threats to Safer Computer-Use Agents",
+    "published": "2026-09-14"
+  },
+  "2609.16057": {
+    "title": "OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning",
+    "published": "2026-09-13"
+  },
+  "2609.16251": {
+    "title": "CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design",
+    "published": "2026-09-14"
+  },
+  "2609.16614": {
+    "title": "RoleBreak: Benchmarking Long-Horizon Role-Playing Robustness in Spoken Dialogue",
+    "published": "2026-09-15"
+  },
+  "2609.18323": {
+    "title": "Can MiniMax-H3 Reason About the Physical World? An Evaluation of Omni-Modal Generative Model",
+    "published": "2026-09-16"
+  },
+  "2609.19991": {
+    "title": "AVTrace: Diagnosing Audio-Visual Temporal Reasoning in Omni Models",
+    "published": "2026-09-17"
+  },
+  "2609.21675": {
+    "title": "DRT: Dense Reasoning Trace for Efficient and Grounded Multimodal Reasoning",
+    "published": "2026-09-18"
+  },
+  "2609.22000": {
+    "title": "RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents",
+    "published": "2026-09-18"
+  },
+  "2609.22083": {
+    "title": "MintAct: A Unified Visual Agent for Digital Environments",
+    "published": "2026-09-18"
+  },
+  "2609.22688": {
+    "title": "A Design-Intent-Preserving Agent Harness for Parametric CAD Modeling",
+    "published": "2026-10-31"
+  },
+  "2609.23407": {
+    "title": "OmniEcho: Spatial Audio Understanding for Embodied Agents",
+    "published": "2026-09-20"
+  },
+  "2609.24894": {
+    "title": "SLICEChat: Progressive In-Encoder Token Pruning for Whole-Slide Pathology Language Models",
+    "published": "2026-09-21"
+  },
+  "2609.25165": {
+    "title": "Ovis-Embedding: Pushing the Frontiers of Universal Omni-Modal Embeddings",
+    "published": "2026-09-21"
+  },
+  "2609.25611": {
+    "title": "Qwen3.8-Omni: Towards Native Omni-Modal Agents",
+    "published": "2026-09-22"
+  },
+  "2609.25738": {
+    "title": "OmniFysics-Nano-V2 Technical Report: Understanding the Physical World Across Modalities",
+    "published": "2026-09-22"
+  },
+  "2609.25773": {
+    "title": "Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models",
+    "published": "2026-09-22"
+  },
+  "2609.25845": {
+    "title": "Visual Jev: Accurate and Efficient Decisions from Shared Visual Context",
+    "published": "2026-09-22"
+  },
+  "2609.27461": {
+    "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+    "published": "2026-12-08"
+  },
+  "2609.28554": {
+    "title": "Pistis Technical Report",
+    "published": "2026-09-23"
+  },
+  "2609.30604": {
+    "title": "The Hard Part Comes After Search: Benchmarking Web Agents on Synthesizing, Organizing, and Displaying Knowledge",
+    "published": "2026-09-24"
+  },
+  "2609.30783": {
+    "title": "Skip the Talk, Re-Focus on Vision: Latent Reasoning for Reasoning Segmentation in Multimodal Large Language Models",
+    "published": "2026-09-25"
+  },
+  "2609.30952": {
+    "title": "MVVBench: Benchmarking 4D Reasoning in Vision-Language Models",
+    "published": "2026-09-25"
+  },
+  "2609.31651": {
+    "title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+    "published": "2026-09-14"
+  },
+  "2609.31714": {
+    "title": "OmniFysics-Captioner Technical Report: Grounding Omni-Modal Understanding in the Physical World for Better Captioning",
+    "published": "2026-09-21"
+  },
+  "2609.31957": {
+    "title": "CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents on Interactive CAPTCHAs",
+    "published": "2026-09-25"
+  },
+  "2609.32353": {
+    "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
+    "published": "2026-09-26"
+  },
+  "2609.32466": {
+    "title": "ASSEMBLE: Atomic Skills for Evidence-Grounded Video Reasoning",
+    "published": "2026-09-26"
+  },
+  "2609.32600": {
+    "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
+    "published": "2026-09-26"
+  },
+  "2609.32690": {
+    "title": "MM-OPD: Towards One More Bottleneck Between Perception and Reasoning",
+    "published": "2026-09-26"
+  },
+  "2609.33304": {
+    "title": "Relevance Does Not Imply Applicability: Experience Activation for Personal GUI Agents",
+    "published": "2026-09-27"
+  },
+  "2609.33338": {
+    "title": "OPERA: A Unified Omnimodal Progressive Spatio-Temporal Reasoning Agent for Referring Video Segmentation",
+    "published": "2026-09-27"
+  },
+  "2609.33874": {
+    "title": "JET: Justification Evaluation in Transformer",
+    "published": "2026-09-29"
+  },
+  "2609.34044": {
+    "title": "SCOPD: Sparse-Context On-Policy Self-Distillation for Efficient Vision-Language Models",
+    "published": "2026-09-28"
+  },
+  "2609.34079": {
+    "title": "GenoMorph: Pathway-Grounded Genomic Disease Reasoning via Adaptive Latent Computation",
+    "published": "2026-09-28"
+  },
+  "2609.34408": {
+    "title": "Distilling Visual Reasoning into Text Space",
+    "published": "2026-09-28"
+  },
+  "2609.34563": {
+    "title": "Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence",
+    "published": "2026-09-28"
+  },
+  "2609.34769": {
+    "title": "LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles",
+    "published": "2026-09-28"
+  },
+  "2609.34867": {
+    "title": "P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration",
+    "published": "2026-09-28"
+  },
+  "2609.34972": {
+    "title": "Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models",
+    "published": "2026-09-28"
+  },
+  "2609.35002": {
+    "title": "Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models",
+    "published": "2026-09-28"
+  },
+  "2609.35232": {
+    "title": "Beyond Selection: Token Parameterization for Extreme Visual Token Compression",
+    "published": "2026-09-28"
+  },
+  "2609.35394": {
+    "title": "Rethinking Visual Token Compression for Video Large Language Models: A Simple Yet Strong Baseline",
+    "published": "2026-11-25"
+  },
+  "2609.35497": {
+    "title": "Sprout: Building Dynamic Memory While Reasoning for Agentic Video Understanding",
+    "published": "2026-09-28"
+  },
+  "2609.35507": {
+    "title": "ReVA: A Scene-Centric Dataset Beyond Repetition for Remote Sensing Video Question Answering",
+    "published": "2026-09-28"
+  },
+  "2609.36939": {
+    "title": "SCA: Spatial Credit Assignment for Reinforcement Learning of GUI Agents",
+    "published": "2026-09-29"
+  },
+  "2609.37052": {
+    "title": "OmniRoute: Mapping Temporal Semantic Evidence to Audio-Visual Token Budgets for Efficient Omnimodal Large Language Models",
+    "published": "2026-09-29"
+  },
+  "2609.37053": {
+    "title": "MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows",
+    "published": "2026-09-29"
+  },
+  "2609.37170": {
+    "title": "Interpolated Policy Distillation: A Controllable Continuum Between Off-Policy and On-Policy Distillation",
+    "published": "2026-09-29"
+  },
+  "2609.37317": {
+    "title": "What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation",
+    "published": "2026-09-29"
+  },
+  "2609.38008": {
+    "title": "HybridCUA: Learning to Orchestrate GUI and CLI for Computer-Use Agents",
+    "published": "2026-09-29"
+  },
+  "2609.38984": {
+    "title": "Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination",
+    "published": "2026-09-30"
+  },
+  "2609.39150": {
+    "title": "OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning",
+    "published": "2026-09-30"
+  },
+  "2609.39363": {
+    "title": "Rethinking Multi-Image Re-Representation in Multi-Image Understanding",
+    "published": "2026-09-30"
+  },
+  "2609.39490": {
+    "title": "OmniReasoning: Pushing the Limits of Audio-Visual Joint Reasoning",
+    "published": "2026-09-30"
+  },
+  "2609.39563": {
+    "title": "RESUME: Recurrent State Updates from Motion and Residual Signals for Efficient Video Language Modeling",
+    "published": "2026-09-30"
+  },
+  "2609.39903": {
+    "title": "OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software",
+    "published": "2026-09-30"
+  },
+  "2609.39915": {
+    "title": "NavHarness: Adaptive Goals for Agentic Vision-Language Navigation",
+    "published": "2026-09-30"
+  },
+  "2609.39924": {
+    "title": "CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding",
+    "published": "2026-09-30"
+  },
+  "2609.39938": {
+    "title": "LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception",
+    "published": "2026-09-30"
+  },
+  "2609.39953": {
+    "title": "Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation",
+    "published": "2026-09-30"
+  },
+  "2609.40253": {
+    "title": "ComputerSD: Online Self-Distillation from Real-Time Feedback for Computer-Use Agents",
+    "published": "2026-10-01"
+  },
+  "2609.40305": {
+    "title": "Looped Diffusion Transformer",
+    "published": "2026-09-30"
+  },
+  "2610.00381": {
+    "title": "OmniMed-Jev: Calibrating LVLM Confidence for Trustworthy Medical Multimodal Decisions via System One",
+    "published": "2026-09-30"
+  },
+  "2610.00948": {
+    "title": "GUI-HARVEST: Self-Improving GUI Agents through Evidence-Driven Harness Evolution",
+    "published": "2026-10-01"
+  },
+  "2610.01215": {
+    "title": "AutoGUIWorld: Image Generators as Visual World Models for GUI Agent",
+    "published": "2026-10-01"
+  },
+  "2610.01352": {
+    "title": "MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning",
+    "published": "2026-10-22"
+  },
+  "2610.01595": {
+    "title": "Before It Fades: Reinforcing Temporal Representations at Inference Time in VideoLLMs",
+    "published": "2026-10-01"
+  },
+  "2610.01742": {
+    "title": "World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories",
+    "published": "2026-10-01"
+  },
+  "2610.02076": {
+    "title": "LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them",
+    "published": "2026-10-04"
+  },
+  "2610.02148": {
+    "title": "Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation",
+    "published": "2026-10-01"
+  },
+  "2610.02320": {
+    "title": "DeskForge: Dense Supervision from Desktop Environments for Computer-Use Agents",
+    "published": "2026-10-01"
+  },
+  "2610.02999": {
+    "title": "OmniConfess: Eliciting Token Confessions to Mitigate Omni-Modal Hallucination",
+    "published": "2026-10-05"
+  },
+  "2610.03141": {
+    "title": "Behavior Pack Optimization for Video MLLM Post-Training",
+    "published": "2026-10-02"
+  },
+  "2610.03400": {
+    "title": "Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning",
+    "published": "2026-10-08"
+  },
+  "2610.04116": {
+    "title": "CUAWright: A Minimal Unified Interface for Digital Agents",
+    "published": "2026-10-02"
+  },
+  "2610.04864": {
+    "title": "Enhancing Long-Video VLM Embeddings with Query-Aware Streaming Latent Reasoning",
+    "published": "2026-10-04"
+  },
+  "2610.04911": {
+    "title": "VideoResearchAgent: Grounded Task Synthesis and Sim-to-Real RL for Open-Web Video Research",
+    "published": "2026-10-04"
+  },
+  "2610.04918": {
+    "title": "Residual Visual Credit Optimization: Conserved Evidence Routing for Multimodal Reinforcement Learning",
+    "published": "2026-10-04"
+  },
+  "2610.05185": {
+    "title": "Recurrent Latent Visual Search for GUI Grounding",
+    "published": "2026-10-04"
+  },
+  "2610.05437": {
+    "title": "TeleTune: Evolving Agent Skills From Offline Telemetry",
+    "published": "2026-10-06"
+  },
+  "2610.07127": {
+    "title": "PlaySuite: A Large-Scale Benchmark for Interactive Visual Intelligence",
+    "published": "2026-10-05"
+  },
+  "2610.08133": {
+    "title": "VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models",
+    "published": "2026-10-06"
+  },
+  "2610.08341": {
+    "title": "DIPrune: Task-Aware Token Pruning with Dual Importance for Efficient Multimodal Language Models",
+    "published": "2026-10-06"
+  },
+  "2610.08917": {
+    "title": "CARE: Certifying Acceleration for Vision-Language-Action Inference",
+    "published": "2026-10-06"
+  },
+  "2610.08966": {
+    "title": "Humanity's Sixth Sense: Benchmarking Intuitive Visual Reasoning in Multimodal Models",
+    "published": "2026-10-08"
+  },
+  "2610.09307": {
+    "title": "vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation",
+    "published": "2026-10-07"
+  },
+  "2610.09440": {
+    "title": "Mixture of Layers: Dynamic Layer Routing for Visual Reasoning",
+    "published": "2026-10-10"
+  },
+  "2610.09683": {
+    "title": "System Switch: When Should a Fast Decision Model Stop and Think?",
+    "published": "2026-10-07"
+  },
+  "2610.09876": {
+    "title": "Think Before You Paint: Recursive Latent Reasoning for Diffusion Models",
+    "published": "2026-10-07"
+  },
+  "2610.10893": {
+    "title": "Less from More: Reinforcing Sparse Video Reasoning from Dense References",
+    "published": "2026-10-07"
+  },
+  "2610.11050": {
+    "title": "AgentHorizon: Evaluating Agentic Judges for Long-Horizon Computer-Use Tasks",
+    "published": "2026-10-08"
+  },
+  "2610.11316": {
+    "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
+    "published": "2026-10-08"
+  },
+  "2610.11379": {
+    "title": "FastJEV: Understanding Redundancy for Compact JEV Inference",
+    "published": "2026-10-08"
+  },
+  "2610.11942": {
+    "title": "Right Screen, Wrong Transition: World Models as Verifiers for GUI Agents",
+    "published": "2026-10-08"
+  },
+  "2610.11948": {
+    "title": "When History Helps and Hurts: Selective History Use across Multimodal Turns",
+    "published": "2026-10-09"
+  },
+  "2610.11959": {
+    "title": "MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement",
+    "published": "2026-10-08"
+  },
+  "2610.11993": {
+    "title": "DataVista: Diagnosing Multimodal LLMs on Data Video Understanding",
+    "published": "2026-10-08"
+  },
+  "2610.12417": {
+    "title": "WOVEN: Weaving Visual World Modeling into Multimodal LLMs",
+    "published": "2026-10-08"
+  },
+  "2610.12458": {
+    "title": "OmniCapBench: A Deep-Structured Evaluation Framework for Fine-Grained Audio-Visual Captioning",
+    "published": "2026-10-08"
+  },
+  "2610.12611": {
+    "title": "SoftwareGym: Scaling Computer-Use Agent Training with Diverse Synthesized Software Environments",
+    "published": "2026-10-08"
+  },
+  "2610.12984": {
+    "title": "Work2Skill: Capturing Human GUI Experience for Reusable Agent Skill Induction",
+    "published": "2026-10-09"
+  },
+  "2610.13098": {
+    "title": "VETR: Execution-Grounded Self-Improving Agent for Symbolic Graphics Reasoning",
+    "published": "2026-10-12"
+  },
+  "2610.13205": {
+    "title": "Rethinking Relative Policy Differences Transfer of On-Policy Distillation",
+    "published": "2026-10-09"
+  },
+  "2610.14228": {
+    "title": "Latent World Action Model for GUI Agents",
+    "published": "2026-10-09"
+  },
+  "2610.15565": {
+    "title": "Genesis: Visual Augmentation Primitives for Multimodal Chain-of-Thought Reasoning",
+    "published": "2026-10-11"
+  },
+  "2610.15620": {
+    "title": "From Stages to States: Unified Iterative Reasoning for MLLMs",
+    "published": "2026-10-11"
+  },
+  "2610.16118": {
+    "title": "Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding",
+    "published": "2026-10-12"
+  },
+  "2610.16135": {
+    "title": "Omni-Modal LLMs Know More Than They Say",
+    "published": "2026-10-12"
+  },
+  "2610.16172": {
+    "title": "EventLens: Event-Structure Reinforcement Learning for Video Understanding",
+    "published": "2026-10-12"
+  },
+  "2610.16234": {
+    "title": "Seg2Click: Learning Pixel-Level Action Masks for GUI Visual Grounding",
+    "published": "2026-10-12"
+  },
+  "2610.16338": {
+    "title": "SyncReward: Human-Aligned Synchronization Reward for Audio-Visual Generation",
+    "published": "2026-10-12"
+  },
+  "2610.16967": {
+    "title": "Proactive Physical AI through Continuous Observation and Timely Intervention",
+    "published": "2026-10-12"
+  },
+  "2610.17043": {
+    "title": "Neos: Learning to Interleave Search and Visual Reasoning",
+    "published": "2026-10-12"
+  },
+  "2610.17656": {
+    "title": "Open-o3-Video-v2: Seek, Ground, and Reason with Verifiable Spatio-Temporal Evidence",
+    "published": "2026-10-13"
+  },
+  "2610.17666": {
+    "title": "DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter",
+    "published": "2026-10-13"
+  },
+  "2610.17710": {
+    "title": "Adaptive-Group Process Rewards for GUI Agents",
+    "published": "2026-11-30"
+  },
+  "2610.17928": {
+    "title": "Learning How to Remember: Memory Modality Selection for GUI Agents",
+    "published": "2026-10-13"
+  },
+  "2610.18162": {
+    "title": "LoOPSD: On-Policy Self-Distillation with Looped Teachers",
+    "published": "2026-10-13"
+  },
+  "2610.18356": {
+    "title": "Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes",
+    "published": "2026-10-13"
+  },
+  "2610.18615": {
+    "title": "VideoJev: System One Model for Video Understanding and Interaction",
+    "published": "2026-10-13"
+  },
+  "2610.18829": {
+    "title": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
+    "published": "2026-10-13"
+  },
+  "2610.19100": {
+    "title": "GroundGUI: GUI Grounding by High-Quality Data and Distillation-to-Reinforcement Learning",
+    "published": "2026-10-13"
+  },
+  "2610.19118": {
+    "title": "DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision",
+    "published": "2026-10-13"
+  },
+  "2610.19128": {
+    "title": "CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline",
+    "published": "2026-10-13"
+  },
+  "2610.19628": {
+    "title": "Self-Conditioning Enables Deep Sequential Reasoning in Flow Matching",
+    "published": "2026-10-14"
+  },
+  "2610.19687": {
+    "title": "Function-Space Temporal Self-Distillation for Policy Optimization",
+    "published": "2026-10-14"
+  },
+  "2610.20584": {
+    "title": "Player-1: Learning to Play from Synthetic Experience",
+    "published": "2026-10-14"
+  },
+  "2610.20731": {
+    "title": "WorldCast: Exploring Intelligent Visual Generation in World State Prediction",
+    "published": "2026-10-14"
+  },
+  "2610.20939": {
+    "title": "MAI-Gym: An Open All-in-One Platform for GUI Agent Evaluation and RL Training across Mobile and Computer Environments",
+    "published": "2026-10-14"
+  },
+  "2610.22131": {
+    "title": "Intern-Decision: Efficient Multimodal Decision Making with Autoregressive Masked Language Modeling",
+    "published": "2026-10-15"
+  },
+  "2610.22200": {
+    "title": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
+    "published": "2026-10-15"
+  },
+  "2610.22234": {
+    "title": "OS-Helix: Unifying GUI Interaction and Code Execution in Native Computer-Using Agents",
+    "published": "2026-10-15"
+  },
+  "2610.22276": {
+    "title": "MJev-Spatial: System One Spatial Intelligence via Native Attention Matching",
+    "published": "2026-10-15"
+  },
+  "2610.22340": {
+    "title": "Dexterity from Supervised Play",
+    "published": "2026-10-15"
+  },
+  "2610.22686": {
+    "title": "Multimodal Filesystem Memory For Long-Horizon Embodied Agents",
+    "published": "2026-10-15"
+  },
+  "2610.22751": {
+    "title": "MedSTP: Preserving Subspace and Transition Evidence for Medical VQA Token Pruning",
+    "published": "2026-10-15"
+  },
+  "2610.22964": {
+    "title": "ANCHOR: Audio-Visually Grounded Chain-of-Thought Reasoning Benchmark",
+    "published": "2026-10-16"
+  },
+  "2610.23012": {
+    "title": "Adaptation of Computer Use Agents to New Software with User Manuals",
+    "published": "2026-10-16"
+  },
+  "2610.23892": {
+    "title": "EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval",
+    "published": "2026-09-28"
+  },
+  "2610.23986": {
+    "title": "BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References",
+    "published": "2026-10-14"
+  },
+  "2610.25090": {
+    "title": "Think Visually Across Space and Time: Grounded Reasoning for Video Segmentation",
+    "published": "2026-10-18"
+  },
+  "2610.25784": {
+    "title": "UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models",
+    "published": "2026-10-19"
+  },
+  "2610.26203": {
+    "title": "Focused Omni-Modal GUI Agents",
+    "published": "2026-10-19"
+  },
+  "2610.26469": {
+    "title": "VeriCUA: Learning Proactive Verification for Reliable GUI Agent Rewards",
+    "published": "2026-10-19"
+  },
+  "2610.26660": {
+    "title": "Tandem: Serving Hybrid Linear-Attention GUI Agents on Mobile NPUs",
+    "published": "2026-10-19"
+  },
+  "2610.26828": {
+    "title": "Agent World Model in the Wild: Computer-Use Agent Environment Synthesis",
+    "published": "2026-10-19"
+  },
+  "2610.26854": {
+    "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
+    "published": "2026-10-21"
+  },
+  "2610.26860": {
+    "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
+    "published": "2026-10-19"
+  },
+  "2610.27103": {
+    "title": "Omni-Woodpecker: Hallucination Correction via Evidence-Prior Rebalancing for Omni LLMs",
+    "published": "2026-10-19"
+  },
+  "2610.27190": {
+    "title": "On the Fragility of Tasks under Composition: Implicit Budgeting in Language Models",
+    "published": "2026-10-19"
+  },
+  "2610.27645": {
+    "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
+    "published": "2026-11-30"
+  },
+  "2610.27954": {
+    "title": "Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay",
+    "published": "2026-10-20"
+  },
+  "2610.28388": {
+    "title": "Self-Credit: Credit Assignment for Long-Horizon Agentic RL via Intra-group Rescaling",
+    "published": "2026-10-20"
+  },
+  "2610.28435": {
+    "title": "Multimodal Reranking Is a System One Decision",
+    "published": "2026-10-20"
+  },
+  "2610.28444": {
+    "title": "EvaOmni: An Evidence-Grounded Benchmark for Audio-Visual Reasoning",
+    "published": "2026-10-20"
+  },
+  "2610.29249": {
+    "title": "MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents",
+    "published": "2026-10-21"
+  },
+  "2610.29934": {
+    "title": "ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination",
+    "published": "2026-10-21"
+  },
+  "2610.30108": {
+    "title": "Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use",
+    "published": "2026-10-21"
+  },
+  "2610.30231": {
+    "title": "Edit, Don't Imitate: Minimal-Edit On-Policy Distillation for Multimodal Reasoning",
+    "published": "2026-10-21"
+  },
+  "2610.31768": {
+    "title": "Efficient Omni-modal Large Language Model Inference via Per-Query Modality Selection",
+    "published": "2026-10-22"
+  },
+  "2610.32132": {
+    "title": "SyncPro: Synchronous Reasoning and Responding for Proactive Streaming Video Understanding",
+    "published": "2026-10-23"
+  },
+  "2610.32411": {
+    "title": "A Broader Look into MLLM's Retrieval Heads",
+    "published": "2026-10-23"
+  },
+  "2610.33062": {
+    "title": "Oddin: Latent Visual Reasoning in Unified Multimodal Models via Self-Distillation from Image Generation",
+    "published": "2026-10-19"
+  },
+  "2610.33718": {
+    "title": "RoboJev: An Open Vision-Language Judge for Robot Success Detection",
+    "published": "2026-10-24"
+  },
+  "2610.34582": {
+    "title": "HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget",
+    "published": "2026-10-25"
+  },
+  "2610.34959": {
+    "title": "GUIFlow: Temporal Redundancy-Aware Incremental Inference for GUI Agents",
+    "published": "2026-10-26"
+  },
+  "2610.36384": {
+    "title": "SOMA: A Benchmark for Fine-Grained Egocentric Behavior and Body-Motion Understanding",
+    "published": "2026-10-26"
+  },
+  "2610.36545": {
+    "title": "FrameForge: Harnessing Priors of Video Foundation Models for Unified Image Generation",
+    "published": "2026-10-27"
+  },
+  "2610.36671": {
+    "title": "Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs",
+    "published": "2026-10-27"
+  },
+  "2610.36877": {
+    "title": "GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents",
+    "published": "2026-10-27"
+  },
+  "2610.37037": {
+    "title": "Zooming without Zooming v2: From Seeing Details to Connecting Evidence for Generalizable Multimodal Perception",
+    "published": "2026-10-27"
+  },
+  "2610.37471": {
+    "title": "PerceptRL: Making Visual Perception Rewardable in MLLMs from Answers to Interactions",
+    "published": "2026-10-27"
+  },
+  "2610.38095": {
+    "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+    "published": "2026-10-28"
+  },
+  "2610.39237": {
+    "title": "Grounding Multimodal Reasoning with Evidence-Ablated Negatives",
+    "published": "2026-10-29"
+  },
+  "2610.39251": {
+    "title": "Where to Learn and How Far to Roll Out: Efficient Adaptive Training for GUI Agents",
+    "published": "2026-10-29"
+  },
+  "2610.39282": {
+    "title": "What Does \"Now\" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click",
+    "published": "2026-10-29"
+  },
+  "2610.39301": {
+    "title": "Youtu-Parsing-Omni: One Encoder, One Schema, All Modalities",
+    "published": "2026-10-29"
+  },
+  "2610.39419": {
+    "title": "Diagnosing the Reference Gap: What Visual Scaffolds Can and Cannot Fix in Multimodal Reasoning",
+    "published": "2026-10-29"
+  },
+  "2610.40747": {
+    "title": "Mage-VL-Cowork: A Full Training Recipe to Learn Hybrid Computer Use From Evolved Harnesses",
+    "published": "2026-10-29"
+  },
+  "2610.40799": {
+    "title": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
+    "published": "2026-10-29"
+  },
+  "2610.41399": {
+    "title": "scAnyOmics: Foundation-Model Distillation for Any-to-Any Completion of Multi-omics Virtual Cells",
+    "published": "2026-10-30"
+  },
+  "2610.41432": {
+    "title": "Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents",
+    "published": "2026-10-30"
+  },
+  "2611.00050": {
+    "title": "ReactionBench: A Human-Anchored Benchmark for Modeling Reactions to Video",
+    "published": "2026-10-11"
+  },
+  "2611.00769": {
+    "title": "DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas",
+    "published": "2026-10-31"
+  },
+  "2611.02096": {
+    "title": "EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover",
+    "published": "2026-11-01"
+  },
+  "2611.02102": {
+    "title": "NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale",
+    "published": "2026-11-01"
+  },
+  "2611.02654": {
+    "title": "VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement",
+    "published": "2026-11-02"
+  },
+  "2611.03126": {
+    "title": "CUA-Master: Scaling Computer-use Agents through Open-World Recursive Improvements",
+    "published": "2026-11-02"
+  },
+  "2611.03360": {
+    "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
+    "published": "2026-11-02"
+  },
+  "2611.03371": {
+    "title": "EO-Jev: Decision Model for Earth Observation",
+    "published": "2026-11-02"
+  },
+  "2611.03602": {
+    "title": "Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning",
+    "published": "2026-11-02"
+  },
+  "2611.03634": {
+    "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+    "published": "2026-11-02"
+  },
+  "2611.03685": {
+    "title": "LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends",
+    "published": "2026-10-25"
+  },
+  "2611.04073": {
+    "title": "Computer-Use Agents Gain Little Benefit from a World Model When Conditioned on Tutorials",
+    "published": "2026-11-02"
+  },
+  "2611.04943": {
+    "title": "Learning Where to Look: Observation Policy Optimization for Thinking with Images",
+    "published": "2026-11-03"
+  },
+  "2611.05275": {
+    "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
+    "published": "2026-11-03"
+  },
+  "2611.05280": {
+    "title": "YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction",
+    "published": "2026-11-03"
+  },
+  "2611.05377": {
+    "title": "DreamX: Video Diffusion Model is a Universal Latent Action Learner",
+    "published": "2026-11-03"
+  },
+  "2611.06854": {
+    "title": "Visual Token Routing: Learning to keep tokens that matter",
+    "published": "2026-11-04"
+  },
+  "2611.07613": {
+    "title": "Towards Real-Time Full-Waveform LiDAR Transformers via Intensity-Guided Token Reduction and Physics-Aware Augmentation",
+    "published": "2026-11-05"
+  },
+  "2611.08935": {
+    "title": "SkinMind: Equipping Agentic RAG with Human-Inspired Graph Probing for Reliable Dermatology AI",
+    "published": "2026-11-06"
+  },
+  "2611.08977": {
+    "title": "Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model",
+    "published": "2026-11-06"
+  },
+  "2611.09847": {
+    "title": "Computer-Use Agents Are Embodied Generalists",
+    "published": "2026-11-06"
+  },
+  "2611.11949": {
+    "title": "Watching Itself Watch: Self-Auditing Visual Reliance for Video Reasoning",
+    "published": "2026-11-09"
+  },
+  "2611.12304": {
+    "title": "Evolving Infra: Agent-Adaptive LLM Serving at Scale",
+    "published": "2026-11-09"
+  },
+  "2611.12886": {
+    "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning",
+    "published": "2026-11-09"
+  },
+  "2611.13776": {
+    "title": "DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery",
+    "published": "2026-11-10"
+  },
+  "2611.14256": {
+    "title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
+    "published": "2026-11-10"
+  },
+  "2611.15079": {
+    "title": "SAVE: Less is More in Agentic Video Reasoning",
+    "published": "2026-11-11"
+  },
+  "2611.17797": {
+    "title": "Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding",
+    "published": "2026-11-13"
+  },
+  "2611.18562": {
+    "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+    "published": "2026-11-13"
+  },
+  "2611.19578": {
+    "title": "EndoComparer: Comparative Surgical Video Question Answering with Pseudo-Siamese Visual Adaptation and Perceive-then-Compare Reasoning",
+    "published": "2026-11-14"
+  },
+  "2611.20488": {
+    "title": "EVIDENT: Evaluating Evidence Grounding in GUI Agents",
+    "published": "2026-11-16"
+  },
+  "2611.20992": {
+    "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "published": "2026-11-16"
+  },
+  "2611.21605": {
+    "title": "ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization",
+    "published": "2026-11-16"
+  },
+  "2611.22563": {
+    "title": "CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference",
+    "published": "2026-11-17"
+  },
+  "2611.22591": {
+    "title": "PACT: Plan-Action Consistency Training by Preserving Correct Plans and Repairing Actions in GUI Agents",
+    "published": "2026-11-23"
+  },
+  "2611.22722": {
+    "title": "Practice in Text, Act in Pixels: Correcting Where Perception Fails",
+    "published": "2026-11-17"
+  },
+  "2611.23034": {
+    "title": "M3OPD-Reasoner: An Open Recipe for Post-Training Multimodal Reasoning with Multi-Teacher On-Policy Distillation",
+    "published": "2026-11-17"
+  },
+  "2611.23055": {
+    "title": "FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond",
+    "published": "2026-11-17"
+  },
+  "2611.23257": {
+    "title": "StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software",
+    "published": "2026-09-29"
+  },
+  "2611.23860": {
+    "title": "MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents",
+    "published": "2026-11-18"
+  },
+  "2611.23946": {
+    "title": "How Complete Must an Environment Be to Train a Capable GUI Agent?",
+    "published": "2026-11-18"
+  },
+  "2611.24102": {
+    "title": "IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents",
+    "published": "2026-11-18"
+  },
+  "2611.24154": {
+    "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+    "published": "2026-11-18"
+  },
+  "2611.24161": {
+    "title": "AVTR: Adaptive Multimodal Reasoning with Visual Imagination",
+    "published": "2026-11-18"
+  },
+  "2611.24170": {
+    "title": "ViStep-RL: Stepwise Reinforcement Learning for Long-Horizon Visual Agents",
+    "published": "2026-11-18"
+  },
+  "2611.24578": {
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "published": "2026-11-18"
+  },
+  "2611.24706": {
+    "title": "Can Omni-modal LLMs Understand Spoken Intentions?",
+    "published": "2026-11-18"
+  },
+  "2611.24738": {
+    "title": "Jeveration: System One Models Now Generate",
+    "published": "2026-11-18"
+  },
+  "2611.25069": {
+    "title": "VisAlloc: Allocating Visual Supervision for On-Policy Self-Distillation",
+    "published": "2026-11-18"
+  },
+  "2611.26199": {
+    "title": "Learning to Think with Images Faithfully via Adaptive Data Selection",
+    "published": "2026-11-19"
+  },
+  "2611.26409": {
+    "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
+    "published": "2026-11-19"
+  },
+  "2611.28123": {
+    "title": "Seeing the Invisible: How Vision-Language Models Read, Predict and Trace Radio Fields",
+    "published": "2026-11-18"
+  },
+  "2611.28167": {
+    "title": "VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding",
+    "published": "2026-11-20"
+  },
+  "2611.28202": {
+    "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+    "published": "2026-11-20"
+  },
+  "2611.28574": {
+    "title": "EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries",
+    "published": "2026-11-21"
+  },
+  "2611.28618": {
+    "title": "Distilling Visual Agents from Limited Interaction Experience",
+    "published": "2026-11-21"
+  },
+  "2611.28635": {
+    "title": "LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding",
+    "published": "2026-11-21"
+  },
+  "2611.28947": {
+    "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
+    "published": "2026-11-21"
+  },
+  "2611.29150": {
+    "title": "Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images",
+    "published": "2026-11-22"
+  },
+  "2611.29180": {
+    "title": "loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning",
+    "published": "2026-12-04"
+  },
+  "2611.30235": {
+    "title": "PixelOne: From Options to Pixels in a Single Forward for GUI Grounding",
+    "published": "2026-11-23"
+  },
+  "2611.30983": {
+    "title": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+    "published": "2026-11-23"
+  },
+  "2611.31184": {
+    "title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
+    "published": "2026-11-23"
+  },
+  "2611.31198": {
+    "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+    "published": "2026-11-23"
+  },
+  "2611.31201": {
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "published": "2026-11-23"
+  },
+  "2611.31974": {
+    "title": "Coding4Games: Can Modern Coding Agents Play Modern Video Games?",
+    "published": "2026-11-24"
+  },
+  "2611.32094": {
+    "title": "Clinical3D-Bench: Evaluating and Improving Spatial Intelligence of Multimodal LLMs in Hospital Environments",
+    "published": "2026-11-24"
+  },
+  "2611.32183": {
+    "title": "ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks",
+    "published": "2026-11-24"
+  },
+  "2611.32423": {
+    "title": "Factorized Context Attention: From Emulated to Native Grid Probing",
+    "published": "2026-11-24"
+  },
+  "2611.32617": {
+    "title": "VenusOCR2.0: Towards Efficient and Effective Document Parsing",
+    "published": "2026-11-24"
+  },
+  "2611.32649": {
+    "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
+    "published": "2026-11-24"
+  },
+  "2611.33020": {
+    "title": "GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?",
+    "published": "2026-11-24"
+  },
+  "2611.33368": {
+    "title": "Searching Ultra-Long Videos with Decision Models",
+    "published": "2026-11-24"
+  },
+  "2611.33452": {
+    "title": "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling",
+    "published": "2026-11-24"
+  },
+  "2611.34813": {
+    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "published": "2026-11-25"
+  },
+  "2611.35321": {
+    "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+    "published": "2026-11-25"
+  },
+  "2611.35375": {
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "published": "2026-11-26"
+  },
+  "2611.35635": {
+    "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+    "published": "2026-11-26"
+  },
+  "2611.35688": {
+    "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+    "published": "2026-11-26"
+  },
+  "2611.35691": {
+    "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+    "published": "2026-11-26"
+  },
+  "2611.35786": {
+    "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "published": "2026-11-26"
+  },
+  "2611.36226": {
+    "title": "Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models",
+    "published": "2026-11-26"
+  },
+  "2611.36290": {
+    "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+    "published": "2026-11-26"
+  },
+  "2611.36988": {
+    "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+    "published": "2026-11-27"
+  },
+  "2611.37223": {
+    "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+    "published": "2026-11-27"
+  },
+  "2611.37268": {
+    "title": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
+    "published": "2026-11-27"
+  },
+  "2611.37375": {
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "published": "2026-11-27"
+  },
+  "2611.37452": {
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "published": "2026-11-27"
+  },
+  "2611.37814": {
+    "title": "Rectifying Latent Dynamics inside Looped Transformers",
+    "published": "2026-11-27"
+  },
+  "2611.38866": {
+    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+    "published": "2026-11-28"
+  },
+  "2611.39100": {
+    "title": "VideoVera: Verifiable Process Reward for Video Reasoning",
+    "published": "2026-11-28"
+  },
+  "2611.39353": {
+    "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+    "published": "2026-11-29"
+  },
+  "2611.39519": {
+    "title": "Omni-modal Compression can be Surprisingly Simple",
+    "published": "2026-11-29"
+  },
+  "2611.40397": {
+    "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
+    "published": "2026-11-30"
+  },
+  "2611.40463": {
+    "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
+    "published": "2026-11-30"
+  },
+  "2611.40542": {
+    "title": "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video",
+    "published": "2026-11-30"
+  },
+  "2611.40737": {
+    "title": "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?",
+    "published": "2026-11-30"
+  },
+  "2611.40816": {
+    "title": "ZoomLynx: Learning to Zoom In on What Matters",
+    "published": "2026-11-30"
+  },
+  "2611.41298": {
+    "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+    "published": "2026-11-30"
+  },
+  "2611.41659": {
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "published": "2026-11-30"
+  },
+  "2611.41675": {
+    "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+    "published": "2026-11-30"
+  },
+  "2611.41879": {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "published": "2026-11-30"
+  },
+  "2612.01202": {
+    "title": "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics",
+    "published": "2026-12-01"
+  },
+  "2612.02762": {
+    "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+    "published": "2026-12-01"
+  },
+  "2612.03034": {
+    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+    "published": "2026-12-02"
+  },
+  "2612.04357": {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "published": "2026-12-02"
+  },
+  "2612.04657": {
+    "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+    "published": "2026-12-02"
+  },
+  "2612.04778": {
+    "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+    "published": "2026-12-03"
+  },
+  "2612.05163": {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "published": "2026-12-03"
+  },
+  "2612.05855": {
+    "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+    "published": "2026-12-03"
+  },
+  "2612.05874": {
+    "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
+    "published": "2026-12-03"
+  },
+  "2612.06090": {
+    "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+    "published": "2026-12-03"
+  },
+  "2612.06293": {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "published": "2026-12-03"
+  },
+  "2612.06392": {
+    "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+    "published": "2026-12-03"
+  },
+  "2612.06439": {
+    "title": "Flux Learns to Write",
+    "published": "2026-12-03"
+  },
+  "2612.07173": {
+    "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+    "published": "2026-12-04"
+  },
+  "2612.07612": {
+    "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+    "published": "2026-12-04"
+  },
+  "2612.08887": {
+    "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+    "published": "2026-12-05"
+  },
+  "2612.08956": {
+    "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+    "published": "2026-12-05"
+  },
+  "2612.09090": {
+    "title": "Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation",
+    "published": "2026-12-05"
+  },
+  "2612.09104": {
+    "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+    "published": "2026-12-05"
+  },
+  "2612.09231": {
+    "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+    "published": "2026-12-05"
+  },
+  "2612.09747": {
+    "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+    "published": "2026-12-06"
+  },
+  "2612.09789": {
+    "title": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
+    "published": "2026-12-06"
+  },
+  "2612.10052": {
+    "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+    "published": "2026-12-06"
+  },
+  "2612.10261": {
+    "title": "Every Token Counts: Mass-Preserving Visual Token Compression for Video LLMs",
+    "published": "2026-12-07"
+  },
+  "2612.10424": {
+    "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+    "published": "2026-12-07"
+  },
+  "2612.10851": {
+    "title": "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities",
+    "published": "2026-12-07"
+  },
+  "2612.11071": {
+    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+    "published": "2026-12-07"
+  },
+  "2612.11116": {
+    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+    "published": "2026-12-08"
+  },
+  "2612.11154": {
+    "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+    "published": "2026-12-07"
+  },
+  "2612.11416": {
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "published": "2026-12-07"
+  },
+  "2612.11463": {
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "published": "2026-12-07"
+  },
+  "2612.11598": {
+    "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+    "published": "2026-12-07"
+  },
+  "2612.11715": {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "published": "2026-12-07"
+  },
+  "2612.11792": {
+    "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+    "published": "2026-11-22"
+  },
+  "2612.12962": {
+    "title": "CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs",
+    "published": "2026-12-08"
+  },
+  "2612.13699": {
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "published": "2026-12-08"
+  },
+  "2612.14340": {
+    "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
+    "published": "2026-12-09"
+  },
+  "2612.14354": {
+    "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+    "published": "2026-12-09"
+  },
+  "2612.15943": {
+    "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+    "published": "2026-12-10"
+  },
+  "2612.16368": {
+    "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+    "published": "2026-12-10"
+  },
+  "2612.16433": {
+    "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+    "published": "2026-12-10"
+  },
+  "2612.16466": {
+    "title": "OmniSG: Omni-modal Scene Graph Parser",
+    "published": "2026-12-10"
+  },
+  "2612.16507": {
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "published": "2026-12-10"
+  },
+  "2612.17179": {
+    "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+    "published": "2026-12-10"
+  },
+  "2612.18323": {
+    "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+    "published": "2026-12-11"
+  },
+  "2612.19674": {
+    "title": "Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs",
+    "published": "2026-12-12"
+  },
+  "2612.19976": {
+    "title": "Valen-Decision-1.5 Technical Report",
+    "published": "2026-12-12"
+  },
+  "2612.20089": {
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "published": "2026-12-12"
+  }
+}

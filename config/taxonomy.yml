@@ -117,6 +117,9 @@ categories:
       不再用自然语言写思维链，而是让模型在连续隐空间里"想"——用 latent token、
       隐式视觉状态承载中间推理。核心矛盾是：隐空间省掉了 decode 开销，却失去了
       可解释性与监督信号，于是"如何给隐推理加结构/加监督"成了主战场。
+    intro_en: >-
+      Reasoning in continuous latent space with latent tokens and implicit visual states,
+      trading interpretability and supervision for lower decoding cost.
     arxiv_queries:
       - 'all:"latent visual reasoning"'
       - 'all:"latent reasoning" AND (all:vision OR all:visual OR all:multimodal)'
@@ -173,6 +176,9 @@ categories:
       视觉不再只是"看一眼答一句"，而是作为智能体的感知-行动循环：看屏幕、调工具、
       裁剪放大、多轮搜索、验证后再行动。代表场景是 GUI/computer-use agent、
       视觉搜索 agent、以及把图像操作当工具调用的 visual tool use。
+    intro_en: >-
+      Vision as a perception-action loop: screen reading, tool use, cropping, search
+      and verification for GUI, computer-use and visual agents.
     arxiv_queries:
       - 'all:"agentic vision"'
       - 'all:"visual agent" OR all:"vision agent" OR all:"visual agents"'
@@ -229,6 +235,9 @@ categories:
       从"视频问答"升级为"视频里做因果/时序/长程推理"：事件定位、跨帧指代、
       长视频记忆压缩、流式在线推理。难点在 token 预算与时间跨度，
       因此视频侧的 latent 压缩与 agentic 检索高度交叉。
+    intro_en: >-
+      Causal, temporal and long-horizon reasoning in video: event localization,
+      cross-frame reference, memory compression and streaming inference.
     arxiv_queries:
       - 'all:"video reasoning"'
       - 'all:"long video" AND (all:reasoning OR all:understanding)'
@@ -284,6 +293,9 @@ categories:
       上面三条赛道的公共底座：VLM/MLLM 的推理能力怎么训出来（RLVR、可验证奖励、
       测试时扩展、过程监督）、怎么评测（MMMU/BLINK/CharXiv 一类）、
       以及 omni-modal / 任意到任意的统一建模。
+    intro_en: >-
+      Foundations of multimodal reasoning: RLVR, process supervision, test-time
+      scaling, evaluation benchmarks and omni-modal modeling.
     arxiv_queries:
       - 'all:"multimodal reasoning" AND (all:"reinforcement learning" OR all:rl)'
       - 'all:"visual reasoning" AND (all:mllm OR all:"multimodal large language model")'
@@ -337,6 +349,9 @@ categories:
       横切赛道：隐推理之所以被提出，很大动力是省掉长文本 CoT 的 decode 成本。
       这里收录视觉 token 压缩、动态分辨率、thinking budget、早停、
       小模型蒸馏等让"想得起"又"想得便宜"的工作。
+    intro_en: >-
+      Cross-cutting efficiency: visual token compression, dynamic resolution,
+      thinking budgets, early stopping and distillation for cheaper inference.
     arxiv_queries:
       - 'all:"visual token" AND (all:compression OR all:pruning OR all:reduction)'
       - 'all:"thinking budget" OR all:"reasoning budget"'
@@ -389,6 +404,9 @@ categories:
       跳过自回归自由文本解码（T_decode = 0），在单次前向或共享视觉前缀 KV-Cache 上
       直接通过校准决策头输出候选集条件概率、布尔判定、标量打分或空间/时序指针，
       并通过误差预算门控与 System-2 审慎视觉推理无缝路由衔接。
+    intro_en: >-
+      System-1 typed visual decisions with single-pass or shared-prefix decoding,
+      calibrated readouts, error-budget gating and routing to System-2.
     arxiv_queries:
       - 'all:"visual jev" OR all:"vision jev" OR all:"vision-jev" OR all:"visual-jev" OR all:"jev-vision" OR all:"jev-visual" OR all:"fastjev" OR all:"vidm"'
       - 'all:"pixeljev" OR all:"videojev" OR all:"gui-jev" OR all:"jev-mobile" OR all:"scopeact" OR all:"jeveration" OR all:"unijev" OR all:"onejev" OR all:"pixelone"'

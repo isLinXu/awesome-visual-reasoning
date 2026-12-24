@@ -84,6 +84,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-23 | **Reading More from the Kept Tokens: Receiver-Side Adaptation for Visual Token Compression** | Nihao Niu, Muyun Wu et al. | Visual token compression speeds up multimodal LLMs by keeping a small fraction of the visual to… | [📄 2612.38367](https://arxiv.org/abs/2612.38367) `cs.CV` |
 | 2026-12-22 | **InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification** | Wei Yao, Jing Xia et al. | Vision-language-action (VLA) models have been widely adopted for robotic manipulation… | [📄 2612.37219](https://arxiv.org/abs/2612.37219) `cs.CV` |
 | 2026-12-21 | **What Matters in Query-Agnostic Visual Token Compression** | George Pavlidis, Vasileios Arampatzakis et al. | Repeated questions about the same image call for visual evidence that can be compressed once an… | [📄 2612.35508](https://arxiv.org/abs/2612.35508) `cs.CV` |
 | 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs** | Shuai Wang, Shitong Shao et al. | Vision-language models (VLMs) have achieved remarkable progress… | [📄 2612.34850](https://arxiv.org/abs/2612.34850) `cs.LG` |

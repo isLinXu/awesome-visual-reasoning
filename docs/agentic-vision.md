@@ -79,6 +79,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-23 | **Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision** | Jiahao Wu, Zhengcheng Wang et al. | Vision-language game agents are typically trained to predict the next action from gameplay demo… | [📄 2612.38157](https://arxiv.org/abs/2612.38157) `cs.LG` |
 | 2026-12-22 | **Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs** | TRI Raiden Team, Anthony Liang et al. | Progress in robot learning relies on collecting demonstrations and evaluating policies… | [📄 2612.36361](https://arxiv.org/abs/2612.36361) `cs.RO` |
 | 2026-12-21 | **MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction** | Chang Nie, Xiaoyu Liu et al. | Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration… | [📄 2612.35593](https://arxiv.org/abs/2612.35593) `cs.CL` [💻](https://github.com/MiG-NJU/MiniSkydive) |
 | 2026-12-21 | **Clicking the Past: When Screen History Misdirects Computer-Use Agents** | Tianyu Ding, Jinxin Zhou et al. | Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g… | [📄 2612.33907](https://arxiv.org/abs/2612.33907) `cs.CV` |
@@ -278,7 +279,6 @@
 | 2026-09-28 | **SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety** | Jianxing Chen, Xiao Yu et al. | Computer-use agents (CUAs), while capable of completing computer tasks in everyday and professi... | [📄 2609.36201](https://arxiv.org/abs/2609.36201) `cs.CL` |
 | 2026-09-28 | **LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles** | Bingo Zhang, Haochuan Lu et al. | GUI agents need long-horizon visual reasoning: they must interpret a changing interface while k... | [📄 2609.34769](https://arxiv.org/abs/2609.34769) `cs.CL` |
 | 2026-09-28 | **GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions** | Shaoqing Zhang, Kehai Chen et al. | Understanding where and why Graphical User Interface (GUI) agents fail is essential for buildin... | [📄 2609.34113](https://arxiv.org/abs/2609.34113) `cs.AI` |
-| 2026-09-28 | **PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents** | Yangqin Jiang, Lingrui Xu et al. | Mobile GUI agents operate through a perception--action loop: at each step they screenshot the d... | [📄 2609.35671](https://arxiv.org/abs/2609.35671) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

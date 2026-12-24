@@ -92,6 +92,9 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-23 | **Imagining: Text-Only Training for Streaming Omni-Modal Interaction** | Haolin He, Zheqi Dai et al. | A streaming omni interaction model (SOIM) processes audio, video, audio-visual… | [📄 2612.38500](https://arxiv.org/abs/2612.38500) `cs.AI` [💻](https://github.com/HarlandZZC/Imagining) |
+| 2026-12-22 | **MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning** | Yifan Lu, Haolin Yang et al. | Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language mode… | [📄 2612.36561](https://arxiv.org/abs/2612.36561) [💻](https://github.com/csyifan/medtrace) 🤗 |
+| 2026-12-22 | **Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds** | Zhiqi Ai, Han Cheng et al. | Spatial hearing enables embodied agents to recognize what is sounding… | [📄 2612.38003](https://arxiv.org/abs/2612.38003) `cs.CV` |
 | 2026-05-18 | **Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation** | Qianhao Yuan, Jie Lou et al. | Regional-to-global on-policy self-distillation from a crop-conditioned teacher to internalize fine-grained perception without inference-time crops or tools. | [📄 2605.18740](https://arxiv.org/abs/2605.18740) `cs.CV` [💻](https://github.com/VisionOPD/Vision-OPD) |
 | 2026-12-22 | **Evaluating Any-to-Any Instruction Following with Omni-modal Instruction** | Joonki Min, Hyungwook Choi et al. | Any-to-any models are expected to follow user instructions and respond in multiple modalities… | [📄 2612.36905](https://arxiv.org/abs/2612.36905) `cs.AI` |
 | 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning** | Naiming Liu, Zhiheng Wu et al. | Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio… | [📄 2612.36580](https://arxiv.org/abs/2612.36580) `cs.AI` |
@@ -289,9 +292,6 @@ SFT（图文指令）
 | 2026-10-02 | **CLIMB: Confidence-Guided Complementary Evidence for Multimodal Retrieval-Augmented Generation** | Hang Gao, Wujiang Xu et al. | Multimodal large language models (MLLMs) have shown strong visual reasoning abilities... | [📄 2610.03421](https://arxiv.org/abs/2610.03421) `cs.CL` |
 | 2026-10-01 | **SLVR: Structured Latent Visual Reasoning via Human-like Reasoning Flows** | Albert Gao, Bing Xue et al. | Multimodal large language models (MLLMs) often answer visual reasoning questions by relying on... | [📄 2610.10563](https://arxiv.org/abs/2610.10563) `cs.CV` |
 | 2026-10-01 | **MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning** | Juekai Lin, Honglin Lin et al. | Open multimodal reasoning models have benefited from large-scale reasoning supervision... | [📄 2610.01352](https://arxiv.org/abs/2610.01352) `cs.CV` |
-| 2026-10-01 | **Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation** | Mohammed Irfan Kurpath, Jaseel Muhammad Kaithakkodan et al. | Extending a text embedding model to new modalities typically degrades text retrieval quality... | [📄 2610.02148](https://arxiv.org/abs/2610.02148) `cs.CV` |
-| 2026-10-01 | **World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories** | Jiahui Lei, Qianqian Wang et al. | Equipping artificial agents with spatial intelligence requires a comprehensive generative prior... | [📄 2610.01742](https://arxiv.org/abs/2610.01742) `cs.RO` |
-| 2026-09-30 | **Reinforcing Multimodal Reasoning via Token-Level Perception-Grounded Advantage Estimation** | Zhihan Zhang, Lizi Liao | Reinforcement Learning with Verifiable Rewards (RLVR) has improved the reasoning capabilities o... | [📄 2609.39168](https://arxiv.org/abs/2609.39168) `cs.AI` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

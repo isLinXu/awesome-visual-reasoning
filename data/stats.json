@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-23T14:18:52Z",
-  "papers_total": 1323,
-  "papers_in_docs": 949,
-  "papers_new_7d": 52,
-  "papers_last_30d": 308,
-  "repos_total": 192,
-  "repos_stars_total": 417826,
+  "generated_at": "2026-12-24T07:49:51Z",
+  "papers_total": 1406,
+  "papers_in_docs": 950,
+  "papers_new_7d": 59,
+  "papers_last_30d": 373,
+  "repos_total": 193,
+  "repos_stars_total": 418560,
   "categories": {
     "latent-visual-reasoning": {
       "name": "Latent Visual Reasoning",
       "papers": 79,
-      "papers_last_30d": 9,
+      "papers_last_30d": 8,
       "papers_new_7d": 1,
       "rows_in_doc": 79
     },
     "agentic-vision": {
       "name": "Agentic Vision",
-      "papers": 305,
-      "papers_last_30d": 75,
-      "papers_new_7d": 13,
+      "papers": 306,
+      "papers_last_30d": 73,
+      "papers_new_7d": 10,
       "rows_in_doc": 200
     },
     "video-reasoning": {
       "name": "Video Reasoning",
-      "papers": 279,
-      "papers_last_30d": 55,
+      "papers": 280,
+      "papers_last_30d": 54,
       "papers_new_7d": 8,
       "rows_in_doc": 200
     },
     "multimodal-reasoning": {
       "name": "Multimodal Reasoning",
-      "papers": 391,
-      "papers_last_30d": 79,
-      "papers_new_7d": 14,
+      "papers": 394,
+      "papers_last_30d": 81,
+      "papers_new_7d": 15,
       "rows_in_doc": 200
     },
     "efficient-visual-reasoning": {
       "name": "Efficient Visual Reasoning",
-      "papers": 185,
-      "papers_last_30d": 60,
-      "papers_new_7d": 14,
-      "rows_in_doc": 185
+      "papers": 186,
+      "papers_last_30d": 58,
+      "papers_new_7d": 11,
+      "rows_in_doc": 186
     },
     "vision-jev": {
       "name": "Vision-Jev",
       "papers": 85,
-      "papers_last_30d": 33,
-      "papers_new_7d": 2,
+      "papers_last_30d": 31,
+      "papers_new_7d": 0,
       "rows_in_doc": 85
     }
   },
   "topics": {
     "visual-opd": {
       "name": "Visual OPD & OPSD",
-      "papers": 48,
-      "papers_last_30d": 9,
-      "papers_new_7d": 1,
-      "rows_in_doc": 48
+      "papers": 133,
+      "papers_last_30d": 84,
+      "papers_new_7d": 16,
+      "rows_in_doc": 133
     }
   }
 }

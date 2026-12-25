@@ -81,6 +81,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **StreamFork: Ultra-Fast Parallel Streaming Video Reasoning** | You Qin, Bobo Li et al. | Streaming video assistants decide at every update whether to stay silent, record or reply… | [📄 2612.41453](https://arxiv.org/abs/2612.41453) `cs.CV` |
 | 2026-12-23 | **Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding** | Jinhu Fu, Jiachen Lei et al. | Vision Language Models (VLMs) have achieved strong performance in video understanding… | [📄 2612.38729](https://arxiv.org/abs/2612.38729) `cs.CV` |
 | 2026-12-21 | **SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization** | Mario Barbara, Amir Mallak et al. | Video summarization benchmarks have largely evolved along two disconnected tracks: standard sum… | [📄 2612.35415](https://arxiv.org/abs/2612.35415) `cs.CV` |
 | 2026-12-10 | **Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards** | Yeyao Tao, Liaoyaqi Wang et al. | Video question answering models often answer correctly without revealing where in the video the… | [📄 2612.16076](https://arxiv.org/abs/2612.16076) 🤗 |
@@ -280,7 +281,6 @@
 | 2026-08-16 | **Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning** | Xiaoyu Zhu, Xinke Deng et al. | Multimodal large language models increasingly use visual chain-of-thought (Visual CoT) to reaso... | [📄 2608.15869](https://arxiv.org/abs/2608.15869) `cs.CV` |
 | 2026-08-14 | **MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning** | Yingying Fan, Penghui Du et al. | Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning... | [📄 2608.14015](https://arxiv.org/abs/2608.14015) `cs.CV` |
 | 2026-08-13 | **UniTraffic-Agent: Unified Traffic Video Reasoning for AI City Challenge 2026 Track 3 with Two Out-of-Domain Evaluations** | Peng Li, Qianqian Xu et al. | Traffic video understanding has become an important problem in intelligent transportation... | [📄 2608.13031](https://arxiv.org/abs/2608.13031) `cs.CV` |
-| 2026-08-12 | **VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding** | Fan Zhang, Guangming Yao et al. | Video understanding is a fundamental task for evaluating the capabilities of multimodal large l... | [📄 2608.14718](https://arxiv.org/abs/2608.14718) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:45:20Z",
+  "updated": "2026-12-25T07:57:00Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -14849,12 +14849,14 @@
       "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
       "published": "2026-12-20",
       "url": "https://arxiv.org/abs/2612.33738",
-      "categories": [],
+      "categories": [
+        "video-reasoning"
+      ],
       "topics": [
         "visual-opd"
       ],
-      "score": 0.0,
-      "primary_category": "cs.AI",
+      "score": 3.5,
+      "primary_category": "",
       "first_seen": "2026-12-20"
     },
     "2612.32340": {
@@ -15727,6 +15729,152 @@
       "score": 0.0,
       "primary_category": "cs.RO",
       "first_seen": "2026-11-23"
+    },
+    "2612.40869": {
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40869",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40874": {
+      "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40874",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40183": {
+      "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40183",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-24"
+    },
+    "2612.41453": {
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41453",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40984": {
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40984",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.39741": {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39741",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 5.0,
+      "primary_category": "",
+      "first_seen": "2026-12-23"
+    },
+    "2612.40326": {
+      "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40326",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40712": {
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40712",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40503": {
+      "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40503",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40296": {
+      "title": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40296",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40345": {
+      "title": "Fast Touch Processing via Tactile Token Pruning",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.40345",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-23"
+    },
+    "2612.41128": {
+      "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41128",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40807": {
+      "title": "FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40807",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-24",
+      "github_repo": "https://github.com/xpeng-robotics/FlexVLMs"
     }
   }
 }

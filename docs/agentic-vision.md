@@ -79,6 +79,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** | Yuxiao Cheng, Xinxin Song et al. | Full-duplex speech models enable natural voice interaction by listening, speaking… | [📄 2612.40869](https://arxiv.org/abs/2612.40869) `cs.AI` |
+| 2026-12-24 | **How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents** | Masatoshi Hanai, Ryo Ishikawa et al. | Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run exp… | [📄 2612.40874](https://arxiv.org/abs/2612.40874) `cs.AI` |
+| 2026-12-24 | **LiveDraft: Speculative Revision for Streaming Vision-Language Inference** | Pengan Chen, Kaisheng Zheng et al. | Vision-language models (VLMs) are widely deployed on continuous visual streams for live video c… | [📄 2612.40183](https://arxiv.org/abs/2612.40183) `cs.CL` |
 | 2026-12-23 | **Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision** | Jiahao Wu, Zhengcheng Wang et al. | Vision-language game agents are typically trained to predict the next action from gameplay demo… | [📄 2612.38157](https://arxiv.org/abs/2612.38157) `cs.LG` |
 | 2026-12-22 | **Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs** | TRI Raiden Team, Anthony Liang et al. | Progress in robot learning relies on collecting demonstrations and evaluating policies… | [📄 2612.36361](https://arxiv.org/abs/2612.36361) `cs.RO` |
 | 2026-12-21 | **MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction** | Chang Nie, Xiaoyu Liu et al. | Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration… | [📄 2612.35593](https://arxiv.org/abs/2612.35593) `cs.CL` [💻](https://github.com/MiG-NJU/MiniSkydive) |
@@ -276,9 +279,6 @@
 | 2026-09-29 | **MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows** | Mei Wu, Rui Xie et al. | Multimodal GUI agents have achieved impressive results on general software benchmarks... | [📄 2609.37053](https://arxiv.org/abs/2609.37053) `cs.AI` |
 | 2026-09-29 | **VISTA: Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents** | Zheng Jiang, Houde Qian et al. | Active multimodal agents use visual tools to acquire task-relevant evidence while reasoning... | [📄 2609.38086](https://arxiv.org/abs/2609.38086) `cs.CV` |
 | 2026-09-29 | **On-Policy Visual Evidence Distillation** | Shaohang Wei, Feifan Song et al. | Visual agents solve problems by interleaving reasoning with image operations... | [📄 2609.36838](https://arxiv.org/abs/2609.36838) `cs.CV` |
-| 2026-09-28 | **SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety** | Jianxing Chen, Xiao Yu et al. | Computer-use agents (CUAs), while capable of completing computer tasks in everyday and professi... | [📄 2609.36201](https://arxiv.org/abs/2609.36201) `cs.CL` |
-| 2026-09-28 | **LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles** | Bingo Zhang, Haochuan Lu et al. | GUI agents need long-horizon visual reasoning: they must interpret a changing interface while k... | [📄 2609.34769](https://arxiv.org/abs/2609.34769) `cs.CL` |
-| 2026-09-28 | **GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions** | Shaoqing Zhang, Kehai Chen et al. | Understanding where and why Graphical User Interface (GUI) agents fail is essential for buildin... | [📄 2609.34113](https://arxiv.org/abs/2609.34113) `cs.AI` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

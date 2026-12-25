@@ -1,7 +1,7 @@
 # 🪞 Visual OPD & OPSD · 视觉在线策略自蒸馏（横切专题）
 
 > 一句话：**让模型在自己的采样轨迹上，向“拥有特权视觉证据或更强感知视角”的教师对齐——把多轮放大、检索与工具调用内化成单次前向能力。**
-> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->133<!--/STATS:topic_visual-opd-->** 篇）。
+> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->135<!--/STATS:topic_visual-opd-->** 篇）。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/spark-visual-opd-dark.svg">
@@ -49,6 +49,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 子方向 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs** | Yifan Chang, Jiangnan Shao et al. | `foundations` | Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining… | [📄 2612.41128](https://arxiv.org/abs/2612.41128) `cs.RO` |
+| 2026-12-24 | **FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments** | Yi Zhao, MinHao Ling et al. | `agentic` | Vision-language models (VLMs) increasingly describe live scenes for embodied agents and visual assistants… | [📄 2612.40807](https://arxiv.org/abs/2612.40807) `cs.MM` [💻](https://github.com/xpeng-robotics/FlexVLMs) |
 | 2026-12-23 | **Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering** | Linyi Li, Zhenyuan Chen et al. | `foundations` | Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to… | [📄 2612.38821](https://arxiv.org/abs/2612.38821) `cs.CV` [💻](https://github.com/HonokaLLY/MP-OPD) |
 | 2026-12-23 | **Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation** | Zhiqi Xia, Yihuan Wang et al. | `foundations` | Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models i… | [📄 2612.38396](https://arxiv.org/abs/2612.38396) `cs.CV` |
 | 2026-12-22 | **Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing** | Wenxuan Zhao, Xiaokun Feng et al. | `video` | Proactive video assistants often decide at each step whether to respond or remain silent… | [📄 2612.36752](https://arxiv.org/abs/2612.36752) `cs.CL` |
@@ -56,7 +58,7 @@
 | 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs** | Shuai Wang, Shitong Shao et al. | `efficiency` | Vision-language models (VLMs) have achieved remarkable progress… | [📄 2612.34850](https://arxiv.org/abs/2612.34850) `cs.LG` `→ efficient` |
 | 2026-12-21 | **Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing** | Boming Chen, Yuanqi Shao et al. | `agentic` | Modern document parsing models perform well on clean images but remain vulnerable to real-world visual degrada… | [📄 2612.34107](https://arxiv.org/abs/2612.34107) `cs.CV` |
 | 2026-12-21 | **MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation** | Yifan Niu, Yang-Tian Sun et al. | `video` | Multi-view video generation aims to synthesize synchronized videos of the same dynamic scene from different vi… | [📄 2612.33958](https://arxiv.org/abs/2612.33958) `cs.CV` |
-| 2026-12-20 | **SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models** | SingVL Team, Yichen Bai et al. | `video` | General multimodal competence can coexist with weak local perception, temporal reasoning… | [📄 2612.33738](https://arxiv.org/abs/2612.33738) `cs.AI` |
+| 2026-12-20 | **SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models** | SingVL Team, Yichen Bai et al. | `video` | General multimodal competence can coexist with weak local perception, temporal reasoning… | [📄 2612.33738](https://arxiv.org/abs/2612.33738) `→ video` |
 | 2026-12-19 | **Knowledge-Guided On-Policy Self Distillation for Medical MLLMs Continual Learning** | Pingyi Miao, Xianlai Chen et al. | `agentic` | Medical multimodal large language models (MLLMs) need continuous adaptation to emerging clinical tasks while p… | [📄 2612.32340](https://arxiv.org/abs/2612.32340) `cs.AI` |
 | 2026-12-18 | **WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents** | Yang Zhou, Zixuan Huang et al. | `agentic` | Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs)… | [📄 2612.30215](https://arxiv.org/abs/2612.30215) `cs.RO` |
 | 2026-12-18 | **PhysEvent: Learning Physical Dynamics from Privileged Event Observations** | Shuo Zhang, Tianlin Zhang et al. | `video` | Generating physically plausible videos requires accurately modeling key transitions, such as contact… | [📄 2612.30109](https://arxiv.org/abs/2612.30109) `cs.CV` |

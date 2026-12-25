@@ -92,6 +92,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** | Hongyi Fu, Bin Wen et al. | Building a unified critic for omni-modal video generation (multi-shot clips synthesized from te… | [📄 2612.40984](https://arxiv.org/abs/2612.40984) `cs.AI` |
+| 2026-12-23 | **DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts** | Hongbo Zhao, Fanhu Zeng et al. | Model merging provides a practical way to combine multiple experts into a single model without… | [📄 2612.39741](https://arxiv.org/abs/2612.39741) [💻](https://github.com/bjzhb666/DESA) 🤗 |
 | 2026-12-23 | **Imagining: Text-Only Training for Streaming Omni-Modal Interaction** | Haolin He, Zheqi Dai et al. | A streaming omni interaction model (SOIM) processes audio, video, audio-visual… | [📄 2612.38500](https://arxiv.org/abs/2612.38500) `cs.AI` [💻](https://github.com/HarlandZZC/Imagining) |
 | 2026-12-22 | **MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning** | Yifan Lu, Haolin Yang et al. | Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language mode… | [📄 2612.36561](https://arxiv.org/abs/2612.36561) [💻](https://github.com/csyifan/medtrace) 🤗 |
 | 2026-12-22 | **Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds** | Zhiqi Ai, Han Cheng et al. | Spatial hearing enables embodied agents to recognize what is sounding… | [📄 2612.38003](https://arxiv.org/abs/2612.38003) `cs.CV` |
@@ -290,8 +292,6 @@ SFT（图文指令）
 | 2026-10-02 | **OmniConfess: Eliciting Token Confessions to Mitigate Omni-Modal Hallucination** | Huiqiang Rong, Haoran Luo et al. | Omni-modal large language models (OmniLLMs) unify text, images, audio, and video... | [📄 2610.02999](https://arxiv.org/abs/2610.02999) `cs.CL` |
 | 2026-10-02 | **MLLMs Fail to Refuse when Using Tools Agentically** | Rikiya Takehi, Ryo Hachiuma et al. | Agentic multimodal large language models (MLLMs) have recently pushed the frontier of visual re... | [📄 2610.03938](https://arxiv.org/abs/2610.03938) `cs.AI` |
 | 2026-10-02 | **CLIMB: Confidence-Guided Complementary Evidence for Multimodal Retrieval-Augmented Generation** | Hang Gao, Wujiang Xu et al. | Multimodal large language models (MLLMs) have shown strong visual reasoning abilities... | [📄 2610.03421](https://arxiv.org/abs/2610.03421) `cs.CL` |
-| 2026-10-01 | **SLVR: Structured Latent Visual Reasoning via Human-like Reasoning Flows** | Albert Gao, Bing Xue et al. | Multimodal large language models (MLLMs) often answer visual reasoning questions by relying on... | [📄 2610.10563](https://arxiv.org/abs/2610.10563) `cs.CV` |
-| 2026-10-01 | **MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning** | Juekai Lin, Honglin Lin et al. | Open multimodal reasoning models have benefited from large-scale reasoning supervision... | [📄 2610.01352](https://arxiv.org/abs/2610.01352) `cs.CV` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

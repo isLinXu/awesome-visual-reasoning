@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:05:59Z",
+  "updated": "2026-12-29T16:14:54Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -9367,10 +9367,7 @@
       ],
       "score": 9.0,
       "primary_category": "cs.CV",
-      "first_seen": "2026-11-09",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-11-09"
     },
     "2611.10609": {
       "title": "Reason First, Retrieve What Matters: Hypothesis-Guided Keyframe Selection for Long Video Understanding",
@@ -10452,10 +10449,7 @@
       ],
       "score": 7.5,
       "primary_category": "cs.CL",
-      "first_seen": "2026-11-21",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-11-21"
     },
     "2611.28618": {
       "title": "Distilling Visual Agents from Limited Interaction Experience",
@@ -10800,10 +10794,7 @@
       ],
       "score": 7.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-11-24",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-11-24"
     },
     "2611.32423": {
       "title": "Factorized Context Attention: From Emulated to Native Grid Probing",
@@ -10994,10 +10985,7 @@
       ],
       "score": 10.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-11-24",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-11-24"
     },
     "2611.33452": {
       "title": "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling",
@@ -11266,10 +11254,7 @@
       ],
       "score": 4.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-11-26",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-11-26"
     },
     "2611.39353": {
       "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
@@ -11820,10 +11805,7 @@
       ],
       "score": 11.0,
       "primary_category": "cs.CV",
-      "first_seen": "2026-12-03",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-12-03"
     },
     "2612.03656": {
       "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
@@ -12318,10 +12300,7 @@
       ],
       "score": 4.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-12-07",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-12-07"
     },
     "2612.09789": {
       "title": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
@@ -14282,10 +14261,7 @@
       ],
       "score": 4.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-12-18",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-12-18"
     },
     "2612.31221": {
       "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
@@ -14784,19 +14760,6 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-12-23"
     },
-    "2612.38821": {
-      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
-      "published": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.38821",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-23",
-      "github_repo": "https://github.com/HonokaLLY/MP-OPD"
-    },
     "2612.38396": {
       "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
       "published": "2026-12-23",
@@ -14821,18 +14784,6 @@
       "primary_category": "cs.RO",
       "first_seen": "2026-12-21"
     },
-    "2612.34107": {
-      "title": "Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing",
-      "published": "2026-12-21",
-      "url": "https://arxiv.org/abs/2612.34107",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-21"
-    },
     "2612.33958": {
       "title": "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation",
       "published": "2026-12-21",
@@ -14852,9 +14803,6 @@
       "categories": [
         "video-reasoning"
       ],
-      "topics": [
-        "visual-opd"
-      ],
       "score": 3.5,
       "primary_category": "",
       "first_seen": "2026-12-20"
@@ -14870,30 +14818,6 @@
       "score": 0.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-12-19"
-    },
-    "2612.30215": {
-      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-      "published": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30215",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-12-18"
-    },
-    "2612.30109": {
-      "title": "PhysEvent: Learning Physical Dynamics from Privileged Event Observations",
-      "published": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30109",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-18"
     },
     "2612.30065": {
       "title": "Learn in Space: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning",
@@ -14956,30 +14880,6 @@
       "primary_category": "cs.RO",
       "first_seen": "2026-12-16"
     },
-    "2612.26631": {
-      "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
-      "published": "2026-12-16",
-      "url": "https://arxiv.org/abs/2612.26631",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-16"
-    },
-    "2612.23617": {
-      "title": "Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning",
-      "published": "2026-12-15",
-      "url": "https://arxiv.org/abs/2612.23617",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-15"
-    },
     "2612.21623": {
       "title": "One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models",
       "published": "2026-12-14",
@@ -15006,91 +14906,6 @@
       "first_seen": "2026-12-14",
       "github_repo": "https://github.com/ddll8/SCOUT-OPD"
     },
-    "2612.20154": {
-      "title": "CoTAG: Post-Training Visual Autoregressive Models in Native Code Space",
-      "published": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.20154",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-12",
-      "github_repo": "https://github.com/Multimedia-Semantic-Analytics-Lab/CoTAG"
-    },
-    "2612.19506": {
-      "title": "Patch-Shuffle Counterfactual Distillation for Visual Reasoning",
-      "published": "2026-12-12",
-      "url": "https://arxiv.org/abs/2612.19506",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-12"
-    },
-    "2612.18150": {
-      "title": "Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding",
-      "published": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.18150",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-11"
-    },
-    "2612.16321": {
-      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-      "published": "2026-12-10",
-      "url": "https://arxiv.org/abs/2612.16321",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-10"
-    },
-    "2612.16135": {
-      "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
-      "published": "2026-12-10",
-      "url": "https://arxiv.org/abs/2612.16135",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-10"
-    },
-    "2612.14407": {
-      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
-      "published": "2026-12-09",
-      "url": "https://arxiv.org/abs/2612.14407",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-12-09"
-    },
-    "2612.14240": {
-      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
-      "published": "2026-12-09",
-      "url": "https://arxiv.org/abs/2612.14240",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-09"
-    },
     "2612.14095": {
       "title": "VED-OPD: Visual Evidence Direction-driven On-Policy Distillation for Medical Visual Reasoning",
       "published": "2026-12-08",
@@ -15102,31 +14917,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-08"
-    },
-    "2612.12794": {
-      "title": "Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation",
-      "published": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.12794",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-08",
-      "github_repo": "https://github.com/PixCtrol/StepBridge"
-    },
-    "2612.11484": {
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.11484",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.AI",
-      "first_seen": "2026-12-07"
     },
     "2612.10449": {
       "title": "Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation",
@@ -15165,43 +14955,6 @@
       "first_seen": "2026-12-04",
       "github_repo": "https://github.com/yunhang8658/MedKAD"
     },
-    "2612.06875": {
-      "title": "Unifying Expert Distillation for Multimodal Understanding and Generation",
-      "published": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.06875",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-04"
-    },
-    "2612.05871": {
-      "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
-      "published": "2026-12-03",
-      "url": "https://arxiv.org/abs/2612.05871",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-03"
-    },
-    "2612.05807": {
-      "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
-      "published": "2026-12-03",
-      "url": "https://arxiv.org/abs/2612.05807",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-03",
-      "github_repo": "https://github.com/LensFamily/Lens-MoRE"
-    },
     "2612.08163": {
       "title": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
       "published": "2026-12-03",
@@ -15213,18 +14966,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-03"
-    },
-    "2612.03255": {
-      "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
-      "published": "2026-12-02",
-      "url": "https://arxiv.org/abs/2612.03255",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-02"
     },
     "2612.03077": {
       "title": "On-Policy Distillation for Compact VLM Planners in Physical Harnesses",
@@ -15264,18 +15005,6 @@
       "first_seen": "2026-12-01",
       "github_repo": "https://github.com/waynechu1021/RAVO"
     },
-    "2611.41658": {
-      "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
-      "published": "2026-11-30",
-      "url": "https://arxiv.org/abs/2611.41658",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-11-30"
-    },
     "2611.40952": {
       "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
       "published": "2026-11-30",
@@ -15286,18 +15015,6 @@
       ],
       "score": 0.0,
       "primary_category": "cs.LG",
-      "first_seen": "2026-11-30"
-    },
-    "2611.40644": {
-      "title": "Lost in Reality: Measuring the Form Gap and Distilling Stronger, More Robust VLMs",
-      "published": "2026-11-30",
-      "url": "https://arxiv.org/abs/2611.40644",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
       "first_seen": "2026-11-30"
     },
     "2611.40583": {
@@ -15311,18 +15028,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-30"
-    },
-    "2611.37909": {
-      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
-      "published": "2026-11-27",
-      "url": "https://arxiv.org/abs/2611.37909",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-11-27"
     },
     "2611.34721": {
       "title": "Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities",
@@ -15409,19 +15114,6 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-24"
     },
-    "2611.32344": {
-      "title": "DiCT: Teaching X-ray Vision-Language Models to Reason via Imagining CT",
-      "published": "2026-11-24",
-      "url": "https://arxiv.org/abs/2611.32344",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-11-24",
-      "github_repo": "https://github.com/HongYep/DiCT"
-    },
     "2612.36752": {
       "title": "Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing",
       "published": "2026-12-22",
@@ -15433,18 +15125,6 @@
       "score": 0.0,
       "primary_category": "cs.CL",
       "first_seen": "2026-12-22"
-    },
-    "2612.29751": {
-      "title": "Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both",
-      "published": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.29751",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-17"
     },
     "2612.26075": {
       "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
@@ -15472,31 +15152,6 @@
       "first_seen": "2026-12-16",
       "github_repo": "https://github.com/LMMMEng/TOSS"
     },
-    "2612.20606": {
-      "title": "REGARD: Multi-Target Grounding and Relational Referring in Text-Rich Images",
-      "published": "2026-12-13",
-      "url": "https://arxiv.org/abs/2612.20606",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-13"
-    },
-    "2612.18615": {
-      "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
-      "published": "2026-12-11",
-      "url": "https://arxiv.org/abs/2612.18615",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-11",
-      "github_repo": "https://github.com/shawksliang/DECODE"
-    },
     "2612.19176": {
       "title": "KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models",
       "published": "2026-12-09",
@@ -15508,18 +15163,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-09"
-    },
-    "2612.11425": {
-      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.11425",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.AI",
-      "first_seen": "2026-12-07"
     },
     "2612.10933": {
       "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
@@ -15533,19 +15176,6 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-12-07",
       "github_repo": "https://github.com/ECNU-RAIL/TROVE"
-    },
-    "2612.09853": {
-      "title": "LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing",
-      "published": "2026-12-06",
-      "url": "https://arxiv.org/abs/2612.09853",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CL",
-      "first_seen": "2026-12-06",
-      "github_repo": "https://github.com/WeiWu2025/LinkEdit"
     },
     "2612.09044": {
       "title": "R-OPSD: Realizable On-Policy Self-Distillation for Diffusion Models",
@@ -15563,18 +15193,6 @@
       "title": "When the Crop View Becomes Privileged: Length-Routed Teachers for High-Resolution Visual Self-Distillation",
       "published": "2026-12-04",
       "url": "https://arxiv.org/abs/2612.07441",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-04"
-    },
-    "2612.08174": {
-      "title": "CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models",
-      "published": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.08174",
       "categories": [],
       "topics": [
         "visual-opd"
@@ -15607,30 +15225,6 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-11-30",
       "github_repo": "https://github.com/kaist-cvml/MLLM_as_an_Annotator"
-    },
-    "2611.38139": {
-      "title": "Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training",
-      "published": "2026-11-27",
-      "url": "https://arxiv.org/abs/2611.38139",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-11-27"
-    },
-    "2611.36163": {
-      "title": "Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models",
-      "published": "2026-11-26",
-      "url": "https://arxiv.org/abs/2611.36163",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-11-26"
     },
     "2611.35936": {
       "title": "On-Policy Self-Distillation Does Not Require Verified Privileged Information",
@@ -15669,18 +15263,6 @@
       "first_seen": "2026-11-23",
       "github_repo": "https://github.com/present091/DelayOPSD"
     },
-    "2611.30090": {
-      "title": "Post-Training Agents for Long-Document Reasoning",
-      "published": "2026-11-23",
-      "url": "https://arxiv.org/abs/2611.30090",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.AI",
-      "first_seen": "2026-11-23"
-    },
     "2611.26954": {
       "title": "Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation",
       "published": "2026-11-20",
@@ -15692,18 +15274,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-20"
-    },
-    "2611.24789": {
-      "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
-      "published": "2026-11-18",
-      "url": "https://arxiv.org/abs/2611.24789",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-11-18"
     },
     "2611.24011": {
       "title": "WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation",
@@ -15717,18 +15287,6 @@
       "primary_category": "cs.RO",
       "first_seen": "2026-11-18",
       "github_repo": "https://github.com/AIGeeksGroup/WAM-Policy"
-    },
-    "2611.29913": {
-      "title": "MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators",
-      "published": "2026-11-23",
-      "url": "https://arxiv.org/abs/2611.29913",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-11-23"
     },
     "2612.40869": {
       "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
@@ -15863,19 +15421,6 @@
       "primary_category": "cs.RO",
       "first_seen": "2026-12-24"
     },
-    "2612.40807": {
-      "title": "FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments",
-      "published": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40807",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.MM",
-      "first_seen": "2026-12-24",
-      "github_repo": "https://github.com/xpeng-robotics/FlexVLMs"
-    },
     "2612.42564": {
       "title": "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding",
       "published": "2026-12-26",
@@ -15885,10 +15430,7 @@
       ],
       "score": 6.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-12-26",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-12-26"
     },
     "2612.44889": {
       "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
@@ -16053,10 +15595,7 @@
       ],
       "score": 3.5,
       "primary_category": "cs.CV",
-      "first_seen": "2026-12-27",
-      "topics": [
-        "visual-opd"
-      ]
+      "first_seen": "2026-12-27"
     },
     "2612.42791": {
       "title": "HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs",
@@ -16124,30 +15663,6 @@
       "primary_category": "cs.AI",
       "first_seen": "2026-12-25"
     },
-    "2612.44671": {
-      "title": "ModuleFit: Preserving Module Composition in Model Merge",
-      "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.44671",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.AI",
-      "first_seen": "2026-12-28"
-    },
-    "2612.44628": {
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.44628",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.RO",
-      "first_seen": "2026-12-28"
-    },
     "2612.42664": {
       "title": "Duet-OPD: Seeing with VLM, Reasoning with LLM",
       "published": "2026-12-26",
@@ -16159,31 +15674,6 @@
       "score": 0.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-26"
-    },
-    "2612.42597": {
-      "title": "Unlocking What MLLMs Already See for Hallucination Mitigation",
-      "published": "2026-12-26",
-      "url": "https://arxiv.org/abs/2612.42597",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-26",
-      "github_repo": "https://github.com/fengjubo/svg-opd"
-    },
-    "2612.42025": {
-      "title": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
-      "published": "2026-12-25",
-      "url": "https://arxiv.org/abs/2612.42025",
-      "categories": [],
-      "topics": [
-        "visual-opd"
-      ],
-      "score": 0.0,
-      "primary_category": "cs.CV",
-      "first_seen": "2026-12-25"
     },
     "2503.08525": {
       "title": "GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training",

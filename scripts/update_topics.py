@@ -95,6 +95,8 @@ def match_topic_candidate(
         return False
     if match_topic_title(paper.get("title", ""), topic):
         return True
+    if not topic.get("match_abstract", True):
+        return False
     low_abs = (paper.get("abstract") or "").lower()
     return any(term.lower() in low_abs for term in ((topic.get("keywords") or {}).get("strong") or []))
 
@@ -223,6 +225,7 @@ def main() -> int:
     parser.add_argument("--fetch", action="store_true", help="同时从 arXiv 增量抓取新论文")
     parser.add_argument("--days", type=int, default=45, help="抓取回溯天数（配合 --fetch）")
     parser.add_argument("--topic", action="append", help="仅处理指定 topic id")
+    parser.add_argument("--prune", action="store_true", help="移除不再命中标题规则或 manual_include 的误召回标签（纯 topic-only 条目一并清理）")
     parser.add_argument("--dry-run", action="store_true", help="不写文件")
     args = parser.parse_args()
 
@@ -298,16 +301,37 @@ def main() -> int:
                     store_changed = True
                     new_count += 1
 
-        # 2) 全量扫描 data/papers.json：补打 topic 标签（不移除已手动标记的条目）
+        # 2) 全量扫描 data/papers.json：补打 topic 标签（--prune 时剔除不满足标题/manual_include 的误召回条目）
+        manual_ids = {str(x).strip() for x in (topic.get("manual_include") or [])}
+        strict_title_only = not topic.get("match_abstract", True)
         tagged_ids: List[str] = []
-        for pid, rec in papers.items():
+        pruned_tags = 0
+        pruned_records: List[str] = []
+        for pid, rec in list(papers.items()):
             cur_topics = list(rec.get("topics") or [])
-            if tid in cur_topics or match_topic_title(rec.get("title", ""), topic):
+            matched = pid in manual_ids or match_topic_title(rec.get("title", ""), topic)
+            if matched:
                 if tid not in cur_topics:
                     cur_topics.append(tid)
                     rec["topics"] = sorted(set(cur_topics))
                     store_changed = True
                 tagged_ids.append(pid)
+            elif tid in cur_topics:
+                if args.prune and strict_title_only:
+                    new_topics = [t for t in cur_topics if t != tid]
+                    pruned_tags += 1
+                    store_changed = True
+                    if not (rec.get("categories") or []) and not new_topics:
+                        pruned_records.append(pid)
+                        del papers[pid]
+                    elif new_topics:
+                        rec["topics"] = new_topics
+                    else:
+                        rec.pop("topics", None)
+                else:
+                    tagged_ids.append(pid)
+        if pruned_tags:
+            log(f"  [topic:{tid}] 清理误召回标签 {pruned_tags} 条（其中移除纯 topic-only 记录 {len(pruned_records)} 条）")
 
         tagged_ids.sort(key=lambda pid: (papers[pid].get("published", ""), pid), reverse=True)
         max_rows = int(topic.get("max_rows", 300))

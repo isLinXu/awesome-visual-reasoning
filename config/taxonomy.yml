@@ -656,6 +656,13 @@ topics:
     emoji: "🪞"
     doc: "docs/visual-opd.md"
     max_rows: 300
+    # 严格标题命中（避免摘要里泛提及“unlike on-policy distillation”造成假阳性）；
+    # 仅标题不含 OPD/OPSD 字样但核心方法确属在线教师自蒸馏的代表作列于 manual_include。
+    match_abstract: false
+    manual_include:
+      - "2512.13043" # GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training
+      - "2612.03875" # SP-ViSD: Student-Paced Visual Curriculum for Self-Distillation of VLMs
+      - "2612.07441" # When the Crop View Becomes Privileged: Length-Routed Teachers for High-Res Visual Self-Distillation
     negative_exempt:
       - "remote sensing classification"
     intro: >-

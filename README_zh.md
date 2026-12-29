@@ -49,7 +49,7 @@
 
 | 收录文献总量 (Corpus) | 近 7 日新增 (7-Day Δ) | 追踪开源项目 (Repositories) | 社区累计 Star (Total Stars) | 最近自动同步 (Last Sync) |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,446<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+53<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->194<!--/STATS:repos-->** 个 | **<!--STATS:stars-->420,214<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-29<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,448<!--/STATS:papers-->** 篇 | **<!--STATS:papers_new-->+53<!--/STATS:papers_new-->** 篇 | **<!--STATS:repos-->194<!--/STATS:repos-->** 个 | **<!--STATS:stars-->420,214<!--/STATS:stars-->** | `<!--STATS:updated-->2026-12-29<!--/STATS:updated-->` |
 
 > [!NOTE]
 > 本项目聚焦「**多模态模型如何在视觉空间中执行审慎推理与校准快决策**」这一核心科学问题，围绕**潜在视觉推理**、**智能体视觉**、**视频推理**、**多模态推理底座**四条 System-2 主干研究分支，以及横切**视觉推理效率**维度与新兴 **Vision-Jev（系统 1 视觉决策模型）** 专题，构建由 GitHub Actions 每日驱动的 arXiv / HuggingFace / GitHub 自动化文献计量与追踪系统，并作为我们旗舰研究路线图论文（[**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)）的持续更新配套语料库与统计可复现套件。
@@ -58,7 +58,7 @@
 
 ## 最新动态与里程碑
 
-- **`[2026-12-23]`** 🪞 **新增 `Visual OPD & OPSD` 横切专题（视觉在线策略自蒸馏）([PR #6](https://github.com/isLinXu/awesome-visual-reasoning/pull/6))**：上线无损多标签 `topics` 机制（[`config/taxonomy.yml`](config/taxonomy.yml)、[`scripts/update_topics.py`](scripts/update_topics.py)、每日 CI 自动同步与双主题 Sparkline），在不改变 6 条主赛道互斥统计口径的前提下汇总追踪 **<!--STATS:topic_visual-opd-->142<!--/STATS:topic_visual-opd-->** 篇 OPD / OPSD / MOPD 视觉论文（含 6 大子方向与 7 篇补回文献：`Vision-OPD`、`VA-OPD`、`S2VOPD`、`Clue-OPSD`、`OnPoKD`、`PVD`、`EAD`；详见 [`docs/visual-opd.md`](docs/visual-opd.md)）。
+- **`[2026-12-23]`** 🪞 **新增 `Visual OPD & OPSD` 横切专题（视觉在线策略自蒸馏）([PR #6](https://github.com/isLinXu/awesome-visual-reasoning/pull/6))**：上线无损多标签 `topics` 机制（[`config/taxonomy.yml`](config/taxonomy.yml)、[`scripts/update_topics.py`](scripts/update_topics.py)、每日 CI 自动同步与双主题 Sparkline），在不改变 6 条主赛道互斥统计口径的前提下汇总追踪 **<!--STATS:topic_visual-opd-->143<!--/STATS:topic_visual-opd-->** 篇 OPD / OPSD / MOPD 视觉论文（含 6 大子方向与 7 篇补回文献：`Vision-OPD`、`VA-OPD`、`S2VOPD`、`Clue-OPSD`、`OnPoKD`、`PVD`、`EAD`；详见 [`docs/visual-opd.md`](docs/visual-opd.md)）。
 - **`[2026-12-23]`** 📚 **精选论文增补与语料同步（[PR #4](https://github.com/isLinXu/awesome-visual-reasoning/pull/4)、[PR #5](https://github.com/isLinXu/awesome-visual-reasoning/pull/5)）**：向 *Multimodal Reasoning* 增补 **Vision-OPD**（[`arXiv:2605.18740`](https://arxiv.org/abs/2605.18740)，NeurIPS 2026）并纳入其官方仓库 [`VisionOPD/Vision-OPD`](https://github.com/VisionOPD/Vision-OPD)（`github_seed`），同时收录 **Ψ-0.6**（[`arXiv:2610.32177`](https://arxiv.org/abs/2610.32177)），当日语料快照更新至 **1,323 篇**论文、**192 个**追踪仓库与 **417,826** 累计 Star。
 - **`[2026-12-16]`** 🎯 **新增 `Vision-Jev`（系统 1 视觉决策模型）追踪方向**：上线每日自动抓取与词边界视觉模态门控，完成 **12 篇**校验代表作、**83 篇**预印本与 **52 个**开源仓库的全谱系回溯，覆盖共享视觉前缀快决策、GUI 指点直出、流式视频响应控制与具身 VLA 策略（详见 [`docs/vision-jev.md`](docs/vision-jev.md)）。
 - **`[2026-12-16]`** 📄 **旗舰研究路线图论文正式发布（[`arXiv:2612.20089`](https://arxiv.org/abs/2612.20089)）**：49 页长文 *"Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"* 上线 arXiv，仓库同步提供[英文编译版 PDF](assets/paper/visual-reasoning-roadmap-en.pdf)、[中文编译版 PDF](assets/paper/visual-reasoning-roadmap-zh.pdf) 与全套高清机理/计量插图。
@@ -193,7 +193,7 @@ flowchart TB
 
 | 横切专题 | 覆盖范围与理论主轴 | 专题文档 | 标记论文数 |
 | :-- | :-- | :-- | --: |
-| 🪞 **Visual OPD & OPSD** | 视觉在线策略（自）蒸馏：跨特权感知内化、多教师合并、视频、Agent/GUI、压缩与理论（不改变主赛道归属与计数） | [visual-opd.md](docs/visual-opd.md) | <!--STATS:topic_visual-opd-->142<!--/STATS:topic_visual-opd--> 篇 |
+| 🪞 **Visual OPD & OPSD** | 视觉在线策略（自）蒸馏：跨特权感知内化、多教师合并、视频、Agent/GUI、压缩与理论（不改变主赛道归属与计数） | [visual-opd.md](docs/visual-opd.md) | <!--STATS:topic_visual-opd-->143<!--/STATS:topic_visual-opd--> 篇 |
 
 ---
 

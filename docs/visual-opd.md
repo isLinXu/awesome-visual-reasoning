@@ -1,7 +1,7 @@
 # 🪞 Visual OPD & OPSD · 视觉在线策略自蒸馏（横切专题）
 
 > 一句话：**让模型在自己的采样轨迹上，向“拥有特权视觉证据或更强感知视角”的教师对齐——把多轮放大、检索与工具调用内化成单次前向能力。**
-> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->142<!--/STATS:topic_visual-opd-->** 篇）。
+> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->143<!--/STATS:topic_visual-opd-->** 篇）。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/spark-visual-opd-dark.svg">
@@ -191,6 +191,7 @@
 | 2026-06-07 | **Thinking Without Images: Internalizing Visual Manipulation with On-Policy Self-Distillation** | Yishuo Cai, Jiahui Liu et al. | `perception` | Internalizes visual manipulation into single-pass reasoning using on-policy self-distillation. | [📄 2606.08719](https://arxiv.org/abs/2606.08719) `cs.CV` `→ multimodal` |
 | 2026-05-21 | **Visual-Advantage On-Policy Distillation for Vision-Language Models** | Ruiqi Liu, Xiaolei Lv et al. | `perception` | Reweights rollout and token-level KL divergence by Visual Advantage (log-prob gap with vs. without fine-grained visual detail). | [📄 2605.21924](https://arxiv.org/abs/2605.21924) `cs.CV` |
 | 2026-05-18 | **Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation** | Qianhao Yuan, Jie Lou et al. | `perception` | Regional-to-global on-policy self-distillation from a crop-conditioned teacher to internalize fine-grained perception without inference-time crops or tools. | [📄 2605.18740](https://arxiv.org/abs/2605.18740) `cs.CV` `→ multimodal` [💻](https://github.com/VisionOPD/Vision-OPD) |
+| 2025-12-15 | **GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training** | Tong Wei, Yijun Yang et al. | `agentic` | CVPR 2026: merges ongoing RL checkpoints as a free on-policy teacher via SFT or soft logit distillation, cutting wall-clock time by 50% and compute by 60% vs. GTR. | [📄 2512.13043](https://arxiv.org/abs/2512.13043) `cs.CV` `→ agentic` [💻](https://github.com/weit123/GTR-Turbo) |
 <!-- table:end papers -->
 
 ## 5. 面向 `arXiv:2612.20089` v2 的开放问题

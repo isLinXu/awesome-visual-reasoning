@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T08:47:40Z",
-  "papers_total": 1446,
+  "generated_at": "2026-12-29T12:06:14Z",
+  "papers_total": 1448,
   "papers_in_docs": 963,
   "papers_new_7d": 53,
   "papers_last_30d": 338,
@@ -16,7 +16,7 @@
     },
     "agentic-vision": {
       "name": "Agentic Vision",
-      "papers": 315,
+      "papers": 317,
       "papers_last_30d": 66,
       "papers_new_7d": 11,
       "rows_in_doc": 200
@@ -53,10 +53,10 @@
   "topics": {
     "visual-opd": {
       "name": "Visual OPD & OPSD",
-      "papers": 142,
+      "papers": 143,
       "papers_last_30d": 74,
       "papers_new_7d": 12,
-      "rows_in_doc": 142
+      "rows_in_doc": 143
     }
   }
 }

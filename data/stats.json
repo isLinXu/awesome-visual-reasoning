@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T12:06:14Z",
-  "papers_total": 1448,
+  "generated_at": "2026-12-29T16:14:54Z",
+  "papers_total": 1409,
   "papers_in_docs": 963,
-  "papers_new_7d": 53,
-  "papers_last_30d": 338,
+  "papers_new_7d": 47,
+  "papers_last_30d": 306,
   "repos_total": 194,
   "repos_stars_total": 420214,
   "categories": {
@@ -53,10 +53,10 @@
   "topics": {
     "visual-opd": {
       "name": "Visual OPD & OPSD",
-      "papers": 143,
-      "papers_last_30d": 74,
-      "papers_new_7d": 12,
-      "rows_in_doc": 143
+      "papers": 93,
+      "papers_last_30d": 36,
+      "papers_new_7d": 4,
+      "rows_in_doc": 93
     }
   }
 }

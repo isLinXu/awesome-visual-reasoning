@@ -92,6 +92,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-26 | **Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs** | Katsuya Ogata, Yuta Nakashima | Encoder-free multimodal large language models (MLLMs) process perceptual and language tokens in… | [📄 2612.42833](https://arxiv.org/abs/2612.42833) `cs.CV` |
+| 2026-12-15 | **A foundation model of visual brain activity across modalities and species** | Dongyang Li, Fan Ye et al. | Brains differ markedly in their organization across individuals and species… | [📄 2612.24909](https://arxiv.org/abs/2612.24909) `cs.CV` |
 | 2026-12-24 | **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** | Hongyi Fu, Bin Wen et al. | Building a unified critic for omni-modal video generation (multi-shot clips synthesized from te… | [📄 2612.40984](https://arxiv.org/abs/2612.40984) `cs.AI` |
 | 2026-12-23 | **DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts** | Hongbo Zhao, Fanhu Zeng et al. | Model merging provides a practical way to combine multiple experts into a single model without… | [📄 2612.39741](https://arxiv.org/abs/2612.39741) [💻](https://github.com/bjzhb666/DESA) 🤗 |
 | 2026-12-23 | **Imagining: Text-Only Training for Streaming Omni-Modal Interaction** | Haolin He, Zheqi Dai et al. | A streaming omni interaction model (SOIM) processes audio, video, audio-visual… | [📄 2612.38500](https://arxiv.org/abs/2612.38500) `cs.AI` [💻](https://github.com/HarlandZZC/Imagining) |
@@ -290,8 +292,6 @@ SFT（图文指令）
 | 2026-10-04 | **Outcome-Guided On-Policy Self-Distillation** | ZheXu Wang, Mao-Lin Luo et al. | On-policy self-distillation (OPSD) provides denser token-level supervision and better computati... | [📄 2610.05070](https://arxiv.org/abs/2610.05070) `cs.LG` |
 | 2026-10-02 | **Text-Centric Post-Training for Omni-Modal Reasoning** | Ziyang Cheng, Yuhao Wang et al. | Improving joint audio-visual reasoning in Omni Large Language Models typically incurs substanti... | [📄 2610.02819](https://arxiv.org/abs/2610.02819) `cs.CL` |
 | 2026-10-02 | **OmniConfess: Eliciting Token Confessions to Mitigate Omni-Modal Hallucination** | Huiqiang Rong, Haoran Luo et al. | Omni-modal large language models (OmniLLMs) unify text, images, audio, and video... | [📄 2610.02999](https://arxiv.org/abs/2610.02999) `cs.CL` |
-| 2026-10-02 | **MLLMs Fail to Refuse when Using Tools Agentically** | Rikiya Takehi, Ryo Hachiuma et al. | Agentic multimodal large language models (MLLMs) have recently pushed the frontier of visual re... | [📄 2610.03938](https://arxiv.org/abs/2610.03938) `cs.AI` |
-| 2026-10-02 | **CLIMB: Confidence-Guided Complementary Evidence for Multimodal Retrieval-Augmented Generation** | Hang Gao, Wujiang Xu et al. | Multimodal large language models (MLLMs) have shown strong visual reasoning abilities... | [📄 2610.03421](https://arxiv.org/abs/2610.03421) `cs.CL` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

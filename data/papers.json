@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:37:23Z",
+  "updated": "2026-12-29T08:43:13Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -15875,6 +15875,315 @@
       "primary_category": "cs.MM",
       "first_seen": "2026-12-24",
       "github_repo": "https://github.com/xpeng-robotics/FlexVLMs"
+    },
+    "2612.42564": {
+      "title": "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42564",
+      "categories": [
+        "latent-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26",
+      "topics": [
+        "visual-opd"
+      ]
+    },
+    "2612.44889": {
+      "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44889",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.44588": {
+      "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44588",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.43463": {
+      "title": "RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions",
+      "published": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43463",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-27"
+    },
+    "2612.42961": {
+      "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42961",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-26"
+    },
+    "2612.42826": {
+      "title": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42826",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-26"
+    },
+    "2612.41976": {
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41976",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-25"
+    },
+    "2612.43136": {
+      "title": "Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning",
+      "published": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43136",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-27"
+    },
+    "2612.41779": {
+      "title": "PerFact: Grounding Perceptual Facts for Compositional Video Reasoning",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41779",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-25"
+    },
+    "2612.41988": {
+      "title": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41988",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-25"
+    },
+    "2612.43170": {
+      "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.43170",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.41569": {
+      "title": "MemLoop: Agentic Long-Video Understanding with Active Multimodal Memory",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41569",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.43169": {
+      "title": "Readfirst: Reframing Long-Video Question Answering around Textual Evidence",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.43169",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
+    },
+    "2612.42833": {
+      "title": "Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42833",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26"
+    },
+    "2612.24909": {
+      "title": "A foundation model of visual brain activity across modalities and species",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24909",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.43259": {
+      "title": "You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs",
+      "published": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43259",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-27",
+      "topics": [
+        "visual-opd"
+      ]
+    },
+    "2612.42791": {
+      "title": "HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42791",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 14.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26"
+    },
+    "2612.42553": {
+      "title": "Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42553",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-26"
+    },
+    "2612.42848": {
+      "title": "Associative Memory Mergers for Flexible Visual Token Compression",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42848",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26"
+    },
+    "2612.41930": {
+      "title": "Don't Lose the Reference: Preserving Visual Grounding under Token Compression",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41930",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-25"
+    },
+    "2612.44581": {
+      "title": "Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44581",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.41873": {
+      "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41873",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-25"
+    },
+    "2612.44671": {
+      "title": "ModuleFit: Preserving Module Composition in Model Merge",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44671",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-28"
+    },
+    "2612.44628": {
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-28"
+    },
+    "2612.42664": {
+      "title": "Duet-OPD: Seeing with VLM, Reasoning with LLM",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42664",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26"
+    },
+    "2612.42597": {
+      "title": "Unlocking What MLLMs Already See for Hallucination Mitigation",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42597",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-26",
+      "github_repo": "https://github.com/fengjubo/svg-opd"
+    },
+    "2612.42025": {
+      "title": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.42025",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-25"
     }
   }
 }

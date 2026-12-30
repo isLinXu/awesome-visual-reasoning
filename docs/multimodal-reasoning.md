@@ -92,6 +92,10 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **From Pixels to Sounds -- Towards Native Omni-Modal Understanding** | Ningning Wang, Zhiyuan Han et al. | Omni-modal understanding requires jointly modeling modality-specific information and cross-moda… | [📄 2612.46057](https://arxiv.org/abs/2612.46057) `cs.AI` |
+| 2026-12-29 | **VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning** | Yanhui Zhang, Yuchen Zhang et al. | Reinforcement learning with verifiable rewards is crucial for enhancing the complex reasoning c… | [📄 2612.46157](https://arxiv.org/abs/2612.46157) `cs.AI` |
+| 2026-12-28 | **OMNIVIA Technical Report** | Maxim Smolyakov, Maxim Metalnikov et al. | OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue… | [📄 2612.45296](https://arxiv.org/abs/2612.45296) `cs.SD` [💻](https://github.com/ai-forever/russian-omni-duplex) |
+| 2026-12-28 | **Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation** | Yuanqing Wang, Shijian Deng et al. | Videos contain not only entities and audible events… | [📄 2612.45514](https://arxiv.org/abs/2612.45514) `cs.CV` |
 | 2026-12-26 | **Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs** | Katsuya Ogata, Yuta Nakashima | Encoder-free multimodal large language models (MLLMs) process perceptual and language tokens in… | [📄 2612.42833](https://arxiv.org/abs/2612.42833) `cs.CV` |
 | 2026-12-15 | **A foundation model of visual brain activity across modalities and species** | Dongyang Li, Fan Ye et al. | Brains differ markedly in their organization across individuals and species… | [📄 2612.24909](https://arxiv.org/abs/2612.24909) `cs.CV` |
 | 2026-12-24 | **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** | Hongyi Fu, Bin Wen et al. | Building a unified critic for omni-modal video generation (multi-shot clips synthesized from te… | [📄 2612.40984](https://arxiv.org/abs/2612.40984) `cs.AI` |
@@ -288,10 +292,6 @@ SFT（图文指令）
 | 2026-10-07 | **vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation** | vLLM-Omni Team | Interaction with intelligent systems is expanding beyond text-centric chatbots and coding agent... | [📄 2610.09307](https://arxiv.org/abs/2610.09307) `cs.DC` |
 | 2026-10-07 | **CrossEdit: Cross-Modal Training Enables Rich Audio-Visual Editing** | William Chen, Prem Seetharaman et al. | Multimedia editing requires generative models to interpret complex... | [📄 2610.10264](https://arxiv.org/abs/2610.10264) `cs.SD` |
 | 2026-10-06 | **Humanity's Sixth Sense: Benchmarking Intuitive Visual Reasoning in Multimodal Models** | Xingang Guo, Jing Gu et al. | Humans perceive far more in a scene than what is explicitly depicted: a single glance captures... | [📄 2610.08966](https://arxiv.org/abs/2610.08966) `cs.AI` |
-| 2026-10-04 | **Residual Visual Credit Optimization: Conserved Evidence Routing for Multimodal Reinforcement Learning** | Lin Qiu, Yao Liu et al. | Reinforcement learning with verifiable rewards scales multimodal reasoning... | [📄 2610.04918](https://arxiv.org/abs/2610.04918) `cs.LG` |
-| 2026-10-04 | **Outcome-Guided On-Policy Self-Distillation** | ZheXu Wang, Mao-Lin Luo et al. | On-policy self-distillation (OPSD) provides denser token-level supervision and better computati... | [📄 2610.05070](https://arxiv.org/abs/2610.05070) `cs.LG` |
-| 2026-10-02 | **Text-Centric Post-Training for Omni-Modal Reasoning** | Ziyang Cheng, Yuhao Wang et al. | Improving joint audio-visual reasoning in Omni Large Language Models typically incurs substanti... | [📄 2610.02819](https://arxiv.org/abs/2610.02819) `cs.CL` |
-| 2026-10-02 | **OmniConfess: Eliciting Token Confessions to Mitigate Omni-Modal Hallucination** | Huiqiang Rong, Haoran Luo et al. | Omni-modal large language models (OmniLLMs) unify text, images, audio, and video... | [📄 2610.02999](https://arxiv.org/abs/2610.02999) `cs.CL` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

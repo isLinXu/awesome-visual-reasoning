@@ -81,6 +81,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning** | Haodong Zhang, Rui Xu | Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) rema… | [📄 2612.46762](https://arxiv.org/abs/2612.46762) `cs.CV` |
+| 2026-12-29 | **VisionGuard: Can Model Agreement Identify Reliable Driving-Video Answers?** | Juli Huang, Jay Yeung et al. | A driving-video system can seek a second opinion or ask the same model again with reordered cho… | [📄 2612.45739](https://arxiv.org/abs/2612.45739) `cs.CV` |
 | 2026-12-27 | **Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning** | Xiaohe Li, Kaixin Zhang et al. | Streaming Video-LLMs offer a promising interface for traffic monitoring, mobile robotics… | [📄 2612.43136](https://arxiv.org/abs/2612.43136) `cs.CV` |
 | 2026-12-25 | **PerFact: Grounding Perceptual Facts for Compositional Video Reasoning** | Thanh-Nhan Vo, Trong-Thuan Nguyen et al. | Grounded compositional video question answering (videoQA) requires combining several visual fac… | [📄 2612.41779](https://arxiv.org/abs/2612.41779) `cs.CV` |
 | 2026-12-25 | **CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video** | Zhenyong Wei, Wangzheng Cheng et al. | Observation-conditioned generative reconstruction of temporally consistent multi object 4D scen… | [📄 2612.41988](https://arxiv.org/abs/2612.41988) `cs.CV` |
@@ -279,8 +281,6 @@
 | 2026-08-24 | **Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents** | Wenqi Liu, Shijie Ma et al. | Open-world video understanding often requires a model to locate sparse visual evidence and acqu... | [📄 2608.23329](https://arxiv.org/abs/2608.23329) `cs.CV` |
 | 2026-08-23 | **Improving Spatial-Temporal Reasoning in Video-Language Models with Structured Video Prompting** | Sadegh Mohammadian | Video-language models (VLMs) remain brittle on tasks that require tracking events over time and... | [📄 2608.28666](https://arxiv.org/abs/2608.28666) `cs.CV` |
 | 2026-08-21 | **Enhancing Localized Reasoning for Long Video Understanding via Efficient Segment-to-Video Supervision** | Beibei Zhang, Chao Xu et al. | Though Multimodal Large Language Models (MLLMs) have shown impressive potential in video unders... | [📄 2608.20814](https://arxiv.org/abs/2608.20814) `cs.CV` |
-| 2026-08-21 | **COMET: Contrastive Motion-Enhanced Temporal Reasoning for Video Multimodal Large Language Models** | Chenghua Zhu, Zhaolu Kang et al. | Video multimodal large language models have advanced significantly... | [📄 2608.21030](https://arxiv.org/abs/2608.21030) `cs.CV` |
-| 2026-08-19 | **StateTrace: An Object-Centric Framework for Hidden-State Spatiotemporal Reasoning in Long Videos** | Yu Han, Wenhao Li et al. | Existing VLMs have achieved strong performance in video understanding... | [📄 2608.18532](https://arxiv.org/abs/2608.18532) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

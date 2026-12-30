@@ -79,6 +79,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots** | Xiangru Jian, Zhiang Wu et al. | Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the… | [📄 2612.47105](https://arxiv.org/abs/2612.47105) `cs.CL` |
 | 2025-12-15 | **GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training** | Tong Wei, Yijun Yang et al. | CVPR 2026: merges ongoing RL checkpoints as a free on-policy teacher via SFT or soft logit distillation, cutting wall-clock time by 50% and compute by 60% vs. GTR. | [📄 2512.13043](https://arxiv.org/abs/2512.13043) `cs.CV` [💻](https://github.com/weit123/GTR-Turbo) |
 | 2025-03-11 | **GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training** | Tong Wei, Yijun Yang et al. | ICCV 2025: diagnoses thought collapse under outcome-only RL for VLM agents and prevents it via step-level guided thought reinforcement with an automated corrector. | [📄 2503.08525](https://arxiv.org/abs/2503.08525) `cs.CV` [💻](https://github.com/weit123/GTR) |
 | 2026-12-28 | **A-GRC: Active Geometric Risk Control for GUI Agent Grounding** | Weile Gong, Zijian Lu et al. | Multimodal intelligence is shifting from passive perception toward autonomous control of live s… | [📄 2612.44889](https://arxiv.org/abs/2612.44889) `cs.CV` |
@@ -278,7 +279,6 @@
 | 2026-09-30 | **Learning Reliable GUI Agents under Imperfect Priors** | Bo Han, Qianyi Wang et al. | GUI agents built on large language and vision-language models still struggle on unseen applicat... | [📄 2609.39547](https://arxiv.org/abs/2609.39547) `cs.LG` |
 | 2026-09-30 | **NavHarness: Adaptive Goals for Agentic Vision-Language Navigation** | Haoxiang Shi, Zaijing Li et al. | Vision-Language Navigation (VLN) requires embodied agents to generate actions based on instruct... | [📄 2609.39915](https://arxiv.org/abs/2609.39915) `cs.CV` |
 | 2026-09-30 | **ZoneClaw: Mitigating Persistent Memory Attacks by Establishing Memory-Zoning in OpenClaw-Style Computer-Use Agents** | Haokai Ma, Chieh Lin et al. | Computer-use agents increasingly operate as long-running assistants through persistent workspac... | [📄 2610.00450](https://arxiv.org/abs/2610.00450) `cs.CR` |
-| 2026-09-30 | **ComputerSD: Online Self-Distillation from Real-Time Feedback for Computer-Use Agents** | Yong Du, Tongbo Chen et al. | Online training enables computer-use agents (CUAs) to improve through interaction with executab... | [📄 2609.40253](https://arxiv.org/abs/2609.40253) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

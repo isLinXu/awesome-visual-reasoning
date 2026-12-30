@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:14:54Z",
+  "updated": "2026-12-30T08:19:04Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -15701,6 +15701,107 @@
       "primary_category": "cs.CV",
       "first_seen": "2025-12-15",
       "github_repo": "https://github.com/weit123/GTR-Turbo"
+    },
+    "2612.47105": {
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47105",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46762": {
+      "title": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46762",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.45739": {
+      "title": "VisionGuard: Can Model Agreement Identify Reliable Driving-Video Answers?",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45739",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46057": {
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46057",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46157": {
+      "title": "VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46157",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-29"
+    },
+    "2612.45296": {
+      "title": "OMNIVIA Technical Report",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45296",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-28"
+    },
+    "2612.45514": {
+      "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45514",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.46632": {
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46632",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46155": {
+      "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46155",
+      "categories": [],
+      "topics": [
+        "visual-opd"
+      ],
+      "score": 0.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29",
+      "github_repo": "https://github.com/jet-ai-projects/Lightning-Vision"
     }
   }
 }

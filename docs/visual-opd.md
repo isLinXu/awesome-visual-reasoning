@@ -1,7 +1,7 @@
 # 🪞 Visual OPD & OPSD · 视觉在线策略自蒸馏（横切专题）
 
 > 一句话：**让模型在自己的采样轨迹上，向“拥有特权视觉证据或更强感知视角”的教师对齐——把多轮放大、检索与工具调用内化成单次前向能力。**
-> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->93<!--/STATS:topic_visual-opd-->** 篇）。
+> 这是一个**无损横切专题（Cross-Cutting Topic）**：不改变现有 6 条主赛道的互斥归属与统计口径，而是为横跨 `multimodal-reasoning`、`agentic-vision`、`video-reasoning`、`efficient-visual-reasoning` 与 `latent-visual-reasoning` 的 **OPD / OPSD / MOPD** 论文建立统一的多标签索引视图（当前共收录 **<!--STATS:topic_visual-opd-->94<!--/STATS:topic_visual-opd-->** 篇）。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/spark-visual-opd-dark.svg">
@@ -49,6 +49,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 子方向 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation** | Yecheng Wu, Song Han et al. | `foundations` | Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image c… | [📄 2612.46155](https://arxiv.org/abs/2612.46155) `cs.CV` [💻](https://github.com/jet-ai-projects/Lightning-Vision) |
 | 2026-12-26 | **Duet-OPD: Seeing with VLM, Reasoning with LLM** | Wenxuan Zhu, Shuming Liu et al. | `foundations` | Duet-OPD, an on-policy distillation (OPD) method that trains a vision-language model (VLM) with two kinds of t… | [📄 2612.42664](https://arxiv.org/abs/2612.42664) `cs.CV` |
 | 2026-12-24 | **MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs** | Yifan Chang, Jiangnan Shao et al. | `foundations` | Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining… | [📄 2612.41128](https://arxiv.org/abs/2612.41128) `cs.RO` |
 | 2026-12-23 | **Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation** | Zhiqi Xia, Yihuan Wang et al. | `foundations` | Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models i… | [📄 2612.38396](https://arxiv.org/abs/2612.38396) `cs.CV` |

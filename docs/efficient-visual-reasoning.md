@@ -84,6 +84,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **FlashLVSM: A Constant-Time View-Synthesis Transformer** | Younggeun Lee, Byeonghyeon Lee et al. | Latent scene representations have emerged as a promising alternative for novel view synthesis… | [📄 2612.46632](https://arxiv.org/abs/2612.46632) `cs.CV` |
 | 2026-12-27 | **You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs** | Xinqing Li, Shuhao Kang et al. | Visual token pruning reduces prefill cost in multimodal large language models yet often impairs… | [📄 2612.43259](https://arxiv.org/abs/2612.43259) `cs.CV` |
 | 2026-12-26 | **HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs** | Arnau Barrera-Roy, Àlex Pujol Vidal et al. | In Multimodal Large Language Models (MLLMs), visual tokens multiply with image resolution and v… | [📄 2612.42791](https://arxiv.org/abs/2612.42791) `cs.CV` |
 | 2026-12-26 | **Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs** | Kyeongyoon Lee, Soohwan So et al. | Token pruning speeds up omni-modal large language models by compressing their long audio and vi… | [📄 2612.42553](https://arxiv.org/abs/2612.42553) `cs.MM` |

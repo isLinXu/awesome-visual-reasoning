@@ -84,6 +84,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-30 | **ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images** | Junyu Lu, Yueqin Diao et al. | High-resolution 3D medical images produce long sequences of visual tokens… | [📄 2612.47583](https://arxiv.org/abs/2612.47583) `cs.CV` |
+| 2026-12-30 | **Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs** | Xiang Xia, Donglai Li et al. | Diffusion vision-language models (dVLMs) repeatedly process numerous visual tokens during denoi… | [📄 2612.48193](https://arxiv.org/abs/2612.48193) `cs.CV` |
 | 2026-12-29 | **FlashLVSM: A Constant-Time View-Synthesis Transformer** | Younggeun Lee, Byeonghyeon Lee et al. | Latent scene representations have emerged as a promising alternative for novel view synthesis… | [📄 2612.46632](https://arxiv.org/abs/2612.46632) `cs.CV` |
 | 2026-12-27 | **You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs** | Xinqing Li, Shuhao Kang et al. | Visual token pruning reduces prefill cost in multimodal large language models yet often impairs… | [📄 2612.43259](https://arxiv.org/abs/2612.43259) `cs.CV` |
 | 2026-12-26 | **HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs** | Arnau Barrera-Roy, Àlex Pujol Vidal et al. | In Multimodal Large Language Models (MLLMs), visual tokens multiply with image resolution and v… | [📄 2612.42791](https://arxiv.org/abs/2612.42791) `cs.CV` |

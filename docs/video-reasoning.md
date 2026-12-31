@@ -81,6 +81,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-30 | **Teaching Video Agents When and Where to Look with Counterfactual Information Gain** | Yijie Ding, Yuxiao Qu et al. | Video agents that actively retrieve fine-grained visual evidence during reasoning have shown st… | [📄 2612.48290](https://arxiv.org/abs/2612.48290) `cs.CV` |
+| 2026-12-30 | **DS-TFCNet: style-invariant temporal reasoning under domain shift** | Jose E. Lorenzo, Juan F. Quintero et al. | Video temporal reasoning models are commonly evaluated on static-unbiased benchmarks such as CA… | [📄 2612.48380](https://arxiv.org/abs/2612.48380) `cs.CV` |
 | 2026-12-29 | **FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning** | Haodong Zhang, Rui Xu | Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) rema… | [📄 2612.46762](https://arxiv.org/abs/2612.46762) `cs.CV` |
 | 2026-12-29 | **VisionGuard: Can Model Agreement Identify Reliable Driving-Video Answers?** | Juli Huang, Jay Yeung et al. | A driving-video system can seek a second opinion or ask the same model again with reordered cho… | [📄 2612.45739](https://arxiv.org/abs/2612.45739) `cs.CV` |
 | 2026-12-27 | **Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning** | Xiaohe Li, Kaixin Zhang et al. | Streaming Video-LLMs offer a promising interface for traffic monitoring, mobile robotics… | [📄 2612.43136](https://arxiv.org/abs/2612.43136) `cs.CV` |
@@ -279,8 +281,6 @@
 | 2026-08-26 | **Finding the Right Evidence: Factor-Guided Coarse-to-Fine Reasoning for Long Videos** | Baixuan Xu, Yinyui Xu et al. | While LVLMs rapidly improve, long-video question answering still remains challenging: relevant... | [📄 2608.26355](https://arxiv.org/abs/2608.26355) `cs.CV` |
 | 2026-08-25 | **Multi-Agent Self-Improving Reinforcement Learning for Video Reasoning** | Mingwen Zhang, Jisheng Dang et al. | Video reasoning tasks such as grounded video question answering and temporal grounding require... | [📄 2608.28675](https://arxiv.org/abs/2608.28675) `cs.CV` |
 | 2026-08-24 | **Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents** | Wenqi Liu, Shijie Ma et al. | Open-world video understanding often requires a model to locate sparse visual evidence and acqu... | [📄 2608.23329](https://arxiv.org/abs/2608.23329) `cs.CV` |
-| 2026-08-23 | **Improving Spatial-Temporal Reasoning in Video-Language Models with Structured Video Prompting** | Sadegh Mohammadian | Video-language models (VLMs) remain brittle on tasks that require tracking events over time and... | [📄 2608.28666](https://arxiv.org/abs/2608.28666) `cs.CV` |
-| 2026-08-21 | **Enhancing Localized Reasoning for Long Video Understanding via Efficient Segment-to-Video Supervision** | Beibei Zhang, Chao Xu et al. | Though Multimodal Large Language Models (MLLMs) have shown impressive potential in video unders... | [📄 2608.20814](https://arxiv.org/abs/2608.20814) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

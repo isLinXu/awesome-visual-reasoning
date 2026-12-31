@@ -91,6 +91,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-30 | **SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference** | SingVL Team | While large multimodal models excel at open-ended generation and reasoning… | [📄 2612.47735](https://arxiv.org/abs/2612.47735) `cs.AI` |
 | 2026-12-28 | **Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring** | Sahil Chachra, Akash James et al. | Warehouse video monitoring can be cast as a fixed checklist of yes/no questions asked about eve… | [📄 2612.44581](https://arxiv.org/abs/2612.44581) `cs.CV` |
 | 2026-12-25 | **APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale** | Yipeng Cheng, Chuanqi Zhu et al. | Autonomous agents face three structural barriers under monolithic serving: (i) generation-decis… | [📄 2612.41873](https://arxiv.org/abs/2612.41873) `cs.AI` |
 | 2026-12-16 | **DecOne: Fine-Tuning a Small Multimodal Decision Model for Legal-Action Robot Choices and Calibrated Escalation** | Ashish Bhardwaj, Mithun Mukherjee et al. | A robot's tactical layer repeatedly faces the same small question: given one camera frame… | [📄 2612.26237](https://arxiv.org/abs/2612.26237) `cs.HC` |

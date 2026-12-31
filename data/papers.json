@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:18:15Z",
+  "updated": "2026-12-31T08:20:54Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -15814,6 +15814,138 @@
       "primary_category": "cs.LG",
       "first_seen": "2026-09-02",
       "github_repo": "https://github.com/Zanette-Labs/TailRL"
+    },
+    "2612.48821": {
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48821",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48089": {
+      "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48089",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47801": {
+      "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47801",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-30"
+    },
+    "2612.49133": {
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49133",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48633": {
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48633",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47286": {
+      "title": "GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47286",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.48290": {
+      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48290",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48380": {
+      "title": "DS-TFCNet: style-invariant temporal reasoning under domain shift",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48380",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48314": {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47583": {
+      "title": "ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47583",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48193": {
+      "title": "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48193",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47735": {
+      "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47735",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-30"
     }
   }
 }

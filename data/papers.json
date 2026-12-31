@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:19:04Z",
+  "updated": "2026-12-31T02:18:15Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -15802,6 +15802,18 @@
       "primary_category": "cs.CV",
       "first_seen": "2026-12-29",
       "github_repo": "https://github.com/jet-ai-projects/Lightning-Vision"
+    },
+    "2609.02987": {
+      "title": "Tail-Likelihood Reinforcement Learning",
+      "published": "2026-09-02",
+      "url": "https://arxiv.org/abs/2609.02987",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 2.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-09-02",
+      "github_repo": "https://github.com/Zanette-Labs/TailRL"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-30T08:23:26Z",
-  "papers_total": 1418,
+  "papers_total": 1419,
   "papers_in_docs": 964,
   "papers_new_7d": 48,
   "papers_last_30d": 307,
@@ -16,7 +16,7 @@
     },
     "agentic-vision": {
       "name": "Agentic Vision",
-      "papers": 318,
+      "papers": 319,
       "papers_last_30d": 66,
       "papers_new_7d": 11,
       "rows_in_doc": 200

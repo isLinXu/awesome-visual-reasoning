@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T08:25:52Z",
-  "papers_total": 1431,
-  "papers_in_docs": 967,
-  "papers_new_7d": 53,
-  "papers_last_30d": 296,
+  "generated_at": "2027-01-01T08:50:42Z",
+  "papers_total": 1438,
+  "papers_in_docs": 969,
+  "papers_new_7d": 46,
+  "papers_last_30d": 283,
   "repos_total": 198,
-  "repos_stars_total": 423265,
+  "repos_stars_total": 424000,
   "categories": {
     "latent-visual-reasoning": {
       "name": "Latent Visual Reasoning",
@@ -16,46 +16,46 @@
     },
     "agentic-vision": {
       "name": "Agentic Vision",
-      "papers": 325,
-      "papers_last_30d": 65,
-      "papers_new_7d": 16,
+      "papers": 326,
+      "papers_last_30d": 62,
+      "papers_new_7d": 14,
       "rows_in_doc": 200
     },
     "video-reasoning": {
       "name": "Video Reasoning",
-      "papers": 292,
-      "papers_last_30d": 45,
-      "papers_new_7d": 11,
+      "papers": 293,
+      "papers_last_30d": 42,
+      "papers_new_7d": 8,
       "rows_in_doc": 200
     },
     "multimodal-reasoning": {
       "name": "Multimodal Reasoning",
-      "papers": 403,
-      "papers_last_30d": 64,
-      "papers_new_7d": 7,
+      "papers": 405,
+      "papers_last_30d": 63,
+      "papers_new_7d": 8,
       "rows_in_doc": 200
     },
     "efficient-visual-reasoning": {
       "name": "Efficient Visual Reasoning",
-      "papers": 199,
-      "papers_last_30d": 65,
-      "papers_new_7d": 12,
-      "rows_in_doc": 199
+      "papers": 201,
+      "papers_last_30d": 62,
+      "papers_new_7d": 10,
+      "rows_in_doc": 200
     },
     "vision-jev": {
       "name": "Vision-Jev",
-      "papers": 88,
-      "papers_last_30d": 21,
+      "papers": 89,
+      "papers_last_30d": 20,
       "papers_new_7d": 3,
-      "rows_in_doc": 88
+      "rows_in_doc": 89
     }
   },
   "topics": {
     "visual-opd": {
       "name": "Visual OPD & OPSD",
       "papers": 94,
-      "papers_last_30d": 34,
-      "papers_new_7d": 3,
+      "papers_last_30d": 30,
+      "papers_new_7d": 2,
       "rows_in_doc": 94
     }
   }

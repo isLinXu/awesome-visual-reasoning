@@ -79,6 +79,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents** | Reshabh K Sharma, Gaurav Mittal et al. | Computer-use and web agents act on the user interface of a desktop or a browser through clicks… | [📄 2612.50281](https://arxiv.org/abs/2612.50281) `cs.LG` |
 | 2026-12-30 | **SkyCUA: Towards Real-Time Computer-Use Agents** | Yuhan Guo, Pengfei Wang et al. | Computer-use agents rely on vision-language models to map screenshots to actions… | [📄 2612.48821](https://arxiv.org/abs/2612.48821) `cs.CL` [💻](https://github.com/Accio-org/SkyCUA) |
 | 2026-12-30 | **PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents** | Qingliang Zhang, Yongqian Sun et al. | Large vision-language models (LVLMs) perform well on long-horizon GUI tasks… | [📄 2612.48089](https://arxiv.org/abs/2612.48089) `cs.LG` |
 | 2026-12-30 | **VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree** | Yuran Xiang, Zifan Wang et al. | Frozen Vision-Language Models (VLMs) often behave unreliably when acting as agents with visual… | [📄 2612.47801](https://arxiv.org/abs/2612.47801) `cs.AI` |
@@ -278,7 +279,6 @@
 | 2026-10-02 | **Control OSWorld: An AI Control Environment for GUI Computer Use Agents** | Maria Sanchez del Rio, Mikhail Terekhov | AI agents that operate a computer through its graphical user interface (GUI) are being widely d... | [📄 2610.03818](https://arxiv.org/abs/2610.03818) `cs.CR` |
 | 2026-10-02 | **When to Compile a Computer-Use Agent? Measuring Payback and Making Compilation Decisions for Token Efficiency** | Yulong Ming, Jie Xu et al. | Compiling GUI procedures that agents execute repeatedly into programs can reduce their token co... | [📄 2610.02932](https://arxiv.org/abs/2610.02932) `cs.AI` |
 | 2026-10-02 | **CUAWright: A Minimal Unified Interface for Digital Agents** | Yadong Lu, Theodore Lee et al. | The prevailing approach to computer-use agents couples a model with a domain-specific harness... | [📄 2610.04116](https://arxiv.org/abs/2610.04116) `cs.AI` |
-| 2026-10-01 | **DeskForge: Dense Supervision from Desktop Environments for Computer-Use Agents** | A. Said Gurbuz, Ahmed Nassar et al. | Computer-use agents need to reliably ground action targets in complex desktop scenes... | [📄 2610.02320](https://arxiv.org/abs/2610.02320) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 常用评测

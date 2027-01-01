@@ -92,6 +92,8 @@ SFT（图文指令）
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning** | Haoran Luo, Shangyang Wu et al. | Omni-modal agents answer questions from text corpora, knowledge bases… | [📄 2612.50992](https://arxiv.org/abs/2612.50992) `cs.LG` |
+| 2026-12-31 | **SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents** | Haoran Luo, Yifan Zhu et al. | Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond i… | [📄 2612.51000](https://arxiv.org/abs/2612.51000) `cs.AI` |
 | 2026-12-30 | **Compiling Omni-Modality via Unified Programmatic Representation** | Yanlin Li, Hongzhan Lin et al. | Multimodal large language models are moving toward omni-modality… | [📄 2612.48314](https://arxiv.org/abs/2612.48314) `cs.CV` |
 | 2026-12-29 | **From Pixels to Sounds -- Towards Native Omni-Modal Understanding** | Ningning Wang, Zhiyuan Han et al. | Omni-modal understanding requires jointly modeling modality-specific information and cross-moda… | [📄 2612.46057](https://arxiv.org/abs/2612.46057) `cs.AI` |
 | 2026-12-29 | **VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning** | Yanhui Zhang, Yuchen Zhang et al. | Reinforcement learning with verifiable rewards is crucial for enhancing the complex reasoning c… | [📄 2612.46157](https://arxiv.org/abs/2612.46157) `cs.AI` |
@@ -290,8 +292,6 @@ SFT（图文指令）
 | 2026-10-08 | **EgoVoice: Proactive Spoken Assistance from Egocentric Multimodal Streams** | Heeseung Kim | Wearable augmented reality (AR) assistants are moving toward continuous real-world interaction... | [📄 2610.12248](https://arxiv.org/abs/2610.12248) `cs.CL` |
 | 2026-10-07 | **Mixture of Layers: Dynamic Layer Routing for Visual Reasoning** | Jeonghwan Kim, Sofia Stoica et al. | Pre-trained vision encoders contain layer-wise visual representations that differ in spatial gr... | [📄 2610.09440](https://arxiv.org/abs/2610.09440) `cs.CV` |
 | 2026-10-07 | **MUNITE: Unified Multimodal Latent Inference for Any-to-Any Multimodal Generation** | Kyeongmin Yeo, Minhyuk Sung | MUNITE, a latent-variable framework for flexible any-to-any multimodal generation that treats e... | [📄 2610.09866](https://arxiv.org/abs/2610.09866) `cs.LG` |
-| 2026-10-07 | **vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation** | vLLM-Omni Team | Interaction with intelligent systems is expanding beyond text-centric chatbots and coding agent... | [📄 2610.09307](https://arxiv.org/abs/2610.09307) `cs.DC` |
-| 2026-10-07 | **CrossEdit: Cross-Modal Training Enables Rich Audio-Visual Editing** | William Chen, Prem Seetharaman et al. | Multimedia editing requires generative models to interpret complex... | [📄 2610.10264](https://arxiv.org/abs/2610.10264) `cs.SD` |
 <!-- table:end papers -->
 
 ## 6. 常用评测

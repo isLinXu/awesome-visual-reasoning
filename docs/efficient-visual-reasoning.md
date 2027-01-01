@@ -84,6 +84,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing** | Kanghee Lee, JaeHyeong Bae et al. | Visual token compression makes video understanding more efficient by removing redundant visual… | [📄 2612.50011](https://arxiv.org/abs/2612.50011) `cs.CV` |
+| 2026-12-31 | **When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection** | Rui Peng | Dynamic-resolution vision-language models (VLMs) preserve fine detail through thousands of 2D r… | [📄 2612.49553](https://arxiv.org/abs/2612.49553) `cs.CV` |
 | 2026-12-30 | **ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images** | Junyu Lu, Yueqin Diao et al. | High-resolution 3D medical images produce long sequences of visual tokens… | [📄 2612.47583](https://arxiv.org/abs/2612.47583) `cs.CV` |
 | 2026-12-30 | **Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs** | Xiang Xia, Donglai Li et al. | Diffusion vision-language models (dVLMs) repeatedly process numerous visual tokens during denoi… | [📄 2612.48193](https://arxiv.org/abs/2612.48193) `cs.CV` |
 | 2026-12-29 | **FlashLVSM: A Constant-Time View-Synthesis Transformer** | Younggeun Lee, Byeonghyeon Lee et al. | Latent scene representations have emerged as a promising alternative for novel view synthesis… | [📄 2612.46632](https://arxiv.org/abs/2612.46632) `cs.CV` |
@@ -282,7 +284,6 @@
 | 2026-06-14 | **Stepwise Token Selection for Efficient Multimodal Large Language Models** | Landi He, Shawn Young et al. | In multimodal large language models (MLLMs), inference cost is largely dominated by the visual... | [📄 2606.16067](https://arxiv.org/abs/2606.16067) `cs.CV` |
 | 2026-06-05 | **Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors** | Hanxun Yu, Xuan Qu et al. | Despite advances in 3D scene understanding, existing 3D Large Multimodal Models operate in offl... | [📄 2606.06891](https://arxiv.org/abs/2606.06891) `cs.CV` |
 | 2026-06-01 | **Improving Visual Token Reduction via Rectifying Distortions for Efficient Multimodal LLM Inference** | Hyeonwoo Cho, Donghyeon Baek et al. | Recent advancements in Multimodal Large Language Models (MLLMs) have achieved remarkable succes... | [📄 2606.01711](https://arxiv.org/abs/2606.01711) `cs.CV` |
-| 2026-05-29 | **VisionPulse: Dynamic Visual Sparsity for Efficient Multimodal Reasoning** | Hengbo Xu, Shengjie Jin et al. | With the rapid advancement of large multimodal models (LMMs)... | [📄 2605.31457](https://arxiv.org/abs/2605.31457) `cs.CV` |
 <!-- table:end papers -->
 
 ## 7. 开放问题

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:20:54Z",
+  "updated": "2027-01-01T08:45:52Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -15946,6 +15946,83 @@
       "score": 18.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-12-30"
+    },
+    "2612.50281": {
+      "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50281",
+      "categories": [
+        "agentic-vision"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50862": {
+      "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50862",
+      "categories": [
+        "video-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50992": {
+      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50992",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-31"
+    },
+    "2612.51000": {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51000",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50011": {
+      "title": "Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50011",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-31"
+    },
+    "2612.49553": {
+      "title": "When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.49553",
+      "categories": [
+        "efficient-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-31"
+    },
+    "2611.24651": {
+      "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.24651",
+      "categories": [
+        "vision-jev"
+      ],
+      "score": 18.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-18"
     }
   }
 }

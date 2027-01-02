@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#0F172A">AliSharjeell/BUADive</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+1,499</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+1,595</text>
 <text x="24" y="109" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-o</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="98" width="417.8" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+777</text>
+<rect x="264" y="98" width="524.0" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+1,037</text>
 <text x="24" y="139" font-size="12" fill="#0F172A">cybopal/PauliBot</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="128" width="211.9" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+394</text>
+<rect x="264" y="128" width="203.1" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+402</text>
 <text x="24" y="169" font-size="12" fill="#0F172A">agentex-ai/SonicDecision</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="158" width="204.3" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+380</text>
+<rect x="264" y="158" width="183.4" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+363</text>
 <text x="24" y="199" font-size="12" fill="#0F172A">vllm-project/vllm-omni</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="188" width="107.0" height="16" rx="5" fill="#06B6D4"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+199</text>
+<rect x="264" y="188" width="99.0" height="16" rx="5" fill="#06B6D4"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+196</text>
 <text x="24" y="229" font-size="12" fill="#0F172A">om-ai-lab/VLX-Decide</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="218" width="76.4" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+142</text>
+<rect x="264" y="218" width="73.8" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+146</text>
 <text x="24" y="259" font-size="12" fill="#0F172A">alibaba/page-agent</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="248" width="49.5" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+92</text>
+<rect x="264" y="248" width="58.1" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+115</text>
 <text x="24" y="289" font-size="12" fill="#0F172A">reacher-z/Awesome-CUA</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="278" width="38.2" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+71</text>
+<rect x="264" y="278" width="37.4" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+74</text>
 <text x="24" y="319" font-size="12" fill="#0F172A">simular-ai/Agent-S</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="308" width="35.5" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+66</text>
+<rect x="264" y="308" width="29.3" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+58</text>
 <text x="24" y="349" font-size="12" fill="#0F172A">primorLee/JEV-WAM</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="338" width="25.8" height="16" rx="5" fill="#F43F5E"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+48</text>
+<rect x="264" y="338" width="22.2" height="16" rx="5" fill="#F43F5E"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+44</text>
 <text x="24" y="379" font-size="12" fill="#0F172A">agent-sh/computer-use-linux</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="368" width="21.5" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+40</text>
+<rect x="264" y="368" width="19.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+39</text>
 <text x="24" y="409" font-size="12" fill="#0F172A">simplexai-labs/linger-skydive</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="398" width="18.3" height="16" rx="5" fill="#3B82F6"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+34</text>
+<rect x="264" y="398" width="16.7" height="16" rx="5" fill="#3B82F6"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+33</text>
 </g>
 </svg>

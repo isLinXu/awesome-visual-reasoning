@@ -47,7 +47,7 @@
 
 | Indexed Papers (Corpus) | New in Last 7 Days (7-Day Δ) | Tracked Repositories | Cumulative GitHub Stars | Last Automated Sync |
 | --: | --: | --: | --: | --: |
-| **<!--STATS:papers-->1,438<!--/STATS:papers-->** | **<!--STATS:papers_new-->+46<!--/STATS:papers_new-->** | **<!--STATS:repos-->198<!--/STATS:repos-->** | **<!--STATS:stars-->424,000<!--/STATS:stars-->** | `<!--STATS:updated-->2027-01-01<!--/STATS:updated-->` |
+| **<!--STATS:papers-->1,439<!--/STATS:papers-->** | **<!--STATS:papers_new-->+42<!--/STATS:papers_new-->** | **<!--STATS:repos-->198<!--/STATS:repos-->** | **<!--STATS:stars-->424,834<!--/STATS:stars-->** | `<!--STATS:updated-->2027-01-02<!--/STATS:updated-->` |
 
 > [!NOTE]
 > This observatory tracks the central research question of **how multimodal foundation models perform deliberate reasoning and calibrated decision-making over visual evidence**. Organized around four primary System-2 paradigms—**Latent Visual Reasoning**, **Agentic Vision**, **Video Reasoning**, and **Multimodal Reasoning Foundations**—together with a cross-cutting **Visual Reasoning Efficiency** axis and a dedicated **Vision-Jev (System-1 Visual Decision Models)** track, the repository runs a daily GitHub Actions pipeline across arXiv, HuggingFace Daily Papers, and GitHub, and serves as the live companion corpus and reproducibility suite for our flagship research roadmap paper ([**arXiv:2612.20089**](https://arxiv.org/abs/2612.20089)).

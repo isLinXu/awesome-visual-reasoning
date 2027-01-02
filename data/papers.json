@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:45:52Z",
+  "updated": "2027-01-02T08:08:09Z",
   "papers": {
     "2610.31762": {
       "title": "See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space",
@@ -16023,6 +16023,17 @@
       "score": 18.0,
       "primary_category": "cs.CL",
       "first_seen": "2026-11-18"
+    },
+    "2609.37656": {
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2609.37656",
+      "categories": [
+        "multimodal-reasoning"
+      ],
+      "score": 4.5,
+      "primary_category": "",
+      "first_seen": "2026-12-30"
     }
   }
 }
